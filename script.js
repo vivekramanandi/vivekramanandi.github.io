@@ -37,6 +37,8 @@ function filterPubs() {
   });
 
   if (count) count.textContent = String(visible);
+  const noResults = document.getElementById("no-results");
+  if (noResults) noResults.hidden = visible !== 0;
 }
 
 search?.addEventListener('input', filterPubs);

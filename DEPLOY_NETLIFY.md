@@ -1,20 +1,12 @@
-# Deploy to Netlify from GitHub
+# Deploy Version 5 from GitHub to Netlify
 
-## 1. Prepare GitHub
-1. Create or open the GitHub repository you want to use for the website.
-2. Upload the complete contents of this repository to the repository root.
-3. Confirm that `index.html` and `netlify.toml` are visible at the top level.
-4. Commit the changes.
+1. Extract the ZIP. Make a backup or branch of your current repository before changing it.
+2. Replace the old website files with the contents of the ZIP at the repository root (not a nested folder). Delete obsolete files and folders, such as earlier photo folders and guides, if present. Keep `.git` if using Git locally. Do not delete the repository or existing Netlify project.
+3. Commit/push to the branch connected to Netlify (usually `main`).
+4. In Netlify, use the existing project and check its Deploys tab. If not connected, import the GitHub repository into a project.
+5. Build settings: base directory is the repository root, build command `node scripts/build-gallery.mjs`, publish directory `.`. These are supplied in `netlify.toml`; clear conflicting UI build settings if necessary. No npm install or external packages needed.
+6. Check the deployed homepage, publications filters, awards section, gallery and résumé downloads. If you already use a custom domain, retain it on the same Netlify project.
 
-## 2. Connect Netlify
-1. Sign in to Netlify.
-2. Choose **Add new project** / **Import an existing project**.
-3. Select GitHub and choose the website repository.
-4. No build command is required for this static website.
-5. Deploy the project.
+Future photos: upload to `assets/gallery/` and commit. The Netlify build regenerates the gallery. See `GALLERY_GUIDE.md`.
 
-## 3. Custom domain
-After the Netlify deployment works, open **Domain management** in Netlify and add the custom domain you own. Follow the DNS instructions provided by Netlify.
-
-## 4. Future updates
-Edit the repository files, commit the changes to GitHub, and Netlify will redeploy the site automatically when continuous deployment is enabled.
+For GitHub Pages or local hosting without Netlify, run the build command manually whenever adding/removing photos and commit the generated `gallery-data.js`.

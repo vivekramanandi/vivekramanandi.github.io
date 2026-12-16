@@ -21,3 +21,12 @@
 - [ ] Publications search and year filter work correctly
 - [ ] Netlify deployment completes successfully
 - [ ] Custom domain added if desired
+
+## Version 5
+- [ ] Institutional email and latest CV details checked
+- [ ] All 53 publications, eight books and chapter statuses checked
+- [ ] Awards and achievements section checked
+- [ ] Gallery build command enabled in Netlify
+- [ ] Approved images uploaded to `assets/gallery/`, with accurate captions and alt text
+- [ ] Obsolete files from earlier versions removed
+- [ ] Existing custom domain retained
