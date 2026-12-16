@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t d">
+<title id="t">VHR monogram icon for Dr Vivek H. Ramanandi</title><desc id="d">Circular monogram with the initials VHR.</desc>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b2538"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+<circle cx="200" cy="200" r="194" fill="url(#g)"/><circle cx="200" cy="200" r="177" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
+<text x="200" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="112" font-weight="700" fill="#fff">VHR</text>
+</svg>
