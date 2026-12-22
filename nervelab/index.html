@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NerveLab · NCS Simulator</title>
+    <meta
+      name="description"
+      content="Explore nerve conduction with Nova, interactive 3D models and eight simulated nerve conduction studies for physiotherapy students."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <div class="brand">
+          <div class="logo">
+            <svg width="30" height="30" viewBox="0 0 30 30">
+              <path
+                d="M2 16H8L12 5L17 25L21 12L23 16H28"
+                fill="none"
+                stroke="white"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          NerveLab
+        </div>
+        <nav id="nav"></nav>
+        <div class="flex">
+          <span class="flex xp" id="score"></span
+          ><button
+            aria-label="Audio settings"
+            title="Audio settings"
+            id="sound"
+            onclick="audioPanel()"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="app"></main>
+    <dialog id="modal"></dialog>
+
+    <script src="simulator.js"></script>
+    <script src="vendor/three.min.js"></script>
+    <script src="lessons.js"></script>
+  </body>
+</html>
