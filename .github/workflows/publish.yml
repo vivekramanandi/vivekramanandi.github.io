@@ -1,9 +1,8 @@
-name: Publish portfolio and NerveLab
+name: Restore portfolio-only deployment
 on:
   push:
     branches: [main]
     paths:
-      - 'nervelab/**'
       - '.github/workflows/publish.yml'
   workflow_dispatch:
 permissions:
@@ -30,7 +29,6 @@ jobs:
           persist-credentials: false
           ref: 79db4d8dce733f723b8002f8513aa99f2f6f9d80
           path: public
-      - run: cp -R source/nervelab public/nervelab
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
