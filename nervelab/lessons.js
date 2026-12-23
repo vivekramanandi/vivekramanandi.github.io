@@ -391,12 +391,16 @@ nav.insertAdjacentHTML(
   "afterbegin",
   '<button onclick="introPage(chapter,true)">' +
     icon("book") +
-    "Introduction</button>",
+    'Fundamentals</button><button onclick="guidePage()">' +
+    icon("target") +
+    "Techniques</button>",
 );
 function activeTab(i) {
   [...nav.children].forEach((b, j) => b.classList.toggle("active", i === j));
 }
 function teardown() {
+  guideScene?.dispose();
+  guideScene = null;
   stopSpeech();
   cancelAnimationFrame(raf);
   if (el("film")) {
@@ -417,7 +421,7 @@ function teardown() {
 function leaveIntro() {
   showingIntro = false;
   teardown();
-  activeTab(1);
+  activeTab(2);
 }
 function simulation() {
   leaveIntro();
@@ -435,13 +439,13 @@ function introPage(i, top = false) {
   phase = 0.25;
   previous = 0;
   let q = lessons[i];
-  app.innerHTML = `<div class="intro row lessonHead"><div><div class="eyebrow">NCS foundations</div><h1>How nerves carry signals</h1><p>Meet Nova, a motor neuron who explains how signals travel from nerve to muscle.</p></div><button class="primary" onclick="simulation()">${stage || prox ? "Resume" : "Start"} simulator →</button></div>
+  app.innerHTML = `<div class="intro row lessonHead"><div><div class="eyebrow">NCS foundations</div><h1>How nerves carry signals</h1><p>Meet Nova, a motor neuron who explains how signals travel from nerve to muscle.</p></div><button class="primary" onclick="guidePage()">Explore techniques →</button></div>
 <div class="chapters">${lessons.map((a, k) => `<button class="${i === k ? "current" : ""}" onclick="introPage(${k})"><b>0${k + 1}</b>${a[0]}</button>`).join("")}</div>
 <div class="teach"><section class="card viewer"><div class="tools" id="tools"><button onclick="viewMode(0)">◇ 3D model</button><button onclick="viewMode(1)">▷ Video</button><button onclick="tryVR()">◉ VR</button><button id="novaTab" onclick="viewMode(3)">✦ Nova</button><small>Module 0${i + 1} / 03</small></div>
 <div class="screen"><canvas id="nerve" aria-label="Rotate the myelinated axon with arrow keys" tabindex="0"></canvas><div id="tags"></div><video id="film" controls playsinline preload="metadata" aria-label="Captioned lesson on ${q[0]}" ></video></div>
 <div id="novaBar"><button onclick="novaPlay()" id="novaPlay">▷ Play Nova</button><select id="sceneList" aria-label="Jump to a scene" onchange="goNova(+this.value)">${novaScenes.map(([t, s], j) => `<option value="${j}">${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")} · ${s}</option>`).join("")}</select></div><div class="bottom" id="bar"><small>Drag to rotate</small><button aria-label="Zoom out" onclick="adjust(.85)">−</button><button aria-label="Zoom in" onclick="adjust(1.18)">+</button><button aria-label="Reset view" onclick="model.reset();labels=true;paint()">${icon("reset")}</button><button id="run" onclick="toggleRun()">Pause</button></div></section>
 <section class="card read"><div class="row"><div class="eyebrow">Module 0${i + 1}</div>${soundButton}</div><h2>${q[1]}</h2><p>${q[2]}</p><div class="options" id="options"></div><div id="detail" aria-live="polite"></div></section></div>
-<section class="card quiz"><div class="row"><div><div class="eyebrow">Quick check</div><h2>${q[5]}</h2></div><button class="primary" style="white-space:nowrap" onclick="${i === 2 ? "simulation()" : "introPage(" + (i + 1) + ",true)"}">${i === 2 ? "Open simulator" : "Next module"} →</button></div><div class="choices">${q[6].map((s, k) => `<button class="answer" onclick="checkIntro(${k})">${s}</button>`).join("")}</div><div aria-live="polite" id="result"></div></section><footer>Schematic models · Timing and anatomy simplified for learning · Electrical stimulation can send impulses in both directions.</footer>`;
+<section class="card quiz"><div class="row"><div><div class="eyebrow">Quick check</div><h2>${q[5]}</h2></div><button class="primary" style="white-space:nowrap" onclick="${i === 2 ? "guidePage()" : "introPage(" + (i + 1) + ",true)"}">${i === 2 ? "Explore techniques" : "Next module"} →</button></div><div class="choices">${q[6].map((s, k) => `<button class="answer" onclick="checkIntro(${k})">${s}</button>`).join("")}</div><div aria-live="polite" id="result"></div></section><footer>Schematic models · Timing and anatomy simplified for learning · Electrical stimulation can send impulses in both directions.</footer>`;
   setupMovie();
   let canvas = el("nerve");
   try {

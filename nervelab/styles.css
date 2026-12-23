@@ -918,3 +918,402 @@ video {
     padding: 8px 10px;
   }
 }
+/* Nerve technique guide */
+.guidePicker,
+.guideTabs,
+.pick,
+#playStrip,
+.markerRow,
+.key,
+.guideEnd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.guidePicker {
+  padding: 15px 18px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 24px;
+}
+.guideTabs {
+  gap: 4px;
+  padding: 4px;
+  background: #f2f2fa;
+  border-radius: 13px;
+}
+.guideTabs button {
+  font-size: 14px;
+  white-space: nowrap;
+  padding: 10px 14px;
+  color: var(--muted);
+}
+.guideTabs button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 5px #29225316;
+  color: var(--p);
+}
+.pick {
+  flex: auto;
+  justify-content: flex-end;
+  min-width: 0;
+}
+.pick label {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.pick select {
+  font: inherit;
+  font-weight: 600;
+  color: #272440;
+  background: white;
+  border: 1px solid #d8d6e8;
+  border-radius: 10px;
+  min-width: 0;
+  width: 100%;
+  max-width: 510px;
+  padding: 11px;
+}
+.guideGrid {
+  display: grid;
+  grid-template-columns: 1.33fr 1fr;
+  align-items: start;
+  gap: 20px;
+}
+.guideMedia {
+  position: sticky;
+  top: 12px;
+}
+#guideScreen {
+  aspect-ratio: 16/9;
+}
+#guideScreen video {
+  cursor: pointer;
+}
+#guideTools {
+  padding: 13px 14px;
+}
+#guideTools button {
+  font-size: 14px;
+}
+#playStrip {
+  padding: 13px 16px;
+  gap: 14px;
+}
+#playStrip[hidden],
+#modelStrip[hidden] {
+  display: none;
+}
+#playStrip button {
+  color: white;
+  padding: 8px 10px;
+}
+#playStrip button:first-child {
+  background: #75f1d4;
+  color: #191b38;
+  min-width: 117px;
+  font-size: 14px;
+}
+#playStrip button:last-child {
+  font-size: 23px;
+  line-height: 1;
+  padding: 3px;
+}
+#playStrip button:hover {
+  background: #6953d6;
+  color: white;
+}
+#playStrip input {
+  margin: 0;
+  accent-color: #77e9db;
+  min-width: 40px;
+}
+#guideTime {
+  white-space: nowrap;
+  color: #dedff3;
+  font-size: 13px;
+}
+.key {
+  border-top: 1px solid #ffffff18;
+  justify-content: space-evenly;
+  padding: 14px 8px;
+  gap: 6px;
+  font-size: 13px;
+}
+.key span:before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #58f6d1;
+}
+.key span:nth-child(2):before {
+  background: #efa2ff;
+}
+.key span:nth-child(3):before {
+  background: #a6cafc;
+}
+.key span:nth-child(4):before {
+  background: #ffcf53;
+}
+.markerRow {
+  padding: 0 18px;
+  gap: 8px;
+}
+.markerRow button {
+  background: #33365c;
+  color: #fff;
+  padding: 6px 12px;
+}
+.markerRow button[aria-pressed="true"] {
+  color: #171831;
+  background: #82f6dc;
+}
+#padInfo {
+  padding: 13px 18px 17px;
+  color: #e3e2fb;
+  font-size: 14px;
+}
+.protocol {
+  padding: 22px;
+}
+.protocol h2 {
+  font-size: 24px;
+  margin: 5px 0 2px;
+}
+#guideSteps {
+  display: grid;
+  gap: 4px;
+  margin: 14px -9px -10px;
+}
+#guideSteps button {
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 11px;
+  text-align: left;
+  font-weight: 400;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #51516b;
+}
+#guideSteps b {
+  background: #f0eff9;
+  color: #686684;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: none;
+}
+#guideSteps strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 15px;
+  color: #1f2038;
+}
+#guideSteps [aria-current="step"] {
+  background: #f3efff;
+}
+#guideSteps [aria-current="step"] b {
+  background: var(--p);
+  color: white;
+}
+#guideSteps [aria-current="step"] strong {
+  color: var(--p);
+}
+.guideTip {
+  margin: 20px 0;
+  padding: 20px 23px;
+}
+.guideTip p,
+.guideSources p {
+  margin: 6px 0 12px;
+}
+.guideTip summary,
+.guideSources summary {
+  color: var(--p);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+.guideSources {
+  margin: 24px 0;
+}
+.guideEnd {
+  flex-wrap: wrap;
+}
+nav {
+  gap: 5px;
+}
+nav button {
+  padding-inline: 11px;
+}
+@media (max-width: 1160px) {
+  nav button {
+    font-size: 13px;
+    padding-inline: 7px;
+  }
+  .guideTabs button {
+    padding: 9px;
+    font-size: 13px;
+  }
+  .pick label {
+    display: none;
+  }
+}
+@media (max-width: 1020px) {
+  nav svg {
+    display: none;
+  }
+  .guideGrid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+  .guidePicker {
+    gap: 12px;
+  }
+  .guideTabs button {
+    font-size: 12px;
+  }
+  #guideTools button {
+    font-size: 13px;
+  }
+  .key {
+    font-size: 12px;
+  }
+  .protocol {
+    padding: 16px;
+  }
+}
+@media (max-width: 860px) {
+  header .row {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-top: 10px;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+  }
+  nav button {
+    padding: 10px 1px;
+    font-size: 12px;
+  }
+  .guideGrid {
+    grid-template-columns: 1fr;
+  }
+  .guideMedia {
+    position: static;
+  }
+  .guidePicker {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 11px;
+  }
+  .guideTabs button {
+    flex: 1;
+  }
+  .pick select {
+    max-width: none;
+    font-size: 14px;
+  }
+  .guideEnd button {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .guideTip,
+  .quiz {
+    padding: 16px;
+  }
+}
+@media (max-width: 500px) {
+  nav {
+    gap: 3px;
+  }
+  nav button {
+    font-size: 11px;
+    white-space: normal;
+    line-height: 1.25;
+    min-height: 48px;
+  }
+  nav button:nth-child(n + 4) {
+    width: 48px;
+  }
+  .guideTabs button {
+    padding: 8px 3px;
+    font-size: 11px;
+  }
+  .guideTabs {
+    gap: 2px;
+  }
+  #guideTools {
+    padding: 10px 7px;
+  }
+  #guideTools button {
+    font-size: 12px;
+    padding: 7px 5px;
+  }
+  #playStrip {
+    padding: 10px;
+    gap: 9px;
+  }
+  #playStrip button:first-child {
+    font-size: 12px;
+    min-width: 91px;
+    padding: 8px 5px;
+  }
+  .key {
+    font-size: 10px;
+  }
+  .key span:before {
+    width: 6px;
+    height: 6px;
+    margin-right: 3px;
+  }
+  .markerRow button {
+    padding: 5px 9px;
+  }
+  .markerRow {
+    gap: 5px;
+  }
+  .protocol h2 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 360px) {
+  nav button {
+    font-size: 10px;
+  }
+  .guideTabs button {
+    font-size: 10px;
+  }
+  #guideTime {
+    font-size: 11px;
+  }
+}
+.guideCaution {
+  font-size: 13px;
+  color: #715321;
+  border-left: 3px solid #e2bb60;
+  padding-left: 10px;
+}
+#fullDemo[hidden] {
+  display: none;
+}
+#guideTime {
+  margin-left: auto;
+}
+.guideMedia .markerRow button {
+  opacity: 1;
+}
+.guideMedia button:focus-visible,
+.guideMedia canvas:focus-visible {
+  outline: 3px solid #fcdc7c;
+  outline-offset: -2px;
+}
