@@ -49,7 +49,7 @@ const nerveStudies = [
     answer: "Index finger",
     times: [0.0, 6.829416666666667, 12.452625, 17.516291666666667],
     extra:
-      "Example antidromic setup: 14 cm from wrist cathode to G1, with 4 cm between the recording electrodes. Use the same finger and distance as the reference set.",
+      "This edition measures 13 cm from the wrist cathode to the active ring. Alanazy and colleagues use 14 cm. Interpret timing against the reference data for the distance actually measured.",
     region: "Upper limb",
   },
   {
@@ -103,7 +103,7 @@ const nerveStudies = [
     answer: "Base of digit five",
     times: [0.0, 4.064708333333333, 9.280208333333333, 14.780875],
     extra:
-      "Example antidromic setup: 14 cm from the wrist to G1 and 4 cm between the recording electrodes. Keep the hand warm and the fifth digit supported.",
+      "The book uses 11 cm for digit five. The supplementary sensory study uses 14 cm. Do not apply one protocol’s latency limit to another distance.",
     region: "Upper limb",
   },
   {
@@ -139,51 +139,57 @@ const nerveStudies = [
     view: "Hand dorsum",
     lines: [
       "Support the forearm palm down. Ask for isolated index extension to find the extensor indicis, then relax.",
-      "Record over the extensor indicis on the distal dorsal forearm. Put the reference near the dorsal wrist.",
-      "Stimulate proximally on the dorsal forearm, then near the lateral elbow and at the spiral groove.",
+      "Place G1 over extensor indicis just above the ulnar styloid. Place G2 over the styloid.",
+      "Stimulate in the forearm, then at the lateral elbow. Compare sites below and above the spiral groove.",
       "Look for index extension. Nearby extensors may contribute, so verify the waveform at each site.",
     ],
     points: [
-      [400, 14],
-      [489, 4],
-      [358, -25],
-      [324, 0],
-      [217, -46],
-      [104, -35],
+      [410, 22],
+      [486, 28],
+      [359, -12],
+      [320, 27],
+      [220, -42],
+      [146, -15],
+      [62, -42],
     ],
-    sites: ["Forearm", "Lateral elbow", "Spiral groove"],
+    sites: [
+      "Forearm",
+      "Lateral elbow",
+      "Below spiral groove",
+      "Above spiral groove",
+    ],
     question: "Which movement helps identify the target?",
     wrong: "Thumb opposition",
     answer: "Isolated index extension",
-    times: [0.0, 7.7845, 13.296208333333333, 18.428416666666667],
+    times: [0.0, 7.989083333333333, 13.828791666666667, 19.407208333333333],
     extra:
-      "The radial nerve changes depth along the arm. Use a laboratory-validated extensor indicis montage. Confirm that the distal stimulus is proximal to the motor branch.",
+      "At the elbow, identify the interval between biceps and brachioradialis. Nearby extensor activity can produce an initial positive deflection. A surface tape measure may underestimate the path around the humerus.",
     region: "Upper limb",
   },
   {
     name: "Dorsal ulnar cutaneous",
     kind: "Sensory",
-    target: "Dorsoulnar hand",
+    target: "Dorsal web space",
     view: "Hand dorsum",
     lines: [
       "Rest the hand palm down. Identify the fifth metacarpal on the little finger side.",
-      "Record on the back of the hand over the fifth metacarpal. Place the reference farther toward the little finger.",
-      "Stimulate the distal ulnar forearm above the wrist. Follow the branch as it curves around the ulna.",
+      "Record over the web space between the ring and little fingers. Put the reference farther along the little finger.",
+      "Stimulate just above the ulnar styloid at the wrist. Follow the branch as it curves around the ulna.",
       "Compare the other side. This branch usually leaves the nerve before the wrist canal.",
     ],
     points: [
-      [589, 43],
-      [651, 48],
-      [523, 0],
-      [400, 44],
+      [625, 34],
+      [680, 50],
+      [551, 1],
+      [444, 38],
     ],
     sites: ["Distal forearm"],
     question: "Which surface is recorded?",
     wrong: "Central palm",
     answer: "Back of the hand on the little finger side",
-    times: [0.0, 6.861916666666667, 12.03375, 17.61425],
+    times: [0.0, 7.051708333333333, 12.594291666666667, 17.934166666666666],
     extra:
-      "Compare with the ulnar response at digit five. A preserved dorsal response may help localize a distal lesion, but anatomical variation can affect the result.",
+      "The book uses an 8–10 cm segment from the distal ulnar forearm to the back of the hand. Compare with digit five. A preserved dorsal response may help localize a distal lesion, but anatomical variation can affect the result.",
     region: "Upper limb",
   },
   {
@@ -209,7 +215,7 @@ const nerveStudies = [
     answer: "Lateral",
     times: [0.0, 6.8040416666666665, 11.543833333333334, 16.6695],
     extra:
-      "Example protocol: 10 cm from the elbow crease to G1 and 4 cm from G1 to G2. Use the same geometry on both arms.",
+      "The book uses 12 cm along the line toward the radial pulse. The supplemental sensory study uses 10 cm. Match electrode separation and reference limits to the chosen method.",
     region: "Upper limb",
   },
   {
@@ -220,22 +226,22 @@ const nerveStudies = [
     lines: [
       "Support the arm palm up. Identify the inner forearm on the little finger side.",
       "Record on the medial forearm. Place the reference farther down the same line toward the wrist.",
-      "Stimulate the medial arm just above the elbow, between the biceps and triceps. Measure to G1.",
+      "At the elbow, stimulate halfway between the biceps tendon and the medial epicondyle. Measure along the forearm to G1.",
       "Repeat on the other side at the same distance. Avoid mistaking nearby motor activity for a sensory response.",
     ],
     points: [
       [355, 45],
       [421, 39],
       [259, 0],
-      [174, 44],
+      [218, 32],
     ],
-    sites: ["Medial arm"],
+    sites: ["Medial elbow crease"],
     question: "Which region supplies this response?",
     wrong: "Lateral hand",
     answer: "Medial forearm",
-    times: [0.0, 6.755458333333333, 11.7335, 17.8795],
+    times: [0.0, 6.69575, 11.603208333333333, 18.694625],
     extra:
-      "Document the exact upper arm site and distance. Elbow-crease protocols use a different stimulus location. Do not transfer reference values between them.",
+      "The textbook measures 12 cm toward the ulnar side of the wrist. Alanazy and colleagues use a 10 cm protocol. Match the distance on both sides.",
     region: "Upper limb",
   },
   {
@@ -315,7 +321,7 @@ const nerveStudies = [
     answer: "Extensor digitorum brevis",
     times: [0.0, 6.60225, 10.99175, 17.855208333333334],
     extra:
-      "Example protocol: 8 cm from ankle to G1 and 8 cm across the fibular head. Stimulate lateral to the tibialis anterior tendon at the ankle. Distinguish the long leg segment from the short knee segment.",
+      "The book uses 9 cm from ankle to G1 and 10–12 cm across the knee. Alanazy and colleagues use 8 cm for each of these two distances. Keep the long leg segment separate from the short knee segment.",
     region: "Lower limb",
   },
   {
@@ -342,7 +348,7 @@ const nerveStudies = [
     answer: "Ankle dorsiflexion",
     times: [0.0, 6.676958333333333, 11.036416666666666, 17.5375],
     extra:
-      "The foot recording and the shin recording sample different branches. Use separate reference data and measure the knee segment with the leg in the same position at both sites.",
+      "The book measures 10–12 cm around the knee between stimulation sites. Tibialis anterior and the foot muscle sample different branches. Interpret each recording with the appropriate reference data.",
     region: "Lower limb",
   },
   {
@@ -369,7 +375,7 @@ const nerveStudies = [
     answer: "Behind the medial malleolus",
     times: [0.0, 4.784625, 11.438583333333334, 16.358],
     extra:
-      "Example protocol: measure 8 cm from behind the medial malleolus to G1. Follow the nerve path around the ankle. The proximal site is at the middle of the posterior knee crease.",
+      "The book uses a 9 cm distal distance, with G1 near the navicular prominence. The supplemental motor study uses 8 cm. A smaller proximal response alone does not establish conduction block.",
     region: "Lower limb",
   },
   {
@@ -447,31 +453,31 @@ const nerveStudies = [
     answer: "Anterior to the medial malleolus",
     times: [0.0, 5.667791666666667, 10.893, 17.081208333333333],
     extra:
-      "Use reference values for the chosen ankle montage. An alternative recording near the knee has different landmarks and cannot be interpreted using ankle data.",
+      "The book uses 14 cm from the medial calf to the ankle, between the medial malleolus and the tibialis anterior tendon. Compare both sides. Small or absent responses can occur in healthy adults.",
     region: "Lower limb",
   },
   {
     name: "Femoral",
     kind: "Motor",
-    target: "Vastus medialis",
+    target: "Rectus femoris",
     view: "Anterior thigh",
     lines: [
-      "Support the thigh with the knee slightly bent. Brief knee extension helps locate the inner quadriceps.",
-      "Record from vastus medialis and place G2 distally near the medial patella.",
+      "Support the leg and relax the thigh. Identify the front of the thigh between the groin crease and the knee.",
+      "Place G1 over rectus femoris halfway down the anterior thigh. Place G2 over a bony point at the knee.",
       "In this specialist study the examiner stimulates the femoral nerve below the inguinal ligament, lateral to the femoral artery.",
       "Compare sides with the same electrode positions. Confirm a quadriceps response and check for incomplete activation.",
     ],
     points: [
-      [496, 47],
-      [626, 24],
-      [344, -22],
+      [376, 0],
+      [626, 0],
+      [275, -36],
       [136, 4],
     ],
     sites: ["Femoral triangle"],
     question: "Which target belongs to the quadriceps?",
     wrong: "Tibialis anterior",
-    answer: "Vastus medialis",
-    times: [0.0, 6.490333333333333, 11.166, 17.646],
+    answer: "Rectus femoris",
+    times: [0.0, 6.981208333333333, 13.280958333333333, 19.804125],
     extra:
       "Use the same recording muscle and stimulus geometry on both sides. A single groin stimulus documents a response and latency, without isolating a motor conduction velocity.",
     region: "Lower limb",
@@ -551,7 +557,7 @@ const nerveStudies = [
     answer: "Respiratory phase",
     times: [0.0, 7.604833333333334, 14.453666666666667, 21.441416666666665],
     extra:
-      "This model shows one example of surface recording. Respiratory motion and volume-conducted activity can mimic a response. Specialist supervision and an approved respiratory study protocol are essential.",
+      "The illustrated chest montage uses an active electrode above the xiphoid and a reference on the anterior costal margin, 16 cm apart in this edition. This specialist procedure requires a safety review, particularly for cardiac devices and neck lines. Respiratory motion and nearby muscle activity can mimic a response.",
     region: "Special studies",
   },
 ];

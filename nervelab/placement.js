@@ -146,7 +146,7 @@ function placementModel(canvas, id, s, choose) {
       [711, 0, 53, 47],
       [748, 0, 0, 0],
     ]);
-    bulb(493, 39, 44, 82, 46, 43, skin, 0.14);
+    bulb(376, 0, 60, 164, 57, 48, skin, 0);
     bulb(626, 0, 45, 40, 42, 28);
   } else if (id === 18) {
     bulb(474, 0, 0, 164, 154, 119);
@@ -239,7 +239,15 @@ function placementModel(canvas, id, s, choose) {
   const route = [...s.points.slice(3).reverse(), s.points[0]];
   line(route, mat(0xffb331), 0.048, 0.035);
   const markers = [],
-    hues = ["#58f6d1", "#efa2ff", "#a6cafc", "#ffcf53", "#ffcf53", "#ffcf53"];
+    hues = [
+      "#58f6d1",
+      "#efa2ff",
+      "#a6cafc",
+      "#ffcf53",
+      "#ffcf53",
+      "#ffcf53",
+      "#ffcf53",
+    ];
   function label(word, color, point, w, h) {
     let cv = document.createElement("canvas");
     cv.width = 512;
@@ -287,7 +295,7 @@ function placementModel(canvas, id, s, choose) {
     ctx.fillStyle = "#181433";
     ctx.font = "bold 63px Arial";
     ctx.textAlign = "center";
-    ctx.fillText(["G1", "G2", "G", "S1", "S2", "S3"][j], 64, 86);
+    ctx.fillText(["G1", "G2", "G", "S1", "S2", "S3", "S4"][j], 64, 86);
     let texture = new T.CanvasTexture(cv);
     texture.colorSpace = T.SRGBColorSpace;
     let marker = new T.Sprite(

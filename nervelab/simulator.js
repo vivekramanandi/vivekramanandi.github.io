@@ -268,7 +268,7 @@ function render(animate = false) {
   ]
     .map(([k, v, u]) => `<div>${k}<br><strong>${v}</strong> ${u}</div>`)
     .join("")}</div></section></div>
-<section id="task" class="card task" aria-live="polite"></section><footer>Educational simulation only · Simplified values for practice · No patient care decisions</footer>`;
+<section id="task" class="card task" aria-live="polite"></section>${citations("simulation", n)}`;
   taskView();
 }
 function speed() {
@@ -463,7 +463,12 @@ function show(title, html) {
     '</h2><button aria-label="Close" onclick="modal.close()">' +
     icon("close") +
     "</button></div>" +
-    html;
+    html +
+    (title === "Case library"
+      ? citations("library")
+      : title === "Study guide"
+        ? citations("guide")
+        : "");
   modal.showModal();
   modal.scrollTop = 0;
 }

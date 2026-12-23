@@ -40,3 +40,9 @@ From the portfolio root, use a static server with HTTP byte-range support for vi
 - `vendor/three.min.js` contains Three.js r160 and its MIT license notice.
 
 Scores and audio preferences use local browser storage. The app has no account system, patient data entry or external API requirement.
+
+## Attribution and teaching sources
+
+© 2026 Dr Vivek H Ramanandi. All rights reserved for original protectable content. Third-party software and materials retain their own licences. AI tools assisted with development and educational content. This simulation is for supervised education only and cannot certify competence.
+
+The disclosure banner and medical disclaimer follow Pulse Lab’s format. The section-specific reading lists in `notices.js` use printed page numbers from Preston DC and Shapiro BE, *Electromyography and Neuromuscular Disorders: Clinical-Electrophysiologic Correlations*, second edition, Elsevier Butterworth-Heinemann, 2005. The technique notes distinguish examples from other published protocols. Keep the book and its private file links out of the public distribution.

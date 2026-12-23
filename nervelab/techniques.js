@@ -52,10 +52,8 @@ function guidePage(i = guideNumber, top = true) {
  <div class="row guideEnd"><button class="outline" onclick="${i ? "guidePage(" + (i - 1) + ")" : "introPage(2,true)"}">← ${i ? "Previous study" : "Fundamentals"}</button>
  ${[0, 1, 2].includes(i) ? `<button class="outline" onclick="start(${direct})">${label} →</button>` : ""}
  <button class="primary" onclick="${i === 20 ? "simulation()" : "guidePage(" + (i + 1) + ")"}">${i === 20 ? "Start simulator" : "Next study"} →</button></div>
- <details class="guideSources"><summary>Sources and scope</summary><p>These original teaching examples cover selected surface studies. They simplify the anatomy and do not show every variant or prescribe patient-specific settings. The four steps for each study describe the video steps. The simulator uses separate fictional cases.</p>
- <p>Preston DC and Shapiro BE, <a href="https://www.us.elsevierhealth.com/electromyography-and-neuromuscular-disorders-9780323661805.html" target="_blank" rel="noopener">Electromyography and Neuromuscular Disorders, 4th edition</a>. The grouping follows the published contents for chapters 10 and 11. <a href="https://www.us.elsevierhealth.com/media/wysiwyg/us/pdf/sample-chapter-20-9780323661805.pdf" target="_blank" rel="noopener">Chapter 20, Box 20.2</a> supports routine median, ulnar and superficial radial examples.</p>
- <p>Example distances and recording sites come from the methods of the open-access studies on <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8015621/" target="_blank" rel="noopener">motor conduction</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8015524/" target="_blank" rel="noopener">sensory conduction</a>. Other montages are illustrative and require local validation.</p></details>
- <footer>Educational models only · Practice on patients requires qualified clinical supervision</footer>`;
+
+ ${citations("techniques", i)}`;
   const f = el("film");
   saveSound();
   updateCount();

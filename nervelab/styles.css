@@ -1317,3 +1317,128 @@ nav button {
   outline: 3px solid #fcdc7c;
   outline-offset: -2px;
 }
+.disclosure,
+.rightsBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3px 16px;
+}
+.disclosure {
+  background: #e5f4f1;
+  color: #153e42;
+  padding: 9px 4%;
+  text-align: center;
+  font: 500 13px/1.5 system-ui;
+  border-bottom: 1px solid #c9e2df;
+}
+.disclosure button,
+.legalLink {
+  border: 0;
+  color: #005f57;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: transparent;
+  padding: 2px 4px;
+  font: 650 13px/1.5 system-ui;
+}
+.sectionNotes {
+  border-top: 1px solid #dddfea;
+  margin: 22px auto 0;
+  padding: 16px 0 26px;
+  color: #51536c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.sectionNotes p {
+  margin: 0;
+  color: inherit;
+}
+.reading {
+  margin: 14px auto;
+  padding: 11px 16px;
+  text-align: left;
+  border-radius: 12px;
+  border: 1px solid #e3e3ef;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.reading summary {
+  font-weight: 650;
+  color: #5238b8;
+  cursor: pointer;
+}
+.reading ol {
+  padding-left: 21px;
+  margin: 9px 0;
+}
+.reading li + li {
+  margin-top: 6px;
+}
+.reading a {
+  color: #5037ad;
+  text-underline-offset: 2px;
+}
+.rightsBar {
+  color: #262849;
+}
+.sectionNotes small {
+  display: block;
+  max-width: 800px;
+  font-size: 12px;
+  margin: 5px auto;
+}
+#modal .sectionNotes {
+  padding-bottom: 0;
+}
+#modal .reading {
+  background: #f7f7fc;
+}
+#legal {
+  max-height: 88vh;
+}
+#legal p {
+  color: #42445d;
+}
+@media (max-width: 600px) {
+  .disclosure {
+    font-size: 12px;
+    padding: 6px 10px;
+    gap: 0 8px;
+  }
+  .disclosure button {
+    font-size: 12px;
+  }
+  .sectionNotes {
+    text-align: left;
+  }
+  .rightsBar {
+    justify-content: flex-start;
+  }
+  .sectionNotes .legalLink {
+    padding-left: 0;
+  }
+}
+@media print {
+  .disclosure button,
+  .legalLink,
+  dialog:not([open]) {
+    display: none;
+  }
+  footer,
+  .disclosure {
+    color: black;
+    break-inside: avoid;
+  }
+  .reading:not([open])::details-content {
+    content-visibility: visible;
+  }
+  @page {
+    margin: 18mm 14mm;
+    @bottom-center {
+      content: "© 2026 Dr Vivek H Ramanandi · AI-generated educational material · No clinical advice";
+      font: 9pt sans-serif;
+    }
+  }
+}
