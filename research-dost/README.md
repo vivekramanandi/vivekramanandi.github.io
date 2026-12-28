@@ -7,3 +7,11 @@ The guide uses Three.js r160 and browser speech synthesis. Videos include synthe
 Advanced calculators and two-step exercises use #calculator/10 to #calculator/16 and #practice/10 to #practice/16. The teaching examples cover log-rank survival, non-inferiority in survival, means and binary outcomes, equivalence, ANCOVA and Poisson rates. See the method-specific limitations and references in each panel.
 
 Use #randomization/0 through #randomization/2 for simple, permuted block and stratified block allocation exercises. The browser generates ephemeral draws using Web Crypto. No assignment concealment, persistent records or validation for real trial use.
+
+## Narrated library and quiz
+
+The first four foundation lessons remain at #learn/0 to #learn/3. Study videos follow calculator order at #learn/4 through #learn/20. Simple, permuted block, stratified block and random integer lessons are at #learn/21 through #learn/24. The 3D Research Dost character accompanies prerecorded synthetic narration. Transcripts appear beneath each video.
+
+The 54-question bank includes a 12-question foundation round and two items for each new case. Use #quiz/0 to #quiz/20 for the case pairs or #quiz for shuffled rounds. Audio auto-play depends on browser policy. Native audio controls allow manual replay. No results are uploaded.
+
+The clinical rows in course.js and cases.json contain title, first prompt, correct answer, two distractors, explanation, visual cue, second prompt, correct answer, two distractors and explanation. The media folder uses zero-based case numbers and four narration segments per case. Foundation quiz audio uses an f prefix.

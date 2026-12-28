@@ -40,7 +40,7 @@ shape(body,white,-1.54,-2.04,1.13,.4,.87,.44,-.49)
 shape(body,0x138883,.84,-1.7,.71,.23,.145,.052,0,new T.BoxGeometry(2,2,2))
 scene.add(new T.HemisphereLight(0xfffaff,0xb9caff,1.88))
 let sun=new T.DirectionalLight(0xffeee1,2.35);sun.position.set(-3,6,5);scene.add(sun)
-function animate(t){t/=1000;let active=window.speechSynthesis?.speaking||document.querySelector('video')?.paused===false
+function animate(t){t/=1000;let active=window.speechSynthesis?.speaking||document.querySelector('video,audio')?.paused===false
 head.rotation.y=-.18+.09*Math.sin(t);head.rotation.z=.06*Math.cos(t);glass.position.y=-.34+.13*Math.sin(t*1.4)
 mouth.scale.y=active?.115+.062*Math.sin(t*19):.11
 eyes.forEach(e=>e.scale.y=t%4<.12?.1:1);renderer.render(scene,camera);setTimeout(()=>requestAnimationFrame(animate),45)}
