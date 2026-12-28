@@ -1,41 +1,30 @@
-const references = [
- ['Schoenfeld DA. Sample-size formula for the proportional-hazards regression model. Biometrics, 1983;39:499–503.', 'https://doi.org/10.2307/2531021'],
- ['FDA. Non-Inferiority Clinical Trials to Establish Effectiveness, 2016. Margin selection and interpretation.', 'https://www.fda.gov/media/78504/download'],
- ['Chow, Shao, Wang & Lokhnygina. Sample Size Calculations in Clinical Research, 3rd ed. Normal approximations and trial designs.', 'https://doi.org/10.1201/9781315183084'],
- ['Schuirmann DJ. Two one-sided tests for assessing equivalence. J Pharmacokinet Biopharm, 1987;15:657–680.', 'https://doi.org/10.1007/BF01068419'],
- ['Borm, Fransen & Lemmens. A simple sample size formula for analysis of covariance in randomized clinical trials. J Clin Epidemiol, 2007;60:1234–1238.', 'https://doi.org/10.1016/j.jclinepi.2007.02.006'],
- ['For overdispersed counts — Sample size calculation for comparing two negative binomial rates. Statistics in Medicine. Alternative model only.', 'https://doi.org/10.1002/sim.5947']
-]
-function reading(ids){
- return '<ul>'+ids.map(i=>'<li><a href="'+references[i][1]+'">'+references[i][0]+'</a></li>').join('')+'</ul>'
-}
 const survivalNote='Assumes proportional hazards, independent censoring and equal allocation. Estimate the pooled event fraction by the analysis date from accrual, follow-up and censoring. Include losses there once. Check competing risks, delayed effects and calendar feasibility separately.'
 const niNote='Justify the margin before enrollment using historical control evidence and clinical judgment. Assess assay sensitivity, constancy and both intention-to-treat and per-protocol analyses. A nonsignificant superiority test cannot establish non-inferiority.'
 const advanced=[
  ['Survival analysis · log-rank','Compare time to first readmission after cardiac rehabilitation. A hazard ratio below 1 favors rehabilitation.',
  ['Expected hazard ratio|0.75','Pooled observed events (%)|40'],
- 'D = 4(Z + B)² / ln(HR)². Divide D by the event fraction to plan enrollment.',survivalNote,[0]],
+ 'D = 4(Z + B)² / ln(HR)². Divide D by the event fraction to plan enrollment.',survivalNote],
  ['Non-inferiority · survival','Can shorter cancer treatment preserve progression-free survival? The upper confidence bound for the experimental-to-control hazard ratio must be below M.',
  ['Expected hazard ratio|1','Upper HR margin M|1.3','Pooled observed events (%)|50'],
- 'D = 4(Z + B)² / ln(M/HR)². The expected HR must be below M.',survivalNote+' '+niNote,[0,1,2]],
+ 'D = 4(Z + B)² / ln(M/HR)². The expected HR must be below M.',survivalNote+' '+niNote],
  ['Non-inferiority · means','Can home rehabilitation preserve walking distance? Higher is better. The lower confidence bound for home minus clinic must exceed −M.',
  ['Common SD (m)|50','Allowable deficit M (m)|20','Expected home minus clinic (m)|-5'],
- 'n = 2σ²(Z + B)² / (M + Δ)² per arm. Δ is the signed expected difference.',niNote+' Assumes independent observations and common variance.',[1,2]],
+ 'n = 2σ²(Z + B)² / (M + Δ)² per arm. Δ is the signed expected difference.',niNote+' Assumes independent observations and common variance.'],
  ['Non-inferiority · binary','Can a shorter antibiotic course preserve cure rates? The lower confidence bound for short minus standard must exceed −M.',
  ['Standard cure (%)|90','Short-course cure (%)|88','Margin M (percentage points)|8'],
- 'n = (Z + B)² [p₀(1−p₀) + p₁(1−p₁)] / (M + p₁ − p₀)² per arm. Convert rates and margin to fractions.',niNote+' Unpooled Wald approximation. Verify with a score method such as Farrington–Manning, especially near 0 or 100%.',[1,2]],
+ 'n = (Z + B)² [p₀(1−p₀) + p₁(1−p₁)] / (M + p₁ − p₀)² per arm. Convert rates and margin to fractions.',niNote+' Unpooled Wald approximation. Verify with a score method such as Farrington–Manning, especially near 0 or 100%.'],
  ['Equivalence · two one-sided tests','Compare two independent physiotherapy programs on a function scale. Assume equal true means. The entire confidence interval must fall inside ±M.',
  ['Common SD (points)|12','Symmetric margin M (points)|5'],
  'n = 2σ²(Z + B)² / M² per arm. For joint power at zero difference use B = Φ⁻¹((1 + power)/2).',
- 'Known-variance normal approximation for symmetric bounds. Justify both margins. Nonzero expected differences require a different power calculation. This is not a regulatory bioequivalence calculation.',[2,3]],
+ 'Known-variance normal approximation for symmetric bounds. Justify both margins. Nonzero expected differences require a different power calculation. This is not a regulatory bioequivalence calculation.'],
  ['ANCOVA · baseline adjustment','Compare follow-up grip strength between randomized groups, adjusting for baseline strength.',
  ['Follow-up SD (kg)|10','Target difference (kg)|4','Baseline–follow-up correlation|0.6'],
  'n = 2σ²(1 − r²)(Z + B)² / Δ² per arm.',
- 'Large-sample estimate with one baseline covariate, common linear slope and constant residual variance. Check the correlation in comparable data and allow for missing baseline measures and small-sample degrees of freedom.',[4]],
+ 'Large-sample estimate with one baseline covariate, common linear slope and constant residual variance. Check the correlation in comparable data and allow for missing baseline measures and small-sample degrees of freedom.'],
  ['Poisson · incidence rates','Compare exacerbations per person-year in two asthma treatment arms with equal observation time.',
  ['Control rate per person-year|1.2','Treatment rate per person-year|0.9','Observed years per completer|1'],
  'n = (Z + B)²(1/λ₀ + 1/λ₁) / [t × ln(λ₁/λ₀)²] per arm.',
- 'Log rate-ratio Wald approximation using alternative variance. Assumes independent Poisson increments and constant rates. For overdispersion, correlated recurrences or variable exposure use a model-specific calculation. Count lost exposure only once.',[2,5]]
+ 'Log rate-ratio Wald approximation using alternative variance. Assumes independent Poisson increments and constant rates. For overdispersion, correlated recurrences or variable exposure use a model-specific calculation. Count lost exposure only once.']
 ]
 function advancedPlan(j,values,alpha,power,loss){
  const [a,b,c]=values, survival=j<2
@@ -85,7 +74,7 @@ function advancedPlan(j,values,alpha,power,loss){
  ]}
 }
 function advancedLab(practice,i){
- const j=i-10, [title,caseText,fields,formula,limits,ids]=advanced[j]
+ const j=i-10, [title,caseText,fields,formula,limits]=advanced[j]
  const survival=j<2,one=j>=1&&j<=4
  const unit=survival?'Required events across both arms':'Completers per arm'
  const mode=practice?'practice':'calculator'
@@ -107,7 +96,7 @@ function advancedLab(practice,i){
  <a href="#${practice?'calculator':'practice'}/${i}">${practice?'Open calculator':'Practice this design'} →</a>
  </div></div><div class="panel advanced"><h3>Assumptions and limitations</h3><p>${limits}</p>
  <p>Educational approximation only. These fictional values and margins are examples. Confirm the protocol, effect assumptions and operating characteristics with a trial statistician before recruitment.</p>
- <h3>Further reading</h3>${reading(ids)}</div><div id="simulation"></div>`
+ ${citeTopic(i+4)}</div><div id="simulation"></div>`
  $('design').onchange=e=>location.hash=mode+'/'+e.target.value
  $('resetCase').onclick=render
  const out=$('result')

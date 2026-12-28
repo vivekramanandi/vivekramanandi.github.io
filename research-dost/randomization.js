@@ -47,7 +47,7 @@ function randomization(key){
  <section class="panel advanced"><h3>Allocation and concealment</h3>
  <p>Sampling determines who enters a study. Randomization assigns treatment after enrollment. An unfinished block may leave unequal counts. Fixed blocks can make future assignments predictable.</p>
  <p>Teaching only. This visible sequence has no allocation concealment or audit trail. Never enter patient identifiers or use this tool to assign real treatments. Use an independently managed, validated system with a prespecified protocol.</p>
- <a href="https://doi.org/10.1016/S0140-6736(02)07683-3">Schulz & Grimes. Generation of allocation sequences in randomised trials. Lancet, 2002.</a></section>
+ ${citeTopic(21+m)}</section>
  <a class="btn" href="#practice">Guided practice →</a>`
  $('allocation').onchange=e=>location.hash='randomization/'+e.target.value
  $('roll').onclick=()=>{

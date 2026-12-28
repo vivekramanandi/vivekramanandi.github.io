@@ -295,7 +295,7 @@ const clinical=[
  ]
 ]
 function stopMedia(){
- document.querySelectorAll('video,audio').forEach(el=>el.pause())
+ document.querySelectorAll('#page video,#page audio').forEach(el=>el.pause())
 }
 function toolRoute(n){
  return n<17?'calculator/'+n:'randomization/'+(n===20?0:n-17)
@@ -314,30 +314,27 @@ function watchLesson(key){
   return '<details '+(g===group?'open':'')+'><summary>'+labels[g]+' · '+(end-start)+'</summary>'+all.slice(start,end).map(([title],k)=>
    '<a '+(id===start+k?'class="current" aria-current="page"':'')+' href="#learn/'+(start+k)+'"><span>'+String(start+k+1).padStart(2,'0')+'　'+title+'</span><time>'+lessonClock(filmIndex[start+k][0])+'</time></a>').join('')+'</details>'
  }).join('')
- const transcript=chapters.map(([at,label,words],idx)=>'<section><button data-seek="'+idx+'">'+lessonClock(at)+'　'+label+'</button><p>'+words+'</p></section>').join('')
  page.innerHTML=`<div class="library"><section class="player"><small>LESSON ${id+1} OF 25　 /　 ${labels[group].toUpperCase()}　 /　 ${lessonClock(duration)}</small>
  <h2>${topic[0]}</h2>
- <video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}.mp4"><track kind="captions" srclang="en" label="English" src="${clip}.vtt"></video>
+ <video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}.mp4?v=5"><track kind="captions" srclang="en" label="English" src="${clip}.vtt?v=5"></video>
  <div class="chapterbox"><label>Jump to a chapter${select('chapter',chapters.map(([at,label])=>lessonClock(at)+'　'+label))}</label></div>
  <div class="controls"><a class="btn" href="#quiz/${n<0?'foundations':n}">Quiz this topic</a>
  ${n>=0?'<a href="#'+toolRoute(n)+'">'+(n<17?'Open calculator':'Try randomization')+'</a>':''}
  ${id<24?'<a href="#learn/'+(id+1)+'">Next lesson →</a>':''}</div>
- <details class="transcript"><summary>Research Dost · Interactive transcript</summary>${transcript}</details>
+ ${explain(id)}
  <p>Research Dost uses a synthetic teaching voice. These simulated examples illustrate planning assumptions. Check the method with a statistician before recruitment. <a href="#sources">References</a></p></section>
  <label class="mobileList">Lesson library ${select('pickLesson',all.map(([t],i)=>(i+1)+' · '+t+' ('+lessonClock(filmIndex[i][0])+')'),id)}</label><section class="playlist panel"><h3>Lesson library</h3>${menu}</section></div>`
- const video=document.querySelector('video')
- video.onplay=()=>speech?.cancel()
+ const video=page.querySelector('video')
+
  function jump(ch){
   video.currentTime=chapters[ch][0]
   video.scrollIntoView({block:'center'})
   video.play().catch(()=>{})
  }
  $('chapter').onchange=e=>jump(+e.target.value)
- page.querySelectorAll('[data-seek]').forEach(b=>b.onclick=()=>jump(+b.dataset.seek))
  video.ontimeupdate=()=>{
   const current=chapters.reduce((last,c,i)=>c[0]<=video.currentTime?i:last,0)
   if(document.activeElement!==$('chapter'))$('chapter').value=current
-  page.querySelectorAll('[data-seek]').forEach((btn,i)=>btn.classList.toggle('now',i===current))
  }
  $('pickLesson').onchange=e=>location.hash='learn/'+e.target.value
 
@@ -392,7 +389,7 @@ function runRound(pool,voice){
  const deck=shuffle(pool),missed=[]
  let j=0,correct=0,streak=0,best=0
  function step(){
-  stopMedia();speech?.cancel()
+  stopMedia();
   if(j===deck.length){
    page.innerHTML=`<section class="panel quiz"><small>ROUND COMPLETE · BEST STREAK ${best}</small><h2>${10*correct} / ${10*j} points</h2>
    <p>${correct} of ${j} correct. ${missed.length?'Revisit these cases or try the missed questions again.':'Perfect round! All cases solved.'}</p>
@@ -410,10 +407,10 @@ function runRound(pool,voice){
   <label><input id="autoVoice" type="checkbox" ${voice?'checked':''}> Auto narration</label></div>
   ${shuffle([a,b,c]).map(x=>'<button class="choice">'+x+'</button>').join('')}<div id="answer" aria-live="polite"></div></section>`
   const player=document.querySelector('audio')
-  player.onplay=()=>speech?.cancel()
+
   function speak(part){
-   player.src='media/'+card.audio[part]+'.mp3'
-   if(voice){speech?.cancel();player.play().catch(()=>{})}
+   player.src='media/'+card.audio[part]+'.mp3?v=5'
+   if(voice){player.play().catch(()=>{})}
   }
   $('autoVoice').onchange=e=>{voice=e.target.checked;if(!voice)player.pause();else player.play().catch(()=>{})}
   speak(0)

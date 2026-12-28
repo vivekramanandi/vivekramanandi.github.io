@@ -1,23 +1,23 @@
 # SampleLab with Research Dost
 
-Static educational site. Upload the folder contents to GitHub Pages or serve locally with python -m http.server 8000. No build step or API key. Start at index.html. Share direct links with #learn/0 through #learn/3, #calculator/0 through #calculator/9, #practice/0 through #practice/9, #quiz and #sources.
+Static teaching site. Serve this directory over HTTPS with MP4 byte ranges enabled. No application server, account, or API key is required. All paths are relative to this directory.
 
-The guide uses Three.js r160 and browser speech synthesis. Videos include synthetic speech and visible captions. The ANOVA power calculation uses jStat 1.9.6. See the bundled license files. Review the educational limitations under Sources before using estimates. No personal records are required.
+## Learning
 
-Advanced calculators and two-step exercises use #calculator/10 to #calculator/16 and #practice/10 to #practice/16. The teaching examples cover log-rank survival, non-inferiority in survival, means and binary outcomes, equivalence, ANCOVA and Poisson rates. See the method-specific limitations and references in each panel.
+The library starts at #learn. Lessons 0–3 cover foundations, 4–20 cover the 17 designs, and 21–24 cover simple allocation, permuted blocks, stratified blocks and the integer generator. Each number is directly accessible, for example #learn/14.
 
-Use #randomization/0 through #randomization/2 for simple, permuted block and stratified block allocation exercises. The browser generates ephemeral draws using Web Crypto. No assignment concealment, persistent records or validation for real trial use.
+Each MP4 under films/ combines an animated 3D presenter, illustrated clinical calculations, visible captions and a synthetic male teaching voice. The presenter is a stylized likeness. Speech energy and spectral cues drive the animated mouth. The chapter clock drives poses, expressions and gestures. The media uses H.264 and AAC, with separate English WebVTT files. films/index.js stores durations and chapter labels. walkthrough.js contains the written step-by-step examples. The original short clips at their old URLs are retained for compatibility and are not the current lesson player sources.
 
-## Narrated library and quiz
+The navigation and quiz use the same neural voice as the full lessons. host/ contains the guide clips. The audio was synthesized using Piper en_US-bryce-medium, whose model card identifies the training dataset as public domain. The presenter’s voice is synthetic and does not replicate a real person’s voice from the supplied images.
 
-The first four foundation lessons remain at #learn/0 to #learn/3. Study videos follow calculator order at #learn/4 through #learn/20. Simple, permuted block, stratified block and random integer lessons are at #learn/21 through #learn/24. The 3D Research Dost character accompanies prerecorded synthetic narration. Transcripts appear beneath each video.
+## Practice and assessment
 
-The 54-question bank includes a 12-question foundation round and two items for each new case. Use #quiz/0 to #quiz/20 for the case pairs or #quiz for shuffled rounds. Audio auto-play depends on browser policy. Native audio controls allow manual replay. No results are uploaded.
+The #calculator/0 through #calculator/16 and #practice/0 through #practice/16 routes cover the same designs. Use #randomization/0 through #randomization/2 for the allocation exercises. The integer generator is included in the randomization lab. No allocation concealment or clinical audit trail is provided.
 
-The clinical rows in course.js and cases.json contain title, first prompt, correct answer, two distractors, explanation, visual cue, second prompt, correct answer, two distractors and explanation. The media folder uses zero-based case numbers and four narration segments per case. Foundation quiz audio uses an f prefix.
+The #quiz page includes 12 foundation questions and 42 clinical questions. Use #quiz/0 through #quiz/20 for individual case pairs. Clinical audio files in media/ use a zero-based case number followed by a segment number. Foundation audio files have the prefix f. No quiz results are uploaded.
 
-## Full lessons
+## Evidence and safety
 
-The Learn player uses films/0.mp4 through films/24.mp4 with AAC neural narration, animated diagrams, visible sentence captions and separate English WebVTT tracks. films/index.js contains segment start times in seconds, chapter labels and the spoken transcript. Serve MP4 with byte-range support for reliable seeking. The original short recordings remain available at their existing URLs for compatibility. Quiz clips are unchanged.
+The Vancouver bibliography in references.js is shared by the lessons, planning tools and #sources page. The site-wide disclaimer is in index.html. Only use simulated or aggregate teaching data. Clinical research requires appropriate statistical, ethical and professional review.
 
-Narration for the extended lessons uses Piper's en_US-ljspeech-medium neural voice, trained on the public-domain LJ Speech dataset. The lessons use simulated examples and are educational approximations. See the reference page and method-specific calculator notes.
+The ANOVA calculator uses jStat 1.9.6. See the bundled third-party licenses. The site does not require WebGL to play the 3D presenter videos.
