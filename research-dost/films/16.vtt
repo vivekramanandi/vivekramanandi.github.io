@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.788
+Imagine you are planning this study with your clinical team.
+
+00:00:06.788 --> 00:00:14.254
+As we work through the example, keep an eye on who gets counted, and why.
+
+00:00:14.254 --> 00:00:21.723
+Home visits reduce travel, but patients still need confidence that mobility will be preserved.
+
+00:00:21.723 --> 00:00:24.932
+The outcome is walking distance in metres.
+
+00:00:24.932 --> 00:00:29.823
+Define the contrast as home care minus clinic care.
+
+00:00:29.823 --> 00:00:35.815
+A negative number then means the home group walks less.
+
+00:00:35.815 --> 00:00:40.208
+Home rehabilitation may reduce walking distance slightly.
+
+00:00:40.208 --> 00:00:42.290
+Higher scores are better.
+
+00:00:42.290 --> 00:00:48.456
+Which bound for home minus clinic must exceed minus twenty metres?
+
+00:00:48.456 --> 00:00:51.246
+A negative difference favors the clinic.
+
+00:00:51.246 --> 00:00:57.322
+The lower limit describes the largest plausible disadvantage at the chosen confidence level.
+
+00:00:57.322 --> 00:01:02.757
+Prespecify the tolerable deficit using clinical evidence.
+
+00:01:02.757 --> 00:01:09.576
+Suppose prior clinical evidence supports a maximum tolerable deficit of twenty metres.
+
+00:01:09.576 --> 00:01:15.222
+Earlier measurements suggest a common standard deviation of fifty metres.
+
+00:01:15.222 --> 00:01:18.233
+The margin reflects a clinical decision.
+
+00:01:18.233 --> 00:01:22.463
+The standard deviation describes variation among people.
+
+00:01:22.463 --> 00:01:26.087
+One cannot stand in for the other.
+
+00:01:26.087 --> 00:01:30.328
+Expect the home program to perform slightly worse.
+
+00:01:30.328 --> 00:01:32.921
+Put minus five on a number line.
+
+00:01:32.921 --> 00:01:36.756
+Mark the unacceptable boundary at minus twenty.
+
+00:01:36.756 --> 00:01:45.686
+Moving left from minus five toward the boundary reduces the gap that protects us against a wrong conclusion.
+
+00:01:45.686 --> 00:01:49.625
+Only an excessive loss is being ruled out.
+
+00:01:49.625 --> 00:01:56.920
+Use a one sided significance level of two and a half percent and eighty percent power.
+
+00:01:56.920 --> 00:02:04.758
+The normal critical values are approximately one point nine six and point eight four two.
+
+00:02:04.758 --> 00:02:10.648
+Square the common standard deviation and double it for two independent groups.
+
+00:02:10.648 --> 00:02:14.542
+Multiply by the squared sum of critical values.
+
+00:02:14.542 --> 00:02:16.334
+We have the numerator.
+
+00:02:16.334 --> 00:02:22.317
+The denominator is the squared distance between the expected difference and the boundary.
+
+00:02:22.317 --> 00:02:25.998
+Work that out before continuing.
+
+00:02:25.998 --> 00:02:30.135
+Home care is expected to score five metres lower.
+
+00:02:30.135 --> 00:02:35.860
+How far is that expected effect from the minus twenty metre boundary?
+
+00:02:35.860 --> 00:02:39.266
+Subtract the boundary from minus five.
+
+00:02:39.266 --> 00:02:41.952
+The distance is fifteen metres.
+
+00:02:41.952 --> 00:02:44.986
+This gap enters the squared denominator.
+
+00:02:44.986 --> 00:02:53.358
+Planning with twenty metres instead would assume equal means and underestimate the required size.
+
+00:02:53.358 --> 00:02:59.457
+Using full precision gives about a hundred seventy four point four per arm.
+
+00:02:59.457 --> 00:03:02.329
+Round up to a hundred seventy five.
+
+00:03:02.329 --> 00:03:09.078
+With ten percent loss divide by point nine, giving a hundred ninety five recruits per group.
+
+00:03:09.078 --> 00:03:14.872
+Compare both assigned treatment and protocol adherent analyses.
+
+00:03:14.872 --> 00:03:18.034
+Here is a useful exercise.
+
+00:03:18.034 --> 00:03:23.228
+Change just one assumption and predict which way the answer will move.
+
+00:03:23.228 --> 00:03:25.322
+Then check it in the lab.
+
+00:03:25.322 --> 00:03:31.894
+In a real protocol, report both the original assumption and its source.

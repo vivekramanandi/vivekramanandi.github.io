@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.788
+Imagine you are planning this study with your clinical team.
+
+00:00:06.788 --> 00:00:14.254
+As we work through the example, keep an eye on who gets counted, and why.
+
+00:00:14.254 --> 00:00:17.811
+A respiratory clinic follows people with asthma.
+
+00:00:17.811 --> 00:00:21.054
+Someone may have several exacerbations.
+
+00:00:21.054 --> 00:00:24.866
+Specify when a new episode begins and ends.
+
+00:00:24.866 --> 00:00:29.270
+A patient followed for six months contributes half a person year.
+
+00:00:29.270 --> 00:00:34.159
+Two such patients contribute one person year together.
+
+00:00:34.159 --> 00:00:39.167
+An asthma trial counts repeated attacks while observation times differ.
+
+00:00:39.167 --> 00:00:43.707
+What denominator makes rates comparable?
+
+00:00:43.707 --> 00:00:46.498
+Divide events by time at risk.
+
+00:00:46.498 --> 00:00:49.660
+A patient may contribute several attacks.
+
+00:00:49.660 --> 00:00:54.540
+An analysis of whether any attack occurred loses that information.
+
+00:00:54.540 --> 00:01:01.321
+Check whether repeated events show more variation than a Poisson model allows.
+
+00:01:01.321 --> 00:01:06.178
+Assume the control rate is one point two attacks per person year.
+
+00:01:06.178 --> 00:01:10.605
+The new program is expected to reduce that to point nine.
+
+00:01:10.605 --> 00:01:14.255
+Divide point nine by one point two.
+
+00:01:14.255 --> 00:01:21.373
+The rate ratio is point seven five, a relative reduction of one quarter.
+
+00:01:21.373 --> 00:01:24.384
+Take the natural log of the rate ratio.
+
+00:01:24.384 --> 00:01:27.697
+It is negative because the treatment rate is lower.
+
+00:01:27.697 --> 00:01:33.332
+Square the log to get approximately zero point zero eight two eight.
+
+00:01:33.332 --> 00:01:40.043
+This represents the squared separation from equal rates on the log scale.
+
+00:01:40.043 --> 00:01:44.273
+For equal observation time, add the reciprocal rates.
+
+00:01:44.273 --> 00:01:55.945
+Multiply by the squared sum of critical values, about seven point eight five for eighty percent power at five percent two sided significance.
+
+00:01:55.945 --> 00:02:00.973
+The numerator is about fifteen point two six.
+
+00:02:00.973 --> 00:02:03.729
+Divide by the squared log ratio.
+
+00:02:03.729 --> 00:02:08.493
+We need about a hundred eighty five person years per arm.
+
+00:02:08.493 --> 00:02:14.906
+With one full year per completer that means one hundred eighty five people per arm.
+
+00:02:14.906 --> 00:02:20.480
+Compare that planning exercise with this observed clinic rate.
+
+00:02:20.480 --> 00:02:25.232
+A group reports eighteen attacks over thirty person years.
+
+00:02:25.232 --> 00:02:28.855
+What is its incidence rate?
+
+00:02:28.855 --> 00:02:31.669
+Divide eighteen by thirty.
+
+00:02:31.669 --> 00:02:35.214
+The result is six tenths of an attack per person year.
+
+00:02:35.214 --> 00:02:37.644
+This rate is not a probability.
+
+00:02:37.644 --> 00:02:44.333
+Plan with expected rates for both groups and realistic observation time.
+
+00:02:44.333 --> 00:02:49.201
+If a tenth contribute no follow up, recruit two hundred six per group.
+
+00:02:49.201 --> 00:02:54.349
+Do not inflate again for loss already included in observed time.
+
+00:02:54.349 --> 00:03:03.011
+When some patients have many more attacks than expected, consider a negative binomial model for extra variation.
+
+00:03:03.011 --> 00:03:07.972
+Take a moment to write down the result, including its units.
+
+00:03:07.972 --> 00:03:11.355
+Could another researcher reproduce it from your notes?
+
+00:03:11.355 --> 00:03:19.123
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.

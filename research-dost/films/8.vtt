@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.788
+Imagine you are planning this study with your clinical team.
+
+00:00:06.788 --> 00:00:14.254
+As we work through the example, keep an eye on who gets counted, and why.
+
+00:00:14.254 --> 00:00:20.609
+Ask every participant to rate pain on the same scale at baseline and at six weeks.
+
+00:00:20.609 --> 00:00:24.316
+Define improvement as baseline minus follow up.
+
+00:00:24.316 --> 00:00:27.478
+Positive changes then mean less pain.
+
+00:00:27.478 --> 00:00:33.505
+The research question concerns the average of those changes across people.
+
+00:00:33.505 --> 00:00:39.023
+A clinic measures pain before and after therapy in the same patients.
+
+00:00:39.023 --> 00:00:43.367
+Which spread enters the paired calculation?
+
+00:00:43.367 --> 00:00:48.015
+Subtract each baseline score from its own follow up score.
+
+00:00:48.015 --> 00:00:53.371
+The spread of those differences reflects the correlation between measurements.
+
+00:00:53.371 --> 00:00:58.039
+Treating visits as independent ignores this pairing.
+
+00:00:58.039 --> 00:01:01.398
+The first patient improves from eight to five.
+
+00:01:01.398 --> 00:01:04.316
+The second improves from six to four.
+
+00:01:04.316 --> 00:01:07.037
+Their changes are three and two.
+
+00:01:07.037 --> 00:01:09.909
+Keep each person's measurements together.
+
+00:01:09.909 --> 00:01:16.423
+Shuffling the follow up scores would destroy the information carried by the pairs.
+
+00:01:16.423 --> 00:01:24.171
+Suppose both visits have a standard deviation of five and a correlation of zero point two eight.
+
+00:01:24.171 --> 00:01:26.427
+Add the two variances.
+
+00:01:26.427 --> 00:01:32.376
+Subtract twice the correlation times both standard deviations.
+
+00:01:32.376 --> 00:01:36.025
+Fifty minus fourteen leaves thirty six.
+
+00:01:36.025 --> 00:01:39.579
+The square root gives six.
+
+00:01:39.579 --> 00:01:42.996
+The target mean improvement is three points.
+
+00:01:42.996 --> 00:01:46.808
+Divide the standard deviation of change by three.
+
+00:01:46.808 --> 00:01:48.252
+We get two.
+
+00:01:48.252 --> 00:01:50.241
+Square it to get four.
+
+00:01:50.241 --> 00:01:57.533
+Notice there is only one list of change scores, even though we scheduled two visits.
+
+00:01:57.533 --> 00:02:04.515
+For a two sided five percent test with eighty percent power, add the normal critical values.
+
+00:02:04.515 --> 00:02:09.732
+Square this sum before multiplying by the ratio we just calculated.
+
+00:02:09.732 --> 00:02:16.060
+A paired test uses the participant as the unit of analysis.
+
+00:02:16.060 --> 00:02:22.113
+The change score has a standard deviation of six and the target change is three.
+
+00:02:22.113 --> 00:02:32.470
+At eighty percent power and five percent two sided significance, how many complete pairs are needed by normal approximation?
+
+00:02:32.470 --> 00:02:36.491
+Multiply the squared critical value sum by four.
+
+00:02:36.491 --> 00:02:39.572
+Round up to thirty two complete pairs.
+
+00:02:39.572 --> 00:02:43.059
+That means thirty two people with both visits.
+
+00:02:43.059 --> 00:02:46.961
+Allow separately for missed follow up.
+
+00:02:46.961 --> 00:02:52.793
+If one in five pairs will be incomplete, start with forty participants.
+
+00:02:52.793 --> 00:02:57.325
+Retain the link between visits using study identifiers.
+
+00:02:57.325 --> 00:03:01.241
+Improvement alone does not establish a treatment effect.
+
+00:03:01.241 --> 00:03:07.489
+Natural recovery could also explain the change in a study without a control group.
+
+00:03:07.489 --> 00:03:12.450
+Take a moment to write down the result, including its units.
+
+00:03:12.450 --> 00:03:15.832
+Could another researcher reproduce it from your notes?
+
+00:03:15.832 --> 00:03:23.601
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.

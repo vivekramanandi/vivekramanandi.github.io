@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.544
+What would you write in the methods section of a study protocol?
+
+00:00:06.544 --> 00:00:12.164
+Let’s use a clinical example to see where the numbers come from.
+
+00:00:12.164 --> 00:00:15.419
+Start the clock at hospital discharge.
+
+00:00:15.419 --> 00:00:19.336
+A readmission on day forty counts as an event.
+
+00:00:19.336 --> 00:00:27.049
+A patient followed through day ninety without readmission contributes ninety days at risk and is then censored.
+
+00:00:27.049 --> 00:00:32.239
+Record both the elapsed time and the event indicator.
+
+00:00:32.239 --> 00:00:36.295
+A cardiac trial compares time to first readmission.
+
+00:00:36.295 --> 00:00:42.148
+Which count primarily determines power for a log rank test?
+
+00:00:42.148 --> 00:00:45.275
+Plan the required number of events first.
+
+00:00:45.275 --> 00:00:51.281
+People who are censored contribute time at risk but do not supply an observed event.
+
+00:00:51.281 --> 00:00:58.968
+The usual calculation assumes proportional hazards and independent censoring.
+
+00:00:58.968 --> 00:01:08.724
+Suppose the new program reduces the instantaneous readmission hazard by a quarter at each time among people still at risk.
+
+00:01:08.724 --> 00:01:13.082
+That gives a hazard ratio of point seven five.
+
+00:01:13.082 --> 00:01:20.374
+This does not imply a twenty five percentage point reduction in cumulative risk.
+
+00:01:20.374 --> 00:01:26.949
+Under no treatment effect the hazard ratio is one, whose natural logarithm is zero.
+
+00:01:26.949 --> 00:01:31.922
+The difference on the log scale is about minus point two eight eight.
+
+00:01:31.922 --> 00:01:37.601
+Square the difference to get about point zero eight two eight.
+
+00:01:37.601 --> 00:01:44.269
+For equal allocation, multiply the squared sum of normal critical values by four.
+
+00:01:44.269 --> 00:01:53.305
+Five percent two sided significance and eighty percent power give a numerator near thirty one point four.
+
+00:01:53.305 --> 00:01:58.856
+Equal allocation is what gives the multiplier of four.
+
+00:01:58.856 --> 00:02:02.622
+Divide the numerator by the squared log difference.
+
+00:02:02.622 --> 00:02:07.838
+Keeping full precision gives a little over three hundred seventy nine events.
+
+00:02:07.838 --> 00:02:09.143
+Round up.
+
+00:02:09.143 --> 00:02:18.722
+Before calculating people, estimate the pooled event fraction using enrollment dates, follow up length and losses.
+
+00:02:18.722 --> 00:02:22.221
+The trial needs three hundred eighty events.
+
+00:02:22.221 --> 00:02:30.070
+If forty percent of participants have an observed event by analysis, how many people should enter?
+
+00:02:30.070 --> 00:02:34.196
+Divide the required events by the observed event fraction.
+
+00:02:34.196 --> 00:02:40.179
+Plan nine hundred fifty people, or four hundred seventy five per arm.
+
+00:02:40.179 --> 00:02:47.529
+Include losses only once and check whether accrual and follow up support that fraction.
+
+00:02:47.529 --> 00:02:51.863
+What if only one in four people has an observed event?
+
+00:02:51.863 --> 00:02:55.641
+Now the target jumps to fifteen hundred twenty people.
+
+00:02:55.641 --> 00:02:58.315
+Extending follow up might help.
+
+00:02:58.315 --> 00:03:08.881
+If death prevents readmission or the hazards change unevenly over time, review the analysis with a survival specialist.
+
+00:03:08.881 --> 00:03:13.842
+Take a moment to write down the result, including its units.
+
+00:03:13.842 --> 00:03:17.225
+Could another researcher reproduce it from your notes?
+
+00:03:17.225 --> 00:03:24.993
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.

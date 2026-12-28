@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:04.350
+Have a pen handy.
+
+00:00:04.350 --> 00:00:09.764
+We will work through a clinical decision, one step at a time.
+
+00:00:09.764 --> 00:00:15.849
+Try the calculation yourself before I show you the answer.
+
+00:00:15.849 --> 00:00:22.029
+A team compares strength after resistance training, balance training and usual care.
+
+00:00:22.029 --> 00:00:25.098
+Each participant receives one program.
+
+00:00:25.098 --> 00:00:27.412
+The first question is global.
+
+00:00:27.412 --> 00:00:30.609
+Are all three population means equal?
+
+00:00:30.609 --> 00:00:38.110
+Choose a single primary outcome and assessment time before estimating the sample.
+
+00:00:38.110 --> 00:00:44.012
+Three independent exercise groups report continuous strength scores.
+
+00:00:44.012 --> 00:00:49.632
+Which global test asks whether any group mean differs?
+
+00:00:49.632 --> 00:00:52.841
+Use a one way analysis of variance.
+
+00:00:52.841 --> 00:00:59.323
+Its global test compares variation between groups against variation within them.
+
+00:00:59.323 --> 00:01:05.570
+A significant result alone cannot identify which groups differ.
+
+00:01:05.570 --> 00:01:08.070
+Picture three clouds of points.
+
+00:01:08.070 --> 00:01:16.225
+If their centers are close relative to the spread within each cloud, the programs are difficult to distinguish.
+
+00:01:16.225 --> 00:01:23.668
+Moving the centers apart while holding the spread fixed increases the effect size.
+
+00:01:23.668 --> 00:01:29.651
+Consider a pilot with means of forty seven, fifty and fifty three.
+
+00:01:29.651 --> 00:01:33.892
+With equal group weights, the grand mean is fifty.
+
+00:01:33.892 --> 00:01:36.509
+Subtract fifty from each mean.
+
+00:01:36.509 --> 00:01:40.750
+The deviations are minus three, zero and three.
+
+00:01:40.750 --> 00:01:45.767
+Square them to get nine, zero and nine.
+
+00:01:45.767 --> 00:01:49.347
+Average those squares and take the square root.
+
+00:01:49.347 --> 00:01:52.694
+The result is about two point four five.
+
+00:01:52.694 --> 00:01:56.936
+Divide by the common within group standard deviation of ten.
+
+00:01:56.936 --> 00:02:01.828
+Cohen’s effect size is about point two four five.
+
+00:02:01.828 --> 00:02:07.262
+For a separate illustration, use point two five.
+
+00:02:07.262 --> 00:02:14.000
+At a five percent significance level, the calculator tries increasing equal group counts.
+
+00:02:14.000 --> 00:02:21.620
+For each total, the noncentrality parameter equals that total times the squared effect size.
+
+00:02:21.620 --> 00:02:28.808
+It uses a noncentral F distribution until power reaches eighty percent.
+
+00:02:28.808 --> 00:02:34.106
+A balanced three arm trial needs one hundred fifty nine completers.
+
+00:02:34.106 --> 00:02:37.532
+How many belong in each arm?
+
+00:02:37.532 --> 00:02:41.425
+Divide the total by three for fifty three per arm.
+
+00:02:41.425 --> 00:02:44.460
+Plan losses in each arm separately.
+
+00:02:44.460 --> 00:02:53.412
+If the primary goal is a particular pairwise comparison, check power and multiplicity for that comparison.
+
+00:02:53.412 --> 00:02:55.831
+Allow ten percent loss.
+
+00:02:55.831 --> 00:03:01.976
+Divide fifty three by point nine and round up to fifty nine per group.
+
+00:03:01.976 --> 00:03:06.137
+Three groups require a hundred seventy seven recruits.
+
+00:03:06.137 --> 00:03:14.253
+Check equal variance assumptions and decide how to handle planned comparisons before starting the trial.
+
+00:03:14.253 --> 00:03:17.415
+Here is a useful exercise.
+
+00:03:17.415 --> 00:03:22.609
+Change just one assumption and predict which way the answer will move.
+
+00:03:22.609 --> 00:03:24.702
+Then check it in the lab.
+
+00:03:24.702 --> 00:03:31.275
+In a real protocol, report both the original assumption and its source.

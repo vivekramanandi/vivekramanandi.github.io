@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:04.350
+Have a pen handy.
+
+00:00:04.350 --> 00:00:09.764
+We will work through a clinical decision, one step at a time.
+
+00:00:09.764 --> 00:00:15.849
+Try the calculation yourself before I show you the answer.
+
+00:00:15.849 --> 00:00:20.404
+A stroke rehabilitation unit enrolls patients one by one.
+
+00:00:20.404 --> 00:00:23.867
+Everyone has consented before the treatment decision.
+
+00:00:23.867 --> 00:00:29.409
+The therapist knows each patient's walking ability and may have strong preferences.
+
+00:00:29.409 --> 00:00:36.144
+How can the research team keep those preferences out of the allocation process?
+
+00:00:36.144 --> 00:00:41.779
+A stroke trial enrolls patients before assigning exercise programs.
+
+00:00:41.779 --> 00:00:48.189
+Which rule gives each new participant an independent equal chance?
+
+00:00:48.189 --> 00:00:51.931
+Use a fresh uniform draw for each enrollee.
+
+00:00:51.931 --> 00:00:55.476
+Alternation and birth dates can be predicted.
+
+00:00:55.476 --> 00:01:04.986
+Keep future assignments concealed so recruiters cannot selectively enroll people according to the next treatment.
+
+00:01:04.986 --> 00:01:11.689
+Choose a uniform random integer from one through a hundred, including both ends.
+
+00:01:11.689 --> 00:01:17.219
+There are fifty possible numbers for usual care and fifty for extra exercise.
+
+00:01:17.219 --> 00:01:20.462
+Fifty divided by a hundred gives one half.
+
+00:01:20.462 --> 00:01:24.573
+Each patient gets the same probability.
+
+00:01:24.573 --> 00:01:26.806
+Walk through three draws.
+
+00:01:26.806 --> 00:01:29.144
+Twelve means usual care.
+
+00:01:29.144 --> 00:01:31.725
+Eighty four means exercise.
+
+00:01:31.725 --> 00:01:36.838
+Fifty goes to usual care because the boundary includes fifty.
+
+00:01:36.838 --> 00:01:39.558
+Fifty one would go to exercise.
+
+00:01:39.558 --> 00:01:46.200
+Fix that rule in advance so nobody can reinterpret a borderline draw.
+
+00:01:46.200 --> 00:01:51.313
+For twenty independent participants, multiply twenty by one half.
+
+00:01:51.313 --> 00:01:56.924
+That gives ten expected assignments to each arm across repeated trials.
+
+00:01:56.924 --> 00:02:00.911
+An actual list might contain twelve and eight.
+
+00:02:00.911 --> 00:02:07.634
+Do not switch the final two assignments just to force the totals to match.
+
+00:02:07.634 --> 00:02:12.537
+What is the chance that the first three all receive exercise?
+
+00:02:12.537 --> 00:02:16.187
+Multiply one half by itself three times.
+
+00:02:16.187 --> 00:02:18.524
+The answer is one eighth.
+
+00:02:18.524 --> 00:02:21.849
+A streak can happen without anyone interfering.
+
+00:02:21.849 --> 00:02:26.018
+The next person's chance remains one half.
+
+00:02:26.018 --> 00:02:33.057
+Numbers one through fifty assign usual care and fifty one through one hundred assign exercise.
+
+00:02:33.057 --> 00:02:37.647
+The next draw is seventy two after three exercise assignments.
+
+00:02:37.647 --> 00:02:40.296
+What happens?
+
+00:02:40.296 --> 00:02:44.073
+Seventy two lies in the exercise range.
+
+00:02:44.073 --> 00:02:47.153
+Previous assignments do not change the rule.
+
+00:02:47.153 --> 00:02:50.791
+Short runs and uneven totals are possible.
+
+00:02:50.791 --> 00:02:57.340
+If close balance is needed, choose a restricted method in advance.
+
+00:02:57.340 --> 00:03:02.128
+Combine our first three example draws with seventy two.
+
+00:03:02.128 --> 00:03:06.033
+Two people have usual care and two have exercise.
+
+00:03:06.033 --> 00:03:09.287
+This particular balance is a coincidence.
+
+00:03:09.287 --> 00:03:12.171
+Record each approved assignment once.
+
+00:03:12.171 --> 00:03:20.055
+Redrawing when staff dislike the outcome would undermine the protection randomization provides.
+
+00:03:20.055 --> 00:03:23.565
+Try a fresh draw in the randomization lab.
+
+00:03:23.565 --> 00:03:25.926
+Compare your result with mine.
+
+00:03:25.926 --> 00:03:30.899
+What changed by chance, and what stayed fixed by design?
+
+00:03:30.899 --> 00:03:40.618
+For a real trial, keep upcoming assignments concealed in a validated system managed independently of recruiters.

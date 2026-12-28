@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:07.357
+Today, I want you to check a study plan with me.
+
+00:00:07.357 --> 00:00:10.600
+Listen for the assumption that matters most.
+
+00:00:10.600 --> 00:00:15.442
+Changing it can change the entire calculation.
+
+00:00:15.442 --> 00:00:21.205
+Patients may value a shorter cancer treatment because it reduces the burden of visits.
+
+00:00:21.205 --> 00:00:28.059
+The team needs evidence that any increase in progression hazard stays acceptably small.
+
+00:00:28.059 --> 00:00:33.403
+Choose an endpoint and an upper margin before viewing outcomes.
+
+00:00:33.403 --> 00:00:37.932
+Higher hazard means worse disease control.
+
+00:00:37.932 --> 00:00:42.151
+A shorter cancer regimen may increase progression risk.
+
+00:00:42.151 --> 00:00:50.905
+With a hazard ratio margin of one point three, which confidence limit matters for short versus standard treatment?
+
+00:00:50.905 --> 00:00:53.789
+Higher progression hazard means harm.
+
+00:00:53.789 --> 00:01:01.119
+To rule out unacceptable harm, the upper confidence limit must be below the justified margin.
+
+00:01:01.119 --> 00:01:08.028
+Plan events using the log distance between the expected ratio and the margin.
+
+00:01:08.028 --> 00:01:12.641
+For teaching, suppose the treatments truly have equal hazards.
+
+00:01:12.641 --> 00:01:17.440
+Our boundary is a hazard ratio of one point three.
+
+00:01:17.440 --> 00:01:24.932
+That means thirty percent higher hazard, not thirty additional progressions per hundred patients.
+
+00:01:24.932 --> 00:01:31.284
+A real margin needs historical evidence and clinical agreement.
+
+00:01:31.284 --> 00:01:37.859
+Divide the upper margin by the expected hazard ratio and take the natural logarithm.
+
+00:01:37.859 --> 00:01:41.485
+This is the distance to the unacceptable boundary.
+
+00:01:41.485 --> 00:01:50.310
+If the shorter treatment is expected to perform a little worse, the gap shrinks and required events increase.
+
+00:01:50.310 --> 00:01:59.045
+Use a one sided error probability of two and a half percent, eighty percent power and equal allocation.
+
+00:01:59.045 --> 00:02:03.286
+Multiply the squared sum of critical values by four.
+
+00:02:03.286 --> 00:02:05.891
+Divide by the squared log gap.
+
+00:02:05.891 --> 00:02:09.619
+Use full precision throughout.
+
+00:02:09.619 --> 00:02:15.196
+Round up to four hundred fifty seven progressions or other protocol defined events.
+
+00:02:15.196 --> 00:02:21.144
+If half of participants have an observed event, recruit nine hundred fourteen people.
+
+00:02:21.144 --> 00:02:24.515
+That means four hundred fifty seven per arm.
+
+00:02:24.515 --> 00:02:29.740
+The equality of those two counts is a coincidence.
+
+00:02:29.740 --> 00:02:34.946
+The interval runs from point nine to one point two four.
+
+00:02:34.946 --> 00:02:40.763
+What does this support against a prespecified margin of one point three?
+
+00:02:40.763 --> 00:02:48.023
+The upper end is below one point three, so the interval meets the non inferiority criterion.
+
+00:02:48.023 --> 00:02:52.451
+It includes one, so superiority is unproven.
+
+00:02:52.451 --> 00:02:58.292
+Check historical evidence and assumptions before adopting the margin.
+
+00:02:58.292 --> 00:03:02.974
+Change the upper confidence bound to one point three four.
+
+00:03:02.974 --> 00:03:05.962
+The interval now allows too much harm.
+
+00:03:05.962 --> 00:03:12.688
+That would leave non inferiority unproven, even if the best estimate remained one.
+
+00:03:12.688 --> 00:03:21.292
+Assess adherence, censoring and both primary analysis populations before interpreting the trial.
+
+00:03:21.292 --> 00:03:26.358
+Before you leave, explain the calculation in your own words.
+
+00:03:26.358 --> 00:03:29.300
+Which number came from earlier evidence?
+
+00:03:29.300 --> 00:03:32.624
+Which one was a choice made by the study team?
+
+00:03:32.624 --> 00:03:36.503
+Try the quiz below to check your reasoning.

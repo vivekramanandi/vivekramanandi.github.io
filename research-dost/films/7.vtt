@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:07.357
+Today, I want you to check a study plan with me.
+
+00:00:07.357 --> 00:00:10.600
+Listen for the assumption that matters most.
+
+00:00:10.600 --> 00:00:15.442
+Changing it can change the entire calculation.
+
+00:00:15.442 --> 00:00:18.430
+Define success before enrollment.
+
+00:00:18.430 --> 00:00:23.008
+Suppose recovery means walking independently by day ninety.
+
+00:00:23.008 --> 00:00:26.669
+A patient who never returns is missing an assessment.
+
+00:00:26.669 --> 00:00:36.225
+Automatically labeling that person as a treatment failure would impose an assumption that needs clinical justification.
+
+00:00:36.225 --> 00:00:42.278
+In a stroke trial, recovery at day ninety is recorded as yes or no.
+
+00:00:42.278 --> 00:00:47.330
+Which comparison fits two independent arms?
+
+00:00:47.330 --> 00:00:50.689
+Use a recovery proportion for each arm.
+
+00:00:50.689 --> 00:00:55.151
+Keep the assessment time and recovery definition identical.
+
+00:00:55.151 --> 00:01:02.118
+The calculation needs both risks because each determines its own variance.
+
+00:01:02.118 --> 00:01:05.094
+Picture a hundred patients under each program.
+
+00:01:05.094 --> 00:01:09.348
+Forty recover under usual care and sixty under treatment.
+
+00:01:09.348 --> 00:01:13.427
+That makes twenty additional recoveries per hundred treated.
+
+00:01:13.427 --> 00:01:20.812
+These are planning expectations based on earlier evidence, not results of this new study.
+
+00:01:20.812 --> 00:01:26.075
+Take the average of the two anticipated proportions for equal allocation.
+
+00:01:26.075 --> 00:01:27.669
+It is one half.
+
+00:01:27.669 --> 00:01:31.540
+Under the null hypothesis we use a common risk.
+
+00:01:31.540 --> 00:01:38.797
+Twice one half times one half gives zero point five for the pooled variance term.
+
+00:01:38.797 --> 00:01:43.898
+Under the alternative, each group contributes its own variance.
+
+00:01:43.898 --> 00:01:48.627
+Both happen to be zero point two four in this example.
+
+00:01:48.627 --> 00:01:49.873
+Add them.
+
+00:01:49.873 --> 00:01:58.315
+Take the square root of each variance term separately before applying the corresponding normal critical value.
+
+00:01:58.315 --> 00:02:03.996
+Use five percent two sided significance and eighty percent power.
+
+00:02:03.996 --> 00:02:08.005
+The weighted roots sum to about one point nine seven.
+
+00:02:08.005 --> 00:02:09.600
+Square the sum.
+
+00:02:09.600 --> 00:02:16.706
+We still need to divide by the squared absolute difference in recovery probabilities.
+
+00:02:16.706 --> 00:02:26.471
+If expected recovery rises from forty to sixty percent, what absolute difference should drive the calculation?
+
+00:02:26.471 --> 00:02:29.912
+Subtract the control risk from the treatment risk.
+
+00:02:29.912 --> 00:02:33.794
+The absolute improvement is twenty percentage points.
+
+00:02:33.794 --> 00:02:36.967
+Fifty percent is the relative increase.
+
+00:02:36.967 --> 00:02:42.889
+Confusing those quantities can seriously understate recruitment.
+
+00:02:42.889 --> 00:02:47.340
+Keeping full precision gives just under ninety seven per group.
+
+00:02:47.340 --> 00:02:52.116
+Recruit for a hundred ninety four complete assessments before losses.
+
+00:02:52.116 --> 00:02:56.520
+With ten percent attrition, plan one hundred eight per arm.
+
+00:02:56.520 --> 00:03:05.542
+When expected successes or failures are scarce, verify the approximation with an appropriate binary method.
+
+00:03:05.542 --> 00:03:08.704
+Here is a useful exercise.
+
+00:03:08.704 --> 00:03:13.897
+Change just one assumption and predict which way the answer will move.
+
+00:03:13.897 --> 00:03:15.991
+Then check it in the lab.
+
+00:03:15.991 --> 00:03:22.563
+In a real protocol, report both the original assumption and its source.

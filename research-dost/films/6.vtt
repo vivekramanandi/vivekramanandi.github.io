@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.544
+What would you write in the methods section of a study protocol?
+
+00:00:06.544 --> 00:00:12.164
+Let’s use a clinical example to see where the numbers come from.
+
+00:00:12.164 --> 00:00:18.681
+A rehabilitation team compares a supervised program with home exercise.
+
+00:00:18.681 --> 00:00:22.691
+Every patient contributes a score at twelve weeks.
+
+00:00:22.691 --> 00:00:26.491
+We want the difference between treatment averages.
+
+00:00:26.491 --> 00:00:34.770
+A sample chosen for estimating just one average would ignore uncertainty in the other group.
+
+00:00:34.770 --> 00:00:41.044
+A trial compares walking scores between different patients in two exercise programs.
+
+00:00:41.044 --> 00:00:44.899
+Which design matches this endpoint?
+
+00:00:44.899 --> 00:00:48.456
+Each patient contributes one score to one group.
+
+00:00:48.456 --> 00:00:53.986
+The difference between two independent means carries uncertainty from both groups.
+
+00:00:53.986 --> 00:00:58.921
+Choose a clinically important difference before planning.
+
+00:00:58.921 --> 00:01:04.696
+A previous trial suggests a standard deviation of ten points in each group.
+
+00:01:04.696 --> 00:01:08.566
+Patients identify five points as worth pursuing.
+
+00:01:08.566 --> 00:01:10.880
+Divide five by ten.
+
+00:01:10.880 --> 00:01:14.495
+The target difference is half a standard deviation.
+
+00:01:14.495 --> 00:01:19.790
+It is the clinical judgment that gives that number meaning.
+
+00:01:19.790 --> 00:01:25.738
+Use a two sided five percent significance level and eighty percent power.
+
+00:01:25.738 --> 00:01:31.013
+Add one point nine six to about zero point eight four two.
+
+00:01:31.013 --> 00:01:35.406
+Square that sum to obtain roughly seven point eight five.
+
+00:01:35.406 --> 00:01:39.505
+More power would increase the second term.
+
+00:01:39.505 --> 00:01:44.188
+Now turn the effect upside down for the sample size equation.
+
+00:01:44.188 --> 00:01:47.129
+Divide ten by five and square.
+
+00:01:47.129 --> 00:01:48.817
+That gives four.
+
+00:01:48.817 --> 00:01:53.128
+If measurement error increases, so does this factor.
+
+00:01:53.128 --> 00:02:00.223
+Consistent testing conditions can improve precision before any recruitment begins.
+
+00:02:00.223 --> 00:02:03.895
+With equal groups the two variances add.
+
+00:02:03.895 --> 00:02:07.487
+Multiply by two to include both arms.
+
+00:02:07.487 --> 00:02:10.718
+The resulting number belongs to each group.
+
+00:02:10.718 --> 00:02:17.976
+Rounding the combined result first could leave one arm short of its required count.
+
+00:02:17.976 --> 00:02:31.166
+With equal groups, a common standard deviation of ten, and a target difference of five, what total gives eighty percent power at five percent two sided significance?
+
+00:02:31.166 --> 00:02:38.136
+Double the squared sum of the critical values and multiply by the squared ratio of spread to difference.
+
+00:02:38.136 --> 00:02:40.787
+Round up to sixty three per group.
+
+00:02:40.787 --> 00:02:46.059
+Two groups require one hundred twenty six completers.
+
+00:02:46.059 --> 00:02:53.365
+For ten percent attrition, divide sixty three by ninety percent separately in each arm.
+
+00:02:53.365 --> 00:02:55.854
+Recruit seventy in each.
+
+00:02:55.854 --> 00:03:01.791
+This normal approximation assumes independent groups and similar variation.
+
+00:03:01.791 --> 00:03:09.327
+With unequal allocation or a small trial, check a dedicated two sample power method.
+
+00:03:09.327 --> 00:03:14.392
+Before you leave, explain the calculation in your own words.
+
+00:03:14.392 --> 00:03:17.334
+Which number came from earlier evidence?
+
+00:03:17.334 --> 00:03:20.658
+Which one was a choice made by the study team?
+
+00:03:20.658 --> 00:03:24.537
+Try the quiz below to check your reasoning.

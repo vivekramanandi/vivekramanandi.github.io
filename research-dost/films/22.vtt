@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.544
+What would you write in the methods section of a study protocol?
+
+00:00:06.544 --> 00:00:12.164
+Let’s use a clinical example to see where the numbers come from.
+
+00:00:12.164 --> 00:00:16.243
+Imagine enrollment stops after only a few weeks.
+
+00:00:16.243 --> 00:00:21.797
+Independent draws could leave a small trial with very unequal numbers.
+
+00:00:21.797 --> 00:00:27.803
+Permuted blocks limit local imbalance while still letting chance determine treatment order.
+
+00:00:27.803 --> 00:00:32.355
+They are useful when recruitment changes over time.
+
+00:00:32.355 --> 00:00:38.315
+A small trial wants equal allocation after each set of four enrollments.
+
+00:00:38.315 --> 00:00:41.335
+Which method fits?
+
+00:00:41.335 --> 00:00:46.633
+A permuted block keeps the counts fixed and randomizes the order.
+
+00:00:46.633 --> 00:00:52.036
+A completed block of four contains two people in each arm.
+
+00:00:52.036 --> 00:00:57.911
+Independent coin flips cannot guarantee that balance.
+
+00:00:57.911 --> 00:01:00.911
+Start with four blank positions.
+
+00:01:00.911 --> 00:01:04.084
+Choose two positions for usual care.
+
+00:01:04.084 --> 00:01:06.933
+Fill the other two with exercise.
+
+00:01:06.933 --> 00:01:11.128
+This creates balance within each complete block.
+
+00:01:11.128 --> 00:01:19.047
+The order matters because the next eligible patient must receive the next unused assignment.
+
+00:01:19.047 --> 00:01:25.611
+There are four ways to pick the first position for usual care and three remaining choices for the second.
+
+00:01:25.611 --> 00:01:31.605
+Divide by two because switching the two chosen positions gives the same allocation.
+
+00:01:31.605 --> 00:01:34.790
+Six different balanced orders remain.
+
+00:01:34.790 --> 00:01:39.946
+Sample an order uniformly for each new block.
+
+00:01:39.946 --> 00:01:43.015
+Read the first block from left to right.
+
+00:01:43.015 --> 00:01:46.212
+After four patients there are two per arm.
+
+00:01:46.212 --> 00:01:49.211
+The second block can have a different order.
+
+00:01:49.211 --> 00:01:52.640
+After eight patients, four are in each arm.
+
+00:01:52.640 --> 00:01:58.353
+A new block can also repeat an earlier order by chance.
+
+00:01:58.353 --> 00:02:01.539
+Suppose we stop at ten enrollments.
+
+00:02:01.539 --> 00:02:07.313
+Two blocks are complete, but only two assignments in the next block have been used.
+
+00:02:07.313 --> 00:02:12.309
+If both are usual care, the final count is six versus four.
+
+00:02:12.309 --> 00:02:17.465
+Balance is guaranteed only after a complete block.
+
+00:02:17.465 --> 00:02:22.984
+The first three positions in a known block of four are A, B, B.
+
+00:02:22.984 --> 00:02:26.886
+Which assignment completes the block?
+
+00:02:26.886 --> 00:02:29.989
+Only one place in group A remains.
+
+00:02:29.989 --> 00:02:36.124
+This predictability is a risk if staff know the block size and previous assignments.
+
+00:02:36.124 --> 00:02:43.880
+Keep the sequence concealed and consider randomly varying the block size in real trials.
+
+00:02:43.880 --> 00:02:50.235
+If recruiters know exactly how each block ends, they may be able to predict treatment.
+
+00:02:50.235 --> 00:02:56.555
+Varying block sizes can reduce predictability, but it does not replace concealment.
+
+00:02:56.555 --> 00:03:05.820
+Generate the sequence independently and release just one assignment after eligibility and enrollment are locked.
+
+00:03:05.820 --> 00:03:09.331
+Try a fresh draw in the randomization lab.
+
+00:03:09.331 --> 00:03:11.691
+Compare your result with mine.
+
+00:03:11.691 --> 00:03:16.664
+What changed by chance, and what stayed fixed by design?
+
+00:03:16.664 --> 00:03:26.383
+For a real trial, keep upcoming assignments concealed in a validated system managed independently of recruiters.

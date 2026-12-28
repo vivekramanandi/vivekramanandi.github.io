@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:06.788
+Imagine you are planning this study with your clinical team.
+
+00:00:06.788 --> 00:00:14.254
+As we work through the example, keep an eye on who gets counted, and why.
+
+00:00:14.254 --> 00:00:18.112
+A hospital recruits older patients after a fall.
+
+00:00:18.112 --> 00:00:23.643
+It selects controls from the same source population who could have become cases.
+
+00:00:23.643 --> 00:00:30.439
+For both groups, look up sedative use during the same period before the index date.
+
+00:00:30.439 --> 00:00:36.535
+This helps prevent unequal opportunities to record exposure.
+
+00:00:36.535 --> 00:00:44.329
+Investigators select patients with falls and unrelated controls, then look back at sedative exposure.
+
+00:00:44.329 --> 00:00:49.984
+What baseline proportion is needed alongside the odds ratio?
+
+00:00:49.984 --> 00:00:53.007
+Selection starts with outcome status.
+
+00:00:53.007 --> 00:00:59.222
+Use exposure among representative controls to predict exposure among cases.
+
+00:00:59.222 --> 00:01:05.853
+Directly estimating population risk from the selected case fraction would be misleading.
+
+00:01:05.853 --> 00:01:09.479
+Start with a hypothetical hundred controls.
+
+00:01:09.479 --> 00:01:13.221
+Twenty used sedatives, eighty did not.
+
+00:01:13.221 --> 00:01:16.604
+A proportion divides twenty by everyone.
+
+00:01:16.604 --> 00:01:19.266
+Odds divide twenty by eighty.
+
+00:01:19.266 --> 00:01:26.245
+So the exposure proportion is point two, while the odds are point two five.
+
+00:01:26.245 --> 00:01:31.323
+Suppose earlier research suggests an odds ratio of two.
+
+00:01:31.323 --> 00:01:34.101
+Multiply control odds by two.
+
+00:01:34.101 --> 00:01:38.506
+Expected exposure odds in cases are now point five.
+
+00:01:38.506 --> 00:01:44.904
+To get a probability back, divide the odds by one plus the odds.
+
+00:01:44.904 --> 00:01:48.994
+A useful check is to convert in the other direction.
+
+00:01:48.994 --> 00:01:54.409
+A probability of one half implies equal counts exposed and unexposed.
+
+00:01:54.409 --> 00:01:57.954
+Those odds would be one, not point five.
+
+00:01:57.954 --> 00:02:03.353
+Keep the two scales separate when specifying the effect.
+
+00:02:03.353 --> 00:02:10.509
+Once we have the two exposure probabilities, plan for a difference between independent proportions.
+
+00:02:10.509 --> 00:02:17.723
+We will use a two sided five percent test, eighty percent power and equal numbers.
+
+00:02:17.723 --> 00:02:21.555
+The result is a count for each group.
+
+00:02:21.555 --> 00:02:25.274
+Twenty percent of controls used sedatives.
+
+00:02:25.274 --> 00:02:32.648
+With an exposure odds ratio of two, what case exposure proportion is expected?
+
+00:02:32.648 --> 00:02:35.055
+Control odds are one to four.
+
+00:02:35.055 --> 00:02:37.416
+Double those odds to one to two.
+
+00:02:37.416 --> 00:02:43.712
+One exposed person for every two unexposed means one third are exposed.
+
+00:02:43.712 --> 00:02:48.299
+Doubling the probability would give the wrong answer.
+
+00:02:48.299 --> 00:02:56.175
+Using the unrounded exposure probabilities gives about a hundred seventy two per group with the normal approximation.
+
+00:02:56.175 --> 00:02:59.465
+That means three hundred forty four people.
+
+00:02:59.465 --> 00:03:05.169
+For matched cases and controls, the number of discordant pairs matters instead.
+
+00:03:05.169 --> 00:03:09.489
+Do not reuse this unmatched calculation.
+
+00:03:09.489 --> 00:03:14.555
+Before you leave, explain the calculation in your own words.
+
+00:03:14.555 --> 00:03:17.496
+Which number came from earlier evidence?
+
+00:03:17.496 --> 00:03:20.821
+Which one was a choice made by the study team?
+
+00:03:20.821 --> 00:03:24.700
+Try the quiz below to check your reasoning.

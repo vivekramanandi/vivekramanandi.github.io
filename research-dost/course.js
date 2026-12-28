@@ -300,27 +300,47 @@ function stopMedia(){
 function toolRoute(n){
  return n<17?'calculator/'+n:'randomization/'+(n===20?0:n-17)
 }
+function lessonClock(seconds){
+ return Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0')
+}
 function watchLesson(key){
  const all=lessons.concat(clinical),id=Number.isInteger(+key)&&all[+key]?+key:0
- const n=id-4,topic=all[id],clip=n<0?id+'.mp4':'media/'+n+'.mp4'
+ const n=id-4,topic=all[id],clip='films/'+id
+ const [duration,chapters]=filmIndex[id]
  const labels=['Foundations','Study designs','Advanced designs','Randomization']
  const group=id<4?0:id<14?1:id<21?2:3
  const menu=[0,4,14,21].map((start,g)=>{
   const end=[4,14,21,25][g]
   return '<details '+(g===group?'open':'')+'><summary>'+labels[g]+' · '+(end-start)+'</summary>'+all.slice(start,end).map(([title],k)=>
-   '<a class="'+(id===start+k?'current':'')+'" href="#learn/'+(start+k)+'">'+String(start+k+1).padStart(2,'0')+'　'+title+'</a>').join('')+'</details>'
+   '<a '+(id===start+k?'class="current" aria-current="page"':'')+' href="#learn/'+(start+k)+'"><span>'+String(start+k+1).padStart(2,'0')+'　'+title+'</span><time>'+lessonClock(filmIndex[start+k][0])+'</time></a>').join('')+'</details>'
  }).join('')
- const transcript=n<0?topic.slice(1).map(p=>'<p>'+p+'</p>').join(''):
- [1,7].map((pos,k)=>'<h3>'+topic[pos]+'</h3><strong>'+topic[pos+1]+'</strong><p>'+topic[pos+4]+'</p>'+(k?'':'<div class=result>'+topic[6]+'</div>')).join('')
- page.innerHTML=`<div class="library"><section class="player"><small>LESSON ${id+1} OF 25　 /　 ${labels[group].toUpperCase()}</small>
- <h2>${topic[0]}</h2><video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}"></video>
+ const transcript=chapters.map(([at,label,words],idx)=>'<section><button data-seek="'+idx+'">'+lessonClock(at)+'　'+label+'</button><p>'+words+'</p></section>').join('')
+ page.innerHTML=`<div class="library"><section class="player"><small>LESSON ${id+1} OF 25　 /　 ${labels[group].toUpperCase()}　 /　 ${lessonClock(duration)}</small>
+ <h2>${topic[0]}</h2>
+ <video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}.mp4"><track kind="captions" srclang="en" label="English" src="${clip}.vtt"></video>
+ <div class="chapterbox"><label>Jump to a chapter${select('chapter',chapters.map(([at,label])=>lessonClock(at)+'　'+label))}</label></div>
  <div class="controls"><a class="btn" href="#quiz/${n<0?'foundations':n}">Quiz this topic</a>
  ${n>=0?'<a href="#'+toolRoute(n)+'">'+(n<17?'Open calculator':'Try randomization')+'</a>':''}
  ${id<24?'<a href="#learn/'+(id+1)+'">Next lesson →</a>':''}</div>
- <details open><summary>Research Dost · Transcript</summary>${transcript}</details>
- <p>Simulated examples for teaching. Confirm design assumptions before applying a calculation. <a href="#sources">References</a></p></section>
- <section class="playlist panel"><h3>Lesson library</h3>${menu}</section></div>`
- document.querySelector('video').onplay=()=>speech?.cancel()
+ <details class="transcript"><summary>Research Dost · Interactive transcript</summary>${transcript}</details>
+ <p>Research Dost uses a synthetic teaching voice. These simulated examples illustrate planning assumptions. Check the method with a statistician before recruitment. <a href="#sources">References</a></p></section>
+ <label class="mobileList">Lesson library ${select('pickLesson',all.map(([t],i)=>(i+1)+' · '+t+' ('+lessonClock(filmIndex[i][0])+')'),id)}</label><section class="playlist panel"><h3>Lesson library</h3>${menu}</section></div>`
+ const video=document.querySelector('video')
+ video.onplay=()=>speech?.cancel()
+ function jump(ch){
+  video.currentTime=chapters[ch][0]
+  video.scrollIntoView({block:'center'})
+  video.play().catch(()=>{})
+ }
+ $('chapter').onchange=e=>jump(+e.target.value)
+ page.querySelectorAll('[data-seek]').forEach(b=>b.onclick=()=>jump(+b.dataset.seek))
+ video.ontimeupdate=()=>{
+  const current=chapters.reduce((last,c,i)=>c[0]<=video.currentTime?i:last,0)
+  if(document.activeElement!==$('chapter'))$('chapter').value=current
+  page.querySelectorAll('[data-seek]').forEach((btn,i)=>btn.classList.toggle('now',i===current))
+ }
+ $('pickLesson').onchange=e=>location.hash='learn/'+e.target.value
+
 }
 const contextNotes=[
  'Plan a pain survey with 50% expected prevalence.',

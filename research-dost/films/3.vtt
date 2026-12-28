@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:07.357
+Today, I want you to check a study plan with me.
+
+00:00:07.357 --> 00:00:10.600
+Listen for the assumption that matters most.
+
+00:00:10.600 --> 00:00:15.442
+Changing it can change the entire calculation.
+
+00:00:15.442 --> 00:00:21.332
+A patient asks whether a new exercise program improves walking enough to matter.
+
+00:00:21.332 --> 00:00:26.085
+The trial team chooses a functional score at twelve weeks.
+
+00:00:26.085 --> 00:00:35.745
+Before looking at results, patients and clinicians identify five points as a meaningful difference between the group averages.
+
+00:00:35.745 --> 00:00:40.335
+In a trial, random sampling determines who enters.
+
+00:00:40.335 --> 00:00:45.259
+Random allocation determines who gets each treatment.
+
+00:00:45.259 --> 00:00:50.383
+Imagine repeating the study when both programs truly work equally well.
+
+00:00:50.383 --> 00:00:55.588
+A false positive means we report a difference even though none exists.
+
+00:00:55.588 --> 00:01:01.560
+The significance level sets a long run limit on that error under our assumptions.
+
+00:01:01.560 --> 00:01:08.028
+It does not tell us the probability that a particular finding is false.
+
+00:01:08.028 --> 00:01:11.805
+Now imagine a real five point benefit.
+
+00:01:11.805 --> 00:01:19.437
+In repeated trials sized for eighty percent power, about twenty in a hundred will miss that effect.
+
+00:01:19.437 --> 00:01:22.657
+A smaller benefit is harder to detect.
+
+00:01:22.657 --> 00:01:29.368
+Power always belongs to a particular effect, design and analysis.
+
+00:01:29.368 --> 00:01:34.597
+A five percent significance threshold limits false positives under the null.
+
+00:01:34.597 --> 00:01:42.899
+Eighty percent power means detecting the planned effect in about eight of ten repeated trials.
+
+00:01:42.899 --> 00:01:48.104
+For a two sided five percent test, take one point nine six.
+
+00:01:48.104 --> 00:01:54.145
+Add the normal quantile for eighty percent power, about zero point eight four two.
+
+00:01:54.145 --> 00:01:58.480
+Square the sum to obtain about seven point eight five.
+
+00:01:58.480 --> 00:02:03.276
+We keep extra digits until the final rounding.
+
+00:02:03.276 --> 00:02:09.236
+Divide the expected standard deviation of ten by the meaningful difference of five.
+
+00:02:09.236 --> 00:02:12.049
+Square that ratio to get four.
+
+00:02:12.049 --> 00:02:22.642
+Multiply by seven point eight five, then by two because both independent group means have sampling error.
+
+00:02:22.642 --> 00:02:27.345
+That gives roughly sixty two point eight per arm.
+
+00:02:27.345 --> 00:02:36.439
+With a standard deviation of ten and a meaningful difference of five, plan sixty three per arm using the normal approximation.
+
+00:02:36.439 --> 00:02:41.479
+Verify small samples with an exact power tool.
+
+00:02:41.479 --> 00:02:46.591
+Ten percent loss leaves ninety percent available for analysis.
+
+00:02:46.591 --> 00:02:54.571
+Divide sixty three by zero point nine to get seventy per arm, or one hundred forty recruits.
+
+00:02:54.571 --> 00:03:01.878
+If the clinically relevant effect were halved, the unrounded sample requirement would quadruple.
+
+00:03:01.878 --> 00:03:07.626
+Confirm that the chosen effect reflects a real patient benefit.
+
+00:03:07.626 --> 00:03:12.692
+Before you leave, explain the calculation in your own words.
+
+00:03:12.692 --> 00:03:15.633
+Which number came from earlier evidence?
+
+00:03:15.633 --> 00:03:18.958
+Which one was a choice made by the study team?
+
+00:03:18.958 --> 00:03:22.837
+Try the quiz below to check your reasoning.

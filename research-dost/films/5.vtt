@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:04.350
+Have a pen handy.
+
+00:00:04.350 --> 00:00:09.764
+We will work through a clinical decision, one step at a time.
+
+00:00:09.764 --> 00:00:15.849
+Try the calculation yourself before I show you the answer.
+
+00:00:15.849 --> 00:00:21.077
+A team wants a reference value for grip strength after wrist rehabilitation.
+
+00:00:21.077 --> 00:00:26.735
+Define which hand is measured and how repeated attempts are combined.
+
+00:00:26.735 --> 00:00:32.370
+Three squeezes from one patient are not three independent patients.
+
+00:00:32.370 --> 00:00:37.444
+Use one prespecified summary for each person.
+
+00:00:37.444 --> 00:00:41.663
+A therapist wants average grip strength in kilograms.
+
+00:00:41.663 --> 00:00:47.701
+What prior estimate describes individual variation for planning?
+
+00:00:47.701 --> 00:00:51.130
+Use the standard deviation from a comparable group.
+
+00:00:51.130 --> 00:00:55.639
+A larger spread increases uncertainty about the mean.
+
+00:00:55.639 --> 00:01:01.538
+State the margin in kilograms, the same units as grip strength.
+
+00:01:01.538 --> 00:01:05.164
+The standard deviation measures how patients differ.
+
+00:01:05.164 --> 00:01:09.986
+The margin describes how closely we want to estimate the group mean.
+
+00:01:09.986 --> 00:01:14.460
+The two numbers carry the same units but answer different questions.
+
+00:01:14.460 --> 00:01:21.253
+A wide range of individual results can coexist with a precise mean.
+
+00:01:21.253 --> 00:01:24.194
+Picture one hundred independent patients.
+
+00:01:24.194 --> 00:01:26.984
+The square root of a hundred is ten.
+
+00:01:26.984 --> 00:01:30.042
+Divide the standard deviation by ten.
+
+00:01:30.042 --> 00:01:33.030
+The standard error is one kilogram.
+
+00:01:33.030 --> 00:01:40.368
+Across repeated samples, this describes how much the sample mean fluctuates.
+
+00:01:40.368 --> 00:01:44.436
+Multiply that standard error by the critical value.
+
+00:01:44.436 --> 00:01:48.666
+A hundred people give a margin just under two kilograms.
+
+00:01:48.666 --> 00:01:51.201
+This provides a useful check.
+
+00:01:51.201 --> 00:01:59.526
+Our exact planning calculation should land slightly below a hundred, before allowing for missing data.
+
+00:01:59.526 --> 00:02:04.151
+Start from the required margin and solve for sample size.
+
+00:02:04.151 --> 00:02:08.810
+Divide the critical value times the spread by the desired precision.
+
+00:02:08.810 --> 00:02:14.791
+Square the entire result to undo the square root in the standard error.
+
+00:02:14.791 --> 00:02:27.644
+With a standard deviation of ten kilograms and a two kilogram margin, how many people are needed for a normal approximation at ninety five percent confidence?
+
+00:02:27.644 --> 00:02:32.663
+Multiply ten by one point nine six and divide by two.
+
+00:02:32.663 --> 00:02:38.751
+Squaring gives ninety six point zero four, so plan for ninety seven people.
+
+00:02:38.751 --> 00:02:43.547
+Check the precision assumption if the pilot was small.
+
+00:02:43.547 --> 00:02:46.837
+Allow ten percent for missing assessments.
+
+00:02:46.837 --> 00:02:53.737
+Divide ninety seven by zero point nine and round up to one hundred eight invitations.
+
+00:02:53.737 --> 00:03:01.508
+If the true spread is twelve instead of ten, the initial requirement rises by forty four percent.
+
+00:03:01.508 --> 00:03:06.501
+Check an alternative spread before committing resources.
+
+00:03:06.501 --> 00:03:11.463
+Take a moment to write down the result, including its units.
+
+00:03:11.463 --> 00:03:14.845
+Could another researcher reproduce it from your notes?
+
+00:03:14.845 --> 00:03:22.613
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.

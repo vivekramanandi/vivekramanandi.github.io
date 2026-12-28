@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:04.350
+Have a pen handy.
+
+00:00:04.350 --> 00:00:09.764
+We will work through a clinical decision, one step at a time.
+
+00:00:09.764 --> 00:00:15.849
+Try the calculation yourself before I show you the answer.
+
+00:00:15.849 --> 00:00:20.973
+Shorter antibiotic courses may reduce side effects.
+
+00:00:20.973 --> 00:00:27.919
+To judge whether cure is preserved, use the same definition and assessment day for both groups.
+
+00:00:27.919 --> 00:00:37.173
+Suppose the standard course cures ninety in every hundred people and the shorter course cures eighty eight.
+
+00:00:37.173 --> 00:00:44.167
+A short antibiotic course must preserve cure within eight percentage points of standard care.
+
+00:00:44.167 --> 00:00:48.835
+Which effect scale directly matches that margin?
+
+00:00:48.835 --> 00:00:54.795
+Subtract the standard cure probability from the short course probability.
+
+00:00:54.795 --> 00:00:59.988
+The unacceptable boundary is minus eight percentage points.
+
+00:00:59.988 --> 00:01:04.819
+A ratio would need a separately justified margin.
+
+00:01:04.819 --> 00:01:10.442
+A loss of eight cures in a hundred is the proposed boundary for this example.
+
+00:01:10.442 --> 00:01:17.819
+Setting it requires evidence that the active comparator works and that enough benefit would remain.
+
+00:01:17.819 --> 00:01:24.356
+Do not choose an easy margin just to make a smaller study possible.
+
+00:01:24.356 --> 00:01:28.819
+First calculate the control contribution to variance.
+
+00:01:28.819 --> 00:01:33.107
+Multiply point nine by its complement, point one.
+
+00:01:33.107 --> 00:01:35.444
+Repeat for the shorter course.
+
+00:01:35.444 --> 00:01:42.028
+Point eight eight times point one two equals point one zero five six.
+
+00:01:42.028 --> 00:01:44.865
+Add the two contributions.
+
+00:01:44.865 --> 00:01:56.107
+For a one sided error probability of two and a half percent and eighty percent power, multiply this sum by about seven point eight five.
+
+00:01:56.107 --> 00:02:01.681
+This is the squared sum of the two normal critical values.
+
+00:02:01.681 --> 00:02:06.260
+The denominator uses the expected difference measured from the boundary.
+
+00:02:06.260 --> 00:02:07.761
+Keep the sign.
+
+00:02:07.761 --> 00:02:12.270
+A negative treatment effect uses up part of the allowed deficit.
+
+00:02:12.270 --> 00:02:18.772
+Express the gap as a probability before squaring it in the next step.
+
+00:02:18.772 --> 00:02:23.583
+Expected cure is eighty eight percent versus ninety percent.
+
+00:02:23.583 --> 00:02:28.483
+What gap remains above the unacceptable boundary?
+
+00:02:28.483 --> 00:02:31.994
+The expected difference is minus two points.
+
+00:02:31.994 --> 00:02:35.852
+Its distance from minus eight is six points.
+
+00:02:35.852 --> 00:02:40.906
+Enter zero point zero six in a proportion formula.
+
+00:02:40.906 --> 00:02:47.606
+Check the normal approximation with a score method when cure rates are high.
+
+00:02:47.606 --> 00:02:55.598
+Divide by point zero zero three six and round up to four hundred twenty seven completers per arm.
+
+00:02:55.598 --> 00:03:00.908
+With ten percent loss that becomes four hundred seventy five each.
+
+00:03:00.908 --> 00:03:03.199
+This is a Wald approximation.
+
+00:03:03.199 --> 00:03:10.189
+Verify the result with a score based method, especially when cure is near universal.
+
+00:03:10.189 --> 00:03:15.151
+Take a moment to write down the result, including its units.
+
+00:03:15.151 --> 00:03:18.533
+Could another researcher reproduce it from your notes?
+
+00:03:18.533 --> 00:03:26.301
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.

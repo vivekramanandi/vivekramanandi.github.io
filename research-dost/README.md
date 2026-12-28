@@ -15,3 +15,9 @@ The first four foundation lessons remain at #learn/0 to #learn/3. Study videos f
 The 54-question bank includes a 12-question foundation round and two items for each new case. Use #quiz/0 to #quiz/20 for the case pairs or #quiz for shuffled rounds. Audio auto-play depends on browser policy. Native audio controls allow manual replay. No results are uploaded.
 
 The clinical rows in course.js and cases.json contain title, first prompt, correct answer, two distractors, explanation, visual cue, second prompt, correct answer, two distractors and explanation. The media folder uses zero-based case numbers and four narration segments per case. Foundation quiz audio uses an f prefix.
+
+## Full lessons
+
+The Learn player uses films/0.mp4 through films/24.mp4 with AAC neural narration, animated diagrams, visible sentence captions and separate English WebVTT tracks. films/index.js contains segment start times in seconds, chapter labels and the spoken transcript. Serve MP4 with byte-range support for reliable seeking. The original short recordings remain available at their existing URLs for compatibility. Quiz clips are unchanged.
+
+Narration for the extended lessons uses Piper's en_US-ljspeech-medium neural voice, trained on the public-domain LJ Speech dataset. The lessons use simulated examples and are educational approximations. See the reference page and method-specific calculator notes.

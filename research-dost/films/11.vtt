@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.639
+Hello, I’m Research Dost.
+
+00:00:02.639 --> 00:00:07.357
+Today, I want you to check a study plan with me.
+
+00:00:07.357 --> 00:00:10.600
+Listen for the assumption that matters most.
+
+00:00:10.600 --> 00:00:15.442
+Changing it can change the entire calculation.
+
+00:00:15.442 --> 00:00:21.263
+Imagine testing a new rehabilitation protocol taught to an entire clinic.
+
+00:00:21.263 --> 00:00:28.372
+If therapists must deliver both programs, their techniques may spill over between patients.
+
+00:00:28.372 --> 00:00:37.115
+Assigning whole clinics helps separate programs, but the people who receive treatment still provide the outcome scores.
+
+00:00:37.115 --> 00:00:42.007
+A rehabilitation program is assigned to whole clinics.
+
+00:00:42.007 --> 00:00:46.768
+Why might a patient level calculation be too small?
+
+00:00:46.768 --> 00:00:51.219
+Patients in one clinic share staff and routines.
+
+00:00:51.219 --> 00:00:55.507
+Positive correlation reduces independent information.
+
+00:00:55.507 --> 00:01:02.567
+For equal clinics, multiply the independent sample size by the design effect.
+
+00:01:02.567 --> 00:01:07.087
+First, size the trial as if patients were independent.
+
+00:01:07.087 --> 00:01:22.889
+For a standard deviation of ten and a difference of five, the equal arm normal approximation at eighty percent power and five percent two sided significance gives about sixty three completers per group.
+
+00:01:22.889 --> 00:01:27.909
+A patient in a clinic of twenty shares staff with nineteen others.
+
+00:01:27.909 --> 00:01:33.323
+The intraclass correlation describes similarity within clinics.
+
+00:01:33.323 --> 00:01:39.039
+Even a small correlation matters because it accumulates across many patients.
+
+00:01:39.039 --> 00:01:44.091
+Obtain a plausible estimate from similar facilities.
+
+00:01:44.091 --> 00:01:46.939
+Start with one unit of variance.
+
+00:01:46.939 --> 00:01:51.947
+Add the number of other patients in each clinic times that correlation.
+
+00:01:51.947 --> 00:01:58.487
+The result compares the variance under clustering with what we would expect from independent observations.
+
+00:01:58.487 --> 00:02:04.259
+This simple expression assumes equal clinic sizes.
+
+00:02:04.259 --> 00:02:09.069
+Before multiplying anything, consider the unit you can recruit.
+
+00:02:09.069 --> 00:02:13.485
+A fraction of a clinic cannot be randomized.
+
+00:02:13.485 --> 00:02:23.471
+We will first adjust the individual target, then divide by capacity and round upwards separately in each arm.
+
+00:02:23.471 --> 00:02:30.731
+Each clinic recruits twenty patients and the intraclass correlation is point zero five.
+
+00:02:30.731 --> 00:02:34.110
+What is the design effect?
+
+00:02:34.110 --> 00:02:40.639
+Subtract one from twenty, multiply by point zero five, then add one.
+
+00:02:40.639 --> 00:02:43.789
+The result is one point nine five.
+
+00:02:43.789 --> 00:02:51.267
+Round recruitment to whole clinics and check power with the actual number of clusters.
+
+00:02:51.267 --> 00:02:55.195
+Multiply sixty three by one point nine five.
+
+00:02:55.195 --> 00:02:57.719
+Round up to a hundred twenty three.
+
+00:02:57.719 --> 00:02:59.638
+Divide by twenty.
+
+00:02:59.638 --> 00:03:05.366
+Seven clinics per arm give fourteen clinics and two hundred eighty people.
+
+00:03:05.366 --> 00:03:12.472
+Check small sample degrees of freedom and possible clinic dropout separately.
+
+00:03:12.472 --> 00:03:17.434
+Take a moment to write down the result, including its units.
+
+00:03:17.434 --> 00:03:20.816
+Could another researcher reproduce it from your notes?
+
+00:03:20.816 --> 00:03:28.585
+Use the worked example below to compare your reasoning, then try the two questions for this lesson.
