@@ -1,118 +1,118 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.639
+00:00:00.000 --> 00:00:02.726
 Hello, I’m Research Dost.
 
-00:00:02.639 --> 00:00:06.544
+00:00:02.726 --> 00:00:07.299
 What would you write in the methods section of a study protocol?
 
-00:00:06.544 --> 00:00:12.164
+00:00:07.299 --> 00:00:13.297
 Let’s use a clinical example to see where the numbers come from.
 
-00:00:12.164 --> 00:00:17.544
+00:00:13.297 --> 00:00:19.251
 A physiotherapy service needs to estimate how common persistent pain is.
 
-00:00:17.544 --> 00:00:21.797
+00:00:19.251 --> 00:00:24.126
 Suppose the observed proportion lands at fifty percent.
 
-00:00:21.797 --> 00:00:29.661
+00:00:24.126 --> 00:00:31.810
 A margin of five percentage points gives approximate limits of forty five and fifty five percent.
 
-00:00:29.661 --> 00:00:32.045
+00:00:31.810 --> 00:00:34.642
 This is an absolute margin.
 
-00:00:32.045 --> 00:00:38.919
+00:00:34.642 --> 00:00:40.570
 Five percent of fifty would be only two and a half points.
 
-00:00:38.919 --> 00:00:41.744
+00:00:40.570 --> 00:00:43.889
 Suppose half of patients have pain.
 
-00:00:41.744 --> 00:00:49.675
+00:00:43.889 --> 00:00:50.885
 We want a margin of five percentage points at ninety five percent confidence.
 
-00:00:49.675 --> 00:00:55.472
+00:00:50.885 --> 00:00:56.897
 Picture repeating the same sampling procedure in many comparable populations.
 
-00:00:55.472 --> 00:01:02.477
+00:00:56.897 --> 00:01:04.802
 About ninety five percent of the intervals constructed this way should contain the true proportion under the model.
 
-00:01:02.477 --> 00:01:12.021
+00:01:04.802 --> 00:01:14.713
 The normal curve leaves two and a half percent in each tail, giving a critical value of one point nine six.
 
-00:01:12.021 --> 00:01:16.751
+00:01:14.713 --> 00:01:19.866
 Multiply the expected proportion by one minus that proportion.
 
-00:01:16.751 --> 00:01:20.145
+00:01:19.866 --> 00:01:24.021
 This is the variance of a yes or no observation.
 
-00:01:20.145 --> 00:01:22.842
+00:01:24.021 --> 00:01:27.108
 At one half it reaches a maximum.
 
-00:01:22.842 --> 00:01:30.843
+00:01:27.108 --> 00:01:35.335
 That makes one half a conservative planning value when plausible prevalence is genuinely unknown.
 
-00:01:30.843 --> 00:01:33.645
+00:01:35.335 --> 00:01:38.131
 Square one point nine six.
 
-00:01:33.645 --> 00:01:41.706
+00:01:38.131 --> 00:01:46.558
 Multiply by one half twice, then divide by the squared margin, zero point zero zero two five.
 
-00:01:41.706 --> 00:01:45.608
+00:01:46.558 --> 00:01:51.117
 Round up to three hundred eighty five.
 
-00:01:45.608 --> 00:01:48.956
+00:01:51.117 --> 00:01:54.401
 Start with the squared critical value.
 
-00:01:48.956 --> 00:01:54.521
+00:01:54.401 --> 00:02:00.134
 Multiply by the variance to get zero point nine six zero four.
 
-00:01:54.521 --> 00:02:00.550
+00:02:00.134 --> 00:02:06.611
 The margin goes in the denominator because tighter precision requires more information.
 
-00:02:00.550 --> 00:02:05.938
+00:02:06.611 --> 00:02:12.447
 Always convert percentages to fractions before squaring.
 
-00:02:05.938 --> 00:02:09.994
+00:02:12.447 --> 00:02:16.857
 Suppose one in five invitees will not respond.
 
-00:02:09.994 --> 00:02:14.724
+00:02:16.857 --> 00:02:21.789
 We need three hundred eighty five responses after loss.
 
-00:02:14.724 --> 00:02:20.347
+00:02:21.789 --> 00:02:27.976
 Divide by zero point eight to get four hundred eighty one point two five.
 
-00:02:20.347 --> 00:02:23.520
+00:02:27.976 --> 00:02:31.411
 Invite at least four hundred eighty two.
 
-00:02:23.520 --> 00:02:28.978
+00:02:31.411 --> 00:02:37.653
 Adding twenty percent to the response target would fall short.
 
-00:02:28.978 --> 00:02:33.568
+00:02:37.653 --> 00:02:42.075
 Halving the margin quadruples the unrounded sample size.
 
-00:02:33.568 --> 00:02:38.573
+00:02:42.075 --> 00:02:47.515
 For expected losses divide by the fraction retained.
 
-00:02:38.573 --> 00:02:42.222
+00:02:47.515 --> 00:02:51.240
 Before doubling your precision, check the budget.
 
-00:02:42.222 --> 00:02:47.010
+00:02:51.240 --> 00:02:56.196
 The standard error shrinks with the square root of the sample size.
 
-00:02:47.010 --> 00:02:51.425
+00:02:56.196 --> 00:03:00.491
 Four times the people buy half the uncertainty.
 
-00:02:51.425 --> 00:02:56.770
+00:03:00.491 --> 00:03:06.166
 This estimate assumes independent observations from a large population.
 
-00:02:56.770 --> 00:03:03.052
+00:03:06.166 --> 00:03:12.977
 A small register or sampling whole clinics changes that calculation.
 
-00:03:03.052 --> 00:03:08.014
+00:03:12.977 --> 00:03:17.666
 Take a moment to write down the result, including its units.
 
-00:03:08.014 --> 00:03:11.396
+00:03:17.666 --> 00:03:21.821
 Could another researcher reproduce it from your notes?
 
-00:03:11.396 --> 00:03:19.164
+00:03:21.821 --> 00:03:30.686
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

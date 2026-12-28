@@ -1,112 +1,112 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.639
+00:00:00.000 --> 00:00:02.726
 Hello, I’m Research Dost.
 
-00:00:02.639 --> 00:00:06.544
+00:00:02.726 --> 00:00:07.299
 What would you write in the methods section of a study protocol?
 
-00:00:06.544 --> 00:00:12.164
+00:00:07.299 --> 00:00:13.297
 Let’s use a clinical example to see where the numbers come from.
 
-00:00:12.164 --> 00:00:15.419
+00:00:13.297 --> 00:00:16.639
 Start the clock at hospital discharge.
 
-00:00:15.419 --> 00:00:19.336
+00:00:16.639 --> 00:00:20.597
 A readmission on day forty counts as an event.
 
-00:00:19.336 --> 00:00:27.049
+00:00:20.597 --> 00:00:28.896
 A patient followed through day ninety without readmission contributes ninety days at risk and is then censored.
 
-00:00:27.049 --> 00:00:32.239
+00:00:28.896 --> 00:00:34.453
 Record both the elapsed time and the event indicator.
 
-00:00:32.239 --> 00:00:36.295
+00:00:34.453 --> 00:00:39.002
 A cardiac trial compares time to first readmission.
 
-00:00:36.295 --> 00:00:42.148
+00:00:39.002 --> 00:00:44.896
 Which count primarily determines power for a log rank test?
 
-00:00:42.148 --> 00:00:45.275
+00:00:44.896 --> 00:00:48.598
 Plan the required number of events first.
 
-00:00:45.275 --> 00:00:51.281
+00:00:48.598 --> 00:00:55.411
 People who are censored contribute time at risk but do not supply an observed event.
 
-00:00:51.281 --> 00:00:58.968
+00:00:55.411 --> 00:01:02.744
 The usual calculation assumes proportional hazards and independent censoring.
 
-00:00:58.968 --> 00:01:08.724
+00:01:02.744 --> 00:01:12.100
 Suppose the new program reduces the instantaneous readmission hazard by a quarter at each time among people still at risk.
 
-00:01:08.724 --> 00:01:13.082
+00:01:12.100 --> 00:01:16.755
 That gives a hazard ratio of point seven five.
 
-00:01:13.082 --> 00:01:20.374
+00:01:16.755 --> 00:01:24.726
 This does not imply a twenty five percentage point reduction in cumulative risk.
 
-00:01:20.374 --> 00:01:26.949
+00:01:24.726 --> 00:01:32.050
 Under no treatment effect the hazard ratio is one, whose natural logarithm is zero.
 
-00:01:26.949 --> 00:01:31.922
+00:01:32.050 --> 00:01:37.413
 The difference on the log scale is about minus point two eight eight.
 
-00:01:31.922 --> 00:01:37.601
+00:01:37.413 --> 00:01:43.434
 Square the difference to get about point zero eight two eight.
 
-00:01:37.601 --> 00:01:44.269
+00:01:43.434 --> 00:01:50.131
 For equal allocation, multiply the squared sum of normal critical values by four.
 
-00:01:44.269 --> 00:01:53.305
+00:01:50.131 --> 00:01:57.769
 Five percent two sided significance and eighty percent power give a numerator near thirty one point four.
 
-00:01:53.305 --> 00:01:58.856
+00:01:57.769 --> 00:02:03.558
 Equal allocation is what gives the multiplier of four.
 
-00:01:58.856 --> 00:02:02.622
+00:02:03.558 --> 00:02:07.806
 Divide the numerator by the squared log difference.
 
-00:02:02.622 --> 00:02:07.838
+00:02:07.806 --> 00:02:13.528
 Keeping full precision gives a little over three hundred seventy nine events.
 
-00:02:07.838 --> 00:02:09.143
+00:02:13.528 --> 00:02:14.827
 Round up.
 
-00:02:09.143 --> 00:02:18.722
+00:02:14.827 --> 00:02:24.830
 Before calculating people, estimate the pooled event fraction using enrollment dates, follow up length and losses.
 
-00:02:18.722 --> 00:02:22.221
+00:02:24.830 --> 00:02:28.892
 The trial needs three hundred eighty events.
 
-00:02:22.221 --> 00:02:30.070
+00:02:28.892 --> 00:02:37.537
 If forty percent of participants have an observed event by analysis, how many people should enter?
 
-00:02:30.070 --> 00:02:34.196
+00:02:37.537 --> 00:02:42.458
 Divide the required events by the observed event fraction.
 
-00:02:34.196 --> 00:02:40.179
+00:02:42.458 --> 00:02:48.157
 Plan nine hundred fifty people, or four hundred seventy five per arm.
 
-00:02:40.179 --> 00:02:47.529
+00:02:48.157 --> 00:02:56.674
 Include losses only once and check whether accrual and follow up support that fraction.
 
-00:02:47.529 --> 00:02:51.863
+00:02:56.674 --> 00:03:01.224
 What if only one in four people has an observed event?
 
-00:02:51.863 --> 00:02:55.641
+00:03:01.224 --> 00:03:05.587
 Now the target jumps to fifteen hundred twenty people.
 
-00:02:55.641 --> 00:02:58.315
+00:03:05.587 --> 00:03:08.570
 Extending follow up might help.
 
-00:02:58.315 --> 00:03:08.881
+00:03:08.570 --> 00:03:19.142
 If death prevents readmission or the hazards change unevenly over time, review the analysis with a survival specialist.
 
-00:03:08.881 --> 00:03:13.842
+00:03:19.142 --> 00:03:23.831
 Take a moment to write down the result, including its units.
 
-00:03:13.842 --> 00:03:17.225
+00:03:23.831 --> 00:03:27.986
 Could another researcher reproduce it from your notes?
 
-00:03:17.225 --> 00:03:24.993
+00:03:27.986 --> 00:03:36.851
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

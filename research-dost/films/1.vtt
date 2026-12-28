@@ -1,130 +1,130 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.639
+00:00:00.000 --> 00:00:02.726
 Hello, I’m Research Dost.
 
-00:00:02.639 --> 00:00:04.350
+00:00:02.726 --> 00:00:04.548
 Have a pen handy.
 
-00:00:04.350 --> 00:00:09.764
+00:00:04.548 --> 00:00:09.329
 We will work through a clinical decision, one step at a time.
 
-00:00:09.764 --> 00:00:15.849
+00:00:09.329 --> 00:00:15.455
 Try the calculation yourself before I show you the answer.
 
-00:00:15.849 --> 00:00:19.684
+00:00:15.455 --> 00:00:19.436
 Three wards each have eight eligible patients.
 
-00:00:19.684 --> 00:00:24.494
+00:00:19.436 --> 00:00:24.171
 We can interview six people about discharge instructions.
 
-00:00:24.494 --> 00:00:31.708
+00:00:24.171 --> 00:00:31.170
 Do we want every patient to have a chance, or do we also need every ward represented?
 
-00:00:31.708 --> 00:00:37.143
+00:00:31.170 --> 00:00:36.924
 Those goals lead to different ways of drawing the sample.
 
-00:00:37.143 --> 00:00:39.480
+00:00:36.924 --> 00:00:39.512
 Number twenty four patients.
 
-00:00:39.480 --> 00:00:44.314
+00:00:39.512 --> 00:00:44.700
 To select six systematically, divide twenty four by six.
 
-00:00:44.314 --> 00:00:47.705
+00:00:44.700 --> 00:00:47.993
 Our interval is four.
 
-00:00:47.705 --> 00:00:52.852
+00:00:47.993 --> 00:00:52.890
 For a simple random sample, assign each patient a unique number.
 
-00:00:52.852 --> 00:00:56.862
+00:00:52.890 --> 00:00:58.137
 Shuffle the numbers and take the first six without replacement.
 
-00:00:56.862 --> 00:01:00.047
+00:00:58.137 --> 00:01:01.537
 Each person has a one in four chance.
 
-00:01:00.047 --> 00:01:04.474
+00:01:01.537 --> 00:01:06.226
 By chance alone, one ward might contribute no names.
 
-00:01:04.474 --> 00:01:08.992
+00:01:06.226 --> 00:01:10.888
 Random does not guarantee balanced groups.
 
-00:01:08.992 --> 00:01:11.445
+00:01:10.888 --> 00:01:13.963
 Now use the ordered list.
 
-00:01:11.445 --> 00:01:15.072
+00:01:13.963 --> 00:01:18.362
 Imagine taking one name from each run of four.
 
-00:01:15.072 --> 00:01:20.962
+00:01:18.362 --> 00:01:24.409
 Once we choose the first position, the remaining selections follow automatically.
 
-00:01:20.962 --> 00:01:23.706
+00:01:24.409 --> 00:01:27.403
 Check the list before doing this.
 
-00:01:23.706 --> 00:01:31.660
+00:01:27.403 --> 00:01:36.257
 If every fourth record is a new admission, our result might depend heavily on the starting position.
 
-00:01:31.660 --> 00:01:35.367
+00:01:36.257 --> 00:01:39.681
 Draw a random start from one through four.
 
-00:01:35.367 --> 00:01:42.442
+00:01:39.681 --> 00:01:46.424
 Starting at two gives two, six, ten, fourteen, eighteen and twenty two.
 
-00:01:42.442 --> 00:01:46.715
+00:01:46.424 --> 00:01:50.704
 Avoid repeating patterns in the list.
 
-00:01:46.715 --> 00:01:53.825
+00:01:50.704 --> 00:01:58.307
 To guarantee representation, multiply six places by the ward share of eight out of twenty four.
 
-00:01:53.825 --> 00:01:56.801
+00:01:58.307 --> 00:02:01.394
 Allocate two places to each ward.
 
-00:01:56.801 --> 00:02:01.042
+00:02:01.394 --> 00:02:05.711
 Randomly draw two different names from each list.
 
-00:02:01.042 --> 00:02:08.416
+00:02:05.711 --> 00:02:12.986
 Equal ward sizes give every patient the same inclusion probability here.
 
-00:02:08.416 --> 00:02:12.425
+00:02:12.986 --> 00:02:17.721
 Suppose instead the team can travel to only one ward.
 
-00:02:12.425 --> 00:02:18.315
+00:02:17.721 --> 00:02:24.012
 Randomly choosing a ward and inviting everyone yields eight invitations.
 
-00:02:18.315 --> 00:02:22.522
+00:02:24.012 --> 00:02:29.038
 Staff routines can make responses within a ward similar.
 
-00:02:22.522 --> 00:02:29.756
+00:02:29.038 --> 00:02:37.520
 A single ward cannot tell us how much wards vary, even with a complete response.
 
-00:02:29.756 --> 00:02:34.335
+00:02:37.520 --> 00:02:42.511
 For representation across wards, draw within every ward.
 
-00:02:34.335 --> 00:02:36.219
+00:02:42.511 --> 00:02:44.797
 That is stratification.
 
-00:02:36.219 --> 00:02:41.457
+00:02:44.797 --> 00:02:50.388
 Selecting whole wards instead gives a cluster sample.
 
-00:02:41.457 --> 00:02:45.524
+00:02:50.388 --> 00:02:55.158
 Taking the first six people who volunteer would be easier.
 
-00:02:45.524 --> 00:02:50.543
+00:02:55.158 --> 00:03:00.718
 It might also favor those who already understand their instructions.
 
-00:02:50.543 --> 00:02:55.284
+00:03:00.718 --> 00:03:06.057
 Document the list, the random mechanism and refusals.
 
-00:02:55.284 --> 00:03:04.039
+00:03:06.057 --> 00:03:15.666
 Assigning an enrolled patient to a treatment later is a different decision from selecting that patient for interview.
 
-00:03:04.039 --> 00:03:07.201
+00:03:15.666 --> 00:03:18.578
 Here is a useful exercise.
 
-00:03:07.201 --> 00:03:12.395
+00:03:18.578 --> 00:03:24.266
 Change just one assumption and predict which way the answer will move.
 
-00:03:12.395 --> 00:03:14.489
+00:03:24.266 --> 00:03:26.691
 Then check it in the lab.
 
-00:03:14.489 --> 00:03:21.061
+00:03:26.691 --> 00:03:34.058
 In a real protocol, report both the original assumption and its source.

@@ -1,136 +1,136 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.639
+00:00:00.000 --> 00:00:02.726
 Hello, I’m Research Dost.
 
-00:00:02.639 --> 00:00:06.788
+00:00:02.726 --> 00:00:07.601
 Imagine you are planning this study with your clinical team.
 
-00:00:06.788 --> 00:00:14.254
+00:00:07.601 --> 00:00:14.203
 As we work through the example, keep an eye on who gets counted, and why.
 
-00:00:14.254 --> 00:00:19.900
+00:00:14.203 --> 00:00:20.912
 A clinic wants to audit eight records for documented fall prevention advice.
 
-00:00:19.900 --> 00:00:23.956
+00:00:20.912 --> 00:00:25.809
 The register contains eighty distinct eligible records.
 
-00:00:23.956 --> 00:00:25.864
+00:00:25.809 --> 00:00:27.874
 Lock the list first.
 
-00:00:25.864 --> 00:00:33.772
+00:00:27.874 --> 00:00:36.694
 Give each row a unique position, and keep identifying details outside this teaching exercise.
 
-00:00:33.772 --> 00:00:39.604
+00:00:36.694 --> 00:00:43.054
 A clinic has eighty eligible records and wants a systematic sample of eight.
 
-00:00:39.604 --> 00:00:44.644
+00:00:43.054 --> 00:00:48.390
 What inclusive range should produce the random start?
 
-00:00:44.644 --> 00:00:48.943
+00:00:48.390 --> 00:00:52.731
 Divide eighty by eight to obtain an interval of ten.
 
-00:00:48.943 --> 00:00:52.651
+00:00:52.731 --> 00:00:56.596
 Draw a uniform integer from one through ten.
 
-00:00:52.651 --> 00:00:57.206
+00:00:56.596 --> 00:01:01.517
 That gives every possible starting position an equal chance.
 
-00:00:57.206 --> 00:01:01.398
+00:01:01.517 --> 00:01:05.796
 Check the register for recurring patterns.
 
-00:01:01.398 --> 00:01:05.535
+00:01:05.796 --> 00:01:10.590
 Divide the number of eligible records by the sample target.
 
-00:01:05.535 --> 00:01:11.333
+00:01:10.590 --> 00:01:15.813
 The answer is ten, which gives a whole number interval in this example.
 
-00:01:11.333 --> 00:01:14.808
+00:01:15.813 --> 00:01:20.107
 Think of the list as eight rows of ten records.
 
-00:01:14.808 --> 00:01:20.022
+00:01:20.107 --> 00:01:25.768
 Our first draw selects one column in this arrangement.
 
-00:01:20.022 --> 00:01:25.494
+00:01:25.768 --> 00:01:31.478
 Enter a minimum of one and a maximum of ten in the integer generator.
 
-00:01:25.494 --> 00:01:27.728
+00:01:31.478 --> 00:01:34.112
 Both limits are included.
 
-00:01:27.728 --> 00:01:31.447
+00:01:34.112 --> 00:01:38.616
 Subtract the lower value from the upper and add one.
 
-00:01:31.447 --> 00:01:38.193
+00:01:38.616 --> 00:01:45.890
 That gives ten possible starting positions, each with probability one tenth.
 
-00:01:38.193 --> 00:01:41.390
+00:01:45.890 --> 00:01:49.070
 Suppose the generator returns seven.
 
-00:01:41.390 --> 00:01:44.053
+00:01:49.070 --> 00:01:52.099
 Mark record seven in the first row.
 
-00:01:44.053 --> 00:01:47.888
+00:01:52.099 --> 00:01:56.973
 Move down exactly one row without changing the column.
 
-00:01:47.888 --> 00:01:50.794
+00:01:56.973 --> 00:02:00.838
 Each move adds ten to the record number.
 
-00:01:50.794 --> 00:01:56.496
+00:02:00.838 --> 00:02:07.242
 You need only one random draw for this systematic procedure.
 
-00:01:56.496 --> 00:02:00.238
+00:02:07.242 --> 00:02:11.037
 To check the last selection, start at seven.
 
-00:02:00.238 --> 00:02:03.563
+00:02:11.037 --> 00:02:14.786
 Eight selections require seven jumps.
 
-00:02:03.563 --> 00:02:08.280
+00:02:14.786 --> 00:02:19.068
 Multiply seven by ten and add the starting value.
 
-00:02:08.280 --> 00:02:11.059
+00:02:19.068 --> 00:02:22.445
 The final record should be seventy seven.
 
-00:02:11.059 --> 00:02:18.015
+00:02:22.445 --> 00:02:29.883
 If your list runs beyond eighty, revisit the interval or the starting position.
 
-00:02:18.015 --> 00:02:20.364
+00:02:29.883 --> 00:02:32.424
 The random start is seven.
 
-00:02:20.364 --> 00:02:26.205
+00:02:32.424 --> 00:02:38.271
 Which record comes next and what does the draw determine?
 
-00:02:26.205 --> 00:02:30.667
+00:02:38.271 --> 00:02:43.714
 Add the interval of ten each time until you have eight records.
 
-00:02:30.667 --> 00:02:33.086
+00:02:43.714 --> 00:02:47.172
 This selects records for study.
 
-00:02:33.086 --> 00:02:37.815
+00:02:47.172 --> 00:02:52.117
 Assigning treatments to enrolled participants is a separate decision.
 
-00:02:37.815 --> 00:02:45.479
+00:02:52.117 --> 00:03:00.123
 Independent integer draws can repeat unless you explicitly sample without replacement.
 
-00:02:45.479 --> 00:02:52.240
+00:03:00.123 --> 00:03:07.900
 Each record has a ten percent chance of inclusion, but selection of one record determines the rest.
 
-00:02:52.240 --> 00:02:56.319
+00:03:07.900 --> 00:03:12.601
 A repeating ten record pattern could bias a particular draw.
 
-00:02:56.319 --> 00:02:58.923
+00:03:12.601 --> 00:03:15.420
 Inspect the ordering first.
 
-00:02:58.923 --> 00:03:07.191
+00:03:15.420 --> 00:03:25.203
 If you want eight different simple random records, shuffle the full list and take eight without replacement.
 
-00:03:07.191 --> 00:03:10.701
+00:03:25.203 --> 00:03:29.021
 Try a fresh draw in the randomization lab.
 
-00:03:10.701 --> 00:03:13.062
+00:03:29.021 --> 00:03:31.702
 Compare your result with mine.
 
-00:03:13.062 --> 00:03:18.035
+00:03:31.702 --> 00:03:36.205
 What changed by chance, and what stayed fixed by design?
 
-00:03:18.035 --> 00:03:27.753
+00:03:36.205 --> 00:03:46.475
 For a real trial, keep upcoming assignments concealed in a validated system managed independently of recruiters.
