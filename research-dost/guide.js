@@ -7,7 +7,7 @@ function rest(){
  guideButton.setAttribute('aria-pressed','false')
  guideClip.muted=true
  guideClip.loop=true
- if(!guideClip.src.endsWith('/host/idle.mp4?v=6'))guideClip.src='host/idle.mp4?v=6'
+ if(!guideClip.src.endsWith('/host/idle.mp4?v=7'))guideClip.src='host/idle.mp4?v=7'
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)guideClip.play().catch(()=>{})
  else guideClip.pause()
 }
@@ -22,7 +22,7 @@ function guideFor(route){
   guideButton.textContent='■  Stop guide'
   guideButton.setAttribute('aria-pressed','true')
   guideClip.loop=false
-  guideClip.src='host/'+route+'.mp4?v=6'
+  guideClip.src='host/'+route+'.mp4?v=7'
   guideClip.muted=false
   guideClip.play().catch(()=>{if(speaking)rest()})
  }
