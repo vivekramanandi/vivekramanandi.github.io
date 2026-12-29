@@ -1,118 +1,118 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.271
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:04.548
+00:00:02.271 --> 00:00:04.001
 Have a pen handy.
 
-00:00:04.548 --> 00:00:09.329
+00:00:04.001 --> 00:00:08.156
 We will work through a clinical decision, one step at a time.
 
-00:00:09.329 --> 00:00:15.455
+00:00:08.156 --> 00:00:13.301
 Try the calculation yourself before I show you the answer.
 
-00:00:15.455 --> 00:00:20.341
+00:00:13.301 --> 00:00:17.424
 Shorter antibiotic courses may reduce side effects.
 
-00:00:20.341 --> 00:00:27.956
+00:00:17.424 --> 00:00:24.023
 To judge whether cure is preserved, use the same definition and assessment day for both groups.
 
-00:00:27.956 --> 00:00:37.344
+00:00:24.023 --> 00:00:31.883
 Suppose the standard course cures ninety in every hundred people and the shorter course cures eighty eight.
 
-00:00:37.344 --> 00:00:44.587
+00:00:31.883 --> 00:00:38.521
 A short antibiotic course must preserve cure within eight percentage points of standard care.
 
-00:00:44.587 --> 00:00:49.656
+00:00:38.521 --> 00:00:42.975
 Which effect scale directly matches that margin?
 
-00:00:49.656 --> 00:00:55.633
+00:00:42.975 --> 00:00:47.739
 Subtract the standard cure probability from the short course probability.
 
-00:00:55.633 --> 00:01:00.322
+00:00:47.739 --> 00:00:52.270
 The unacceptable boundary is minus eight percentage points.
 
-00:01:00.322 --> 00:01:05.624
+00:00:52.270 --> 00:00:57.205
 A ratio would need a separately justified margin.
 
-00:01:05.624 --> 00:01:11.439
+00:00:57.205 --> 00:01:02.638
 A loss of eight cures in a hundred is the proposed boundary for this example.
 
-00:01:11.439 --> 00:01:19.007
+00:01:02.638 --> 00:01:09.241
 Setting it requires evidence that the active comparator works and that enough benefit would remain.
 
-00:01:19.007 --> 00:01:25.341
+00:01:09.241 --> 00:01:15.323
 Do not choose an easy margin just to make a smaller study possible.
 
-00:01:25.341 --> 00:01:30.135
+00:01:15.323 --> 00:01:19.243
 First calculate the control contribution to variance.
 
-00:01:30.135 --> 00:01:34.638
+00:01:19.243 --> 00:01:22.997
 Multiply point nine by its complement, point one.
 
-00:01:34.638 --> 00:01:37.272
+00:01:22.997 --> 00:01:25.226
 Repeat for the shorter course.
 
-00:01:37.272 --> 00:01:44.512
+00:01:25.226 --> 00:01:31.752
 Point eight eight times point one two equals point one zero five six.
 
-00:01:44.512 --> 00:01:47.169
+00:01:31.752 --> 00:01:34.021
 Add the two contributions.
 
-00:01:47.169 --> 00:01:58.035
+00:01:34.021 --> 00:01:43.888
 For a one sided error probability of two and a half percent and eighty percent power, multiply this sum by about seven point eight five.
 
-00:01:58.035 --> 00:02:04.299
+00:01:43.888 --> 00:01:49.316
 This is the squared sum of the two normal critical values.
 
-00:02:04.299 --> 00:02:09.789
+00:01:49.316 --> 00:01:54.187
 The denominator uses the expected difference measured from the boundary.
 
-00:02:09.789 --> 00:02:11.471
+00:01:54.187 --> 00:01:55.748
 Keep the sign.
 
-00:02:11.471 --> 00:02:16.834
+00:01:55.748 --> 00:02:00.564
 A negative treatment effect uses up part of the allowed deficit.
 
-00:02:16.834 --> 00:02:23.563
+00:02:00.564 --> 00:02:06.300
 Express the gap as a probability before squaring it in the next step.
 
-00:02:23.563 --> 00:02:28.612
+00:02:06.300 --> 00:02:10.748
 Expected cure is eighty eight percent versus ninety percent.
 
-00:02:28.612 --> 00:02:34.075
+00:02:10.748 --> 00:02:15.316
 What gap remains above the unacceptable boundary?
 
-00:02:34.075 --> 00:02:37.627
+00:02:15.316 --> 00:02:18.545
 The expected difference is minus two points.
 
-00:02:37.627 --> 00:02:41.363
+00:02:18.545 --> 00:02:21.722
 Its distance from minus eight is six points.
 
-00:02:41.363 --> 00:02:46.052
+00:02:21.722 --> 00:02:25.901
 Enter zero point zero six in a proportion formula.
 
-00:02:46.052 --> 00:02:53.060
+00:02:25.901 --> 00:02:32.177
 Check the normal approximation with a score method when cure rates are high.
 
-00:02:53.060 --> 00:03:01.221
+00:02:32.177 --> 00:02:39.608
 Divide by point zero zero three six and round up to four hundred twenty seven completers per arm.
 
-00:03:01.221 --> 00:03:06.780
+00:02:39.608 --> 00:02:44.145
 With ten percent loss that becomes four hundred seventy five each.
 
-00:03:06.780 --> 00:03:09.600
+00:02:44.145 --> 00:02:46.603
 This is a Wald approximation.
 
-00:03:09.600 --> 00:03:17.409
+00:02:46.603 --> 00:02:53.786
 Verify the result with a score based method, especially when cure is near universal.
 
-00:03:17.409 --> 00:03:22.098
+00:02:53.786 --> 00:02:57.969
 Take a moment to write down the result, including its units.
 
-00:03:22.098 --> 00:03:26.253
+00:02:57.969 --> 00:03:01.413
 Could another researcher reproduce it from your notes?
 
-00:03:26.253 --> 00:03:35.118
+00:03:01.413 --> 00:03:08.999
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

@@ -1,124 +1,124 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.011
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.102
+00:00:02.011 --> 00:00:04.977
 Today, I want you to check a study plan with me.
 
-00:00:07.102 --> 00:00:10.746
+00:00:04.977 --> 00:00:07.595
 Listen for the assumption that matters most.
 
-00:00:10.746 --> 00:00:15.780
+00:00:07.595 --> 00:00:11.982
 Changing it can change the entire calculation.
 
-00:00:15.780 --> 00:00:22.686
+00:00:11.982 --> 00:00:17.701
 Patients may value a shorter cancer treatment because it reduces the burden of visits.
 
-00:00:22.686 --> 00:00:29.570
+00:00:17.701 --> 00:00:23.428
 The team needs evidence that any increase in progression hazard stays acceptably small.
 
-00:00:29.570 --> 00:00:34.700
+00:00:23.428 --> 00:00:27.864
 Choose an endpoint and an upper margin before viewing outcomes.
 
-00:00:34.700 --> 00:00:39.502
+00:00:27.864 --> 00:00:31.808
 Higher hazard means worse disease control.
 
-00:00:39.502 --> 00:00:44.156
+00:00:31.808 --> 00:00:35.503
 A shorter cancer regimen may increase progression risk.
 
-00:00:44.156 --> 00:00:53.904
+00:00:35.503 --> 00:00:44.660
 With a hazard ratio margin of one point three, which confidence limit matters for short versus standard treatment?
 
-00:00:53.904 --> 00:00:56.921
+00:00:44.660 --> 00:00:47.156
 Higher progression hazard means harm.
 
-00:00:56.921 --> 00:01:03.932
+00:00:47.156 --> 00:00:53.894
 To rule out unacceptable harm, the upper confidence limit must be below the justified margin.
 
-00:01:03.932 --> 00:01:11.381
+00:00:53.894 --> 00:01:00.500
 Plan events using the log distance between the expected ratio and the margin.
 
-00:01:11.381 --> 00:01:16.128
+00:01:00.500 --> 00:01:04.471
 For teaching, suppose the treatments truly have equal hazards.
 
-00:01:16.128 --> 00:01:20.619
+00:01:04.471 --> 00:01:08.231
 Our boundary is a hazard ratio of one point three.
 
-00:01:20.619 --> 00:01:27.978
+00:01:08.231 --> 00:01:14.792
 That means thirty percent higher hazard, not thirty additional progressions per hundred patients.
 
-00:01:27.978 --> 00:01:34.092
+00:01:14.792 --> 00:01:20.372
 A real margin needs historical evidence and clinical agreement.
 
-00:01:34.092 --> 00:01:40.604
+00:01:20.372 --> 00:01:26.508
 Divide the upper margin by the expected hazard ratio and take the natural logarithm.
 
-00:01:40.604 --> 00:01:44.910
+00:01:26.508 --> 00:01:29.786
 This is the distance to the unacceptable boundary.
 
-00:01:44.910 --> 00:01:54.971
+00:01:29.786 --> 00:01:37.774
 If the shorter treatment is expected to perform a little worse, the gap shrinks and required events increase.
 
-00:01:54.971 --> 00:02:03.805
+00:01:37.774 --> 00:01:45.205
 Use a one sided error probability of two and a half percent, eighty percent power and equal allocation.
 
-00:02:03.805 --> 00:02:08.203
+00:01:45.205 --> 00:01:48.920
 Multiply the squared sum of critical values by four.
 
-00:02:08.203 --> 00:02:11.290
+00:01:48.920 --> 00:01:51.144
 Divide by the squared log gap.
 
-00:02:11.290 --> 00:02:14.919
+00:01:51.144 --> 00:01:54.278
 Use full precision throughout.
 
-00:02:14.919 --> 00:02:21.779
+00:01:54.278 --> 00:02:00.234
 Round up to four hundred fifty seven progressions or other protocol defined events.
 
-00:02:21.779 --> 00:02:28.593
+00:02:00.234 --> 00:02:05.696
 If half of participants have an observed event, recruit nine hundred fourteen people.
 
-00:02:28.593 --> 00:02:32.516
+00:02:05.696 --> 00:02:08.662
 That means four hundred fifty seven per arm.
 
-00:02:32.516 --> 00:02:37.991
+00:02:08.662 --> 00:02:13.067
 The equality of those two counts is a coincidence.
 
-00:02:37.991 --> 00:02:42.982
+00:02:13.067 --> 00:02:17.045
 The interval runs from point nine to one point two four.
 
-00:02:42.982 --> 00:02:49.560
+00:02:17.045 --> 00:02:23.072
 What does this support against a prespecified margin of one point three?
 
-00:02:49.560 --> 00:02:57.151
+00:02:23.072 --> 00:02:29.928
 The upper end is below one point three, so the interval meets the non inferiority criterion.
 
-00:02:57.151 --> 00:03:01.515
+00:02:29.928 --> 00:02:33.534
 It includes one, so superiority is unproven.
 
-00:03:01.515 --> 00:03:07.908
+00:02:33.534 --> 00:02:39.285
 Check historical evidence and assumptions before adopting the margin.
 
-00:03:07.908 --> 00:03:12.516
+00:02:39.285 --> 00:02:43.099
 Change the upper confidence bound to one point three four.
 
-00:03:12.516 --> 00:03:15.823
+00:02:43.099 --> 00:02:45.605
 The interval now allows too much harm.
 
-00:03:15.823 --> 00:03:22.857
+00:02:45.605 --> 00:02:51.414
 That would leave non inferiority unproven, even if the best estimate remained one.
 
-00:03:22.857 --> 00:03:31.780
+00:02:51.414 --> 00:02:59.291
 Assess adherence, censoring and both primary analysis populations before interpreting the trial.
 
-00:03:31.780 --> 00:03:36.911
+00:02:59.291 --> 00:03:03.064
 Before you leave, explain the calculation in your own words.
 
-00:03:36.911 --> 00:03:40.264
+00:03:03.064 --> 00:03:05.553
 Which number came from earlier evidence?
 
-00:03:40.264 --> 00:03:44.024
+00:03:05.553 --> 00:03:08.412
 Which one was a choice made by the study team?
 
-00:03:44.024 --> 00:03:48.710
+00:03:08.412 --> 00:03:12.058
 Try the quiz below to check your reasoning.

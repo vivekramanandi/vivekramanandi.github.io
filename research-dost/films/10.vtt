@@ -1,121 +1,121 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.205
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.299
+00:00:02.205 --> 00:00:06.153
 What would you write in the methods section of a study protocol?
 
-00:00:07.299 --> 00:00:13.297
+00:00:06.153 --> 00:00:11.369
 Let’s use a clinical example to see where the numbers come from.
 
-00:00:13.297 --> 00:00:18.566
+00:00:11.369 --> 00:00:15.517
 A health center wants to validate a brief screen for neuropathy.
 
-00:00:18.566 --> 00:00:25.705
+00:00:15.517 --> 00:00:21.243
 Picture a table with disease status across the top and screening results down the side.
 
-00:00:25.705 --> 00:00:34.361
+00:00:21.243 --> 00:00:29.257
 Classify everyone using the same independent reference standard, even when the screen is negative.
 
-00:00:34.361 --> 00:00:39.248
+00:00:29.257 --> 00:00:33.484
 A clinic validates a screening test against a reference standard.
 
-00:00:39.248 --> 00:00:44.584
+00:00:33.484 --> 00:00:38.094
 Which patients determine precision for sensitivity?
 
-00:00:44.584 --> 00:00:52.419
+00:00:38.094 --> 00:00:45.682
 Sensitivity is the proportion with a positive screen among those with disease according to the reference standard.
 
-00:00:52.419 --> 00:00:56.063
+00:00:45.682 --> 00:00:49.038
 Specificity uses the disease free group.
 
-00:00:56.063 --> 00:01:01.840
+00:00:49.038 --> 00:00:53.848
 Verify both groups to avoid verification bias.
 
-00:01:01.840 --> 00:01:05.008
+00:00:53.848 --> 00:00:56.582
 Assume ninety percent sensitivity.
 
-00:01:05.008 --> 00:01:10.231
+00:00:56.582 --> 00:01:01.175
 Multiply point nine by point one to get point zero nine.
 
-00:01:10.231 --> 00:01:16.522
+00:01:01.175 --> 00:01:06.834
 Multiply by one point nine six squared for ninety five percent confidence.
 
-00:01:16.522 --> 00:01:20.027
+00:01:06.834 --> 00:01:09.716
 Divide by point zero five squared.
 
-00:01:20.027 --> 00:01:25.781
+00:01:09.716 --> 00:01:14.793
 We need about a hundred and thirty nine people with disease.
 
-00:01:25.781 --> 00:01:34.034
+00:01:14.793 --> 00:01:22.590
 If twenty percent of eligible patients have neuropathy, divide the unrounded disease count by point two.
 
-00:01:34.034 --> 00:01:38.096
+00:01:22.590 --> 00:01:25.665
 Round up the total to six hundred ninety two.
 
-00:01:38.096 --> 00:01:45.348
+00:01:25.665 --> 00:01:32.233
 This planning convention keeps full precision until the final recruitment number.
 
-00:01:45.348 --> 00:01:48.609
+00:01:32.233 --> 00:01:34.743
 Now look at people without disease.
 
-00:01:48.609 --> 00:01:52.729
+00:01:34.743 --> 00:01:38.015
 Use point eight five times point one five.
 
-00:01:52.729 --> 00:01:58.776
+00:01:38.015 --> 00:01:44.088
 Multiply by the same squared critical value, then divide by the squared margin.
 
-00:01:58.776 --> 00:02:05.053
+00:01:44.088 --> 00:01:49.294
 That gives roughly one hundred ninety six disease free people.
 
-00:02:05.053 --> 00:02:08.952
+00:01:49.294 --> 00:01:52.740
 Eighty percent are expected to be disease free.
 
-00:02:08.952 --> 00:02:15.661
+00:01:52.740 --> 00:01:58.672
 Divide one hundred ninety six by point eight, giving about two hundred forty five.
 
-00:02:15.661 --> 00:02:18.376
+00:01:58.672 --> 00:02:01.068
 Both requirements must be met.
 
-00:02:18.376 --> 00:02:23.982
+00:02:01.068 --> 00:02:05.369
 The larger total, six hundred ninety two, drives recruitment.
 
-00:02:23.982 --> 00:02:27.705
+00:02:05.369 --> 00:02:08.641
 Try a simpler case next.
 
-00:02:27.705 --> 00:02:38.010
+00:02:08.641 --> 00:02:18.334
 If one hundred confirmed cases are needed and prevalence is twenty percent, what total gives that count in expectation?
 
-00:02:38.010 --> 00:02:41.503
+00:02:18.334 --> 00:02:21.298
 Divide one hundred by zero point two.
 
-00:02:41.503 --> 00:02:46.377
+00:02:21.298 --> 00:02:25.284
 Five hundred recruits give one hundred cases on average.
 
-00:02:46.377 --> 00:02:48.663
+00:02:25.284 --> 00:02:27.138
 Actual counts vary.
 
-00:02:48.663 --> 00:02:55.369
+00:02:27.138 --> 00:02:33.300
 Also calculate the total for specificity and use the larger target.
 
-00:02:55.369 --> 00:03:03.831
+00:02:33.300 --> 00:02:40.770
 If prevalence falls to ten percent, finding the same number of cases takes roughly twice as many recruits.
 
-00:03:03.831 --> 00:03:09.832
+00:02:40.770 --> 00:02:46.169
 Check the case count during planning with a range of plausible prevalence values.
 
-00:03:09.832 --> 00:03:18.117
+00:02:46.169 --> 00:02:53.852
 When exact precision matters, verify the interval method and allow for inconclusive results.
 
-00:03:18.117 --> 00:03:21.030
+00:02:53.852 --> 00:02:56.217
 Here is a useful exercise.
 
-00:03:21.030 --> 00:03:26.717
+00:02:56.217 --> 00:03:00.954
 Change just one assumption and predict which way the answer will move.
 
-00:03:26.717 --> 00:03:29.142
+00:03:00.954 --> 00:03:02.819
 Then check it in the lab.
 
-00:03:29.142 --> 00:03:36.510
+00:03:02.819 --> 00:03:08.998
 In a real protocol, report both the original assumption and its source.

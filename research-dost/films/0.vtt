@@ -1,118 +1,118 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.611
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.601
+00:00:02.611 --> 00:00:06.805
 Imagine you are planning this study with your clinical team.
 
-00:00:07.601 --> 00:00:14.203
+00:00:06.805 --> 00:00:13.026
 As we work through the example, keep an eye on who gets counted, and why.
 
-00:00:14.203 --> 00:00:18.520
+00:00:13.026 --> 00:00:16.459
 A district plans a home exercise service.
 
-00:00:18.520 --> 00:00:25.937
+00:00:16.459 --> 00:00:22.755
 The director wants to know how many adults still need help walking six months after a stroke.
 
-00:00:25.937 --> 00:00:35.766
+00:00:22.755 --> 00:00:31.620
 Before counting anything, agree on the time window, the definition of help, and who qualifies as a resident.
 
-00:00:35.766 --> 00:00:40.792
+00:00:31.620 --> 00:00:36.293
 All stroke survivors in a district are our target population.
 
-00:00:40.792 --> 00:00:44.494
+00:00:36.293 --> 00:00:39.775
 The clinic register is our sampling frame.
 
-00:00:44.494 --> 00:00:47.195
+00:00:39.775 --> 00:00:42.828
 Who is missing?
 
-00:00:47.195 --> 00:00:53.288
+00:00:42.828 --> 00:00:48.724
 Suppose community nurses have confirmed one thousand eligible survivors.
 
-00:00:53.288 --> 00:00:57.501
+00:00:48.724 --> 00:00:52.728
 Only eight hundred appear on the outpatient register.
 
-00:00:57.501 --> 00:01:00.739
+00:00:52.728 --> 00:00:55.909
 Divide eight hundred by one thousand.
 
-00:01:00.739 --> 00:01:09.360
+00:00:55.909 --> 00:01:04.040
 Coverage is eighty percent, leaving two hundred people with no chance of selection from this list.
 
-00:01:09.360 --> 00:01:15.849
+00:01:04.040 --> 00:01:10.114
 Imagine that a random draw from the register selects a hundred and sixty people.
 
-00:01:15.849 --> 00:01:19.969
+00:01:10.114 --> 00:01:13.667
 Each listed person had a one in five chance.
 
-00:01:19.969 --> 00:01:24.635
+00:01:13.667 --> 00:01:18.228
 Compare that with a homebound resident outside the register.
 
-00:01:24.635 --> 00:01:32.409
+00:01:18.228 --> 00:01:25.175
 Their probability of selection was zero, no matter how fairly we drew names.
 
-00:01:32.409 --> 00:01:37.620
+00:01:25.175 --> 00:01:29.925
 People receiving care at home may never appear on the register.
 
-00:01:37.620 --> 00:01:43.061
+00:01:29.925 --> 00:01:35.742
 A larger clinic sample cannot repair that coverage bias.
 
-00:01:43.061 --> 00:01:47.401
+00:01:35.742 --> 00:01:39.790
 Now only a hundred and twenty eight people respond.
 
-00:01:47.401 --> 00:01:51.278
+00:01:39.790 --> 00:01:43.605
 Divide the number interviewed by the number selected.
 
-00:01:51.278 --> 00:01:55.049
+00:01:43.605 --> 00:01:47.099
 The response rate is also eighty percent.
 
-00:01:55.049 --> 00:02:03.090
+00:01:47.099 --> 00:01:54.993
 Notice that coverage and response happen at different stages and use different denominators.
 
-00:02:03.090 --> 00:02:06.967
+00:01:54.993 --> 00:01:58.204
 Forty eight respondents need assistance.
 
-00:02:06.967 --> 00:02:13.954
+00:01:58.204 --> 00:02:04.607
 Divide forty eight by one hundred and twenty eight to get thirty seven and a half percent.
 
-00:02:13.954 --> 00:02:16.751
+00:02:04.607 --> 00:02:07.291
 This describes respondents.
 
-00:02:16.751 --> 00:02:22.531
+00:02:07.291 --> 00:02:13.119
 Applying it to the whole district assumes the people we missed have comparable needs.
 
-00:02:22.531 --> 00:02:27.043
+00:02:13.119 --> 00:02:17.528
 Is that plausible for a mobility survey?
 
-00:02:27.043 --> 00:02:33.241
+00:02:17.528 --> 00:02:23.110
 Draw a random subset from a complete list to estimate a district average.
 
-00:02:33.241 --> 00:02:39.204
+00:02:23.110 --> 00:02:28.515
 Record refusals to assess possible selection bias.
 
-00:02:39.204 --> 00:02:44.473
+00:02:28.515 --> 00:02:33.538
 Link clinic and community lists with appropriate privacy safeguards.
 
-00:02:44.473 --> 00:02:47.897
+00:02:33.538 --> 00:02:36.857
 Remove duplicates before drawing again.
 
-00:02:47.897 --> 00:02:53.131
+00:02:36.857 --> 00:02:41.972
 Offer home visits so attendance does not determine participation.
 
-00:02:53.131 --> 00:02:59.666
+00:02:41.972 --> 00:02:48.043
 Compare response across mobility groups and explain any gaps you cannot close.
 
-00:02:59.666 --> 00:03:05.211
+00:02:48.043 --> 00:02:53.828
 A narrow confidence interval cannot measure missing coverage.
 
-00:03:05.211 --> 00:03:10.341
+00:02:53.828 --> 00:02:58.202
 Before you leave, explain the calculation in your own words.
 
-00:03:10.341 --> 00:03:13.695
+00:02:58.202 --> 00:03:01.291
 Which number came from earlier evidence?
 
-00:03:13.695 --> 00:03:17.455
+00:03:01.291 --> 00:03:04.752
 Which one was a choice made by the study team?
 
-00:03:17.455 --> 00:03:22.141
+00:03:04.752 --> 00:03:08.998
 Try the quiz below to check your reasoning.

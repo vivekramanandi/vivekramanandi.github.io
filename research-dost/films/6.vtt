@@ -1,127 +1,127 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.238
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.299
+00:00:02.238 --> 00:00:06.218
 What would you write in the methods section of a study protocol?
 
-00:00:07.299 --> 00:00:13.297
+00:00:06.218 --> 00:00:11.467
 Let’s use a clinical example to see where the numbers come from.
 
-00:00:13.297 --> 00:00:19.646
+00:00:11.467 --> 00:00:16.942
 A rehabilitation team compares a supervised program with home exercise.
 
-00:00:19.646 --> 00:00:23.905
+00:00:16.942 --> 00:00:20.278
 Every patient contributes a score at twelve weeks.
 
-00:00:23.905 --> 00:00:27.724
+00:00:20.278 --> 00:00:23.558
 We want the difference between treatment averages.
 
-00:00:27.724 --> 00:00:35.660
+00:00:23.558 --> 00:00:31.268
 A sample chosen for estimating just one average would ignore uncertainty in the other group.
 
-00:00:35.660 --> 00:00:42.497
+00:00:31.268 --> 00:00:37.402
 A trial compares walking scores between different patients in two exercise programs.
 
-00:00:42.497 --> 00:00:46.359
+00:00:37.402 --> 00:00:41.064
 Which design matches this endpoint?
 
-00:00:46.359 --> 00:00:50.606
+00:00:41.064 --> 00:00:44.479
 Each patient contributes one score to one group.
 
-00:00:50.606 --> 00:00:56.549
+00:00:44.479 --> 00:00:50.117
 The difference between two independent means carries uncertainty from both groups.
 
-00:00:56.549 --> 00:01:02.013
+00:00:50.117 --> 00:00:54.640
 Choose a clinically important difference before planning.
 
-00:01:02.013 --> 00:01:08.478
+00:00:54.640 --> 00:00:59.903
 A previous trial suggests a standard deviation of ten points in each group.
 
-00:01:08.478 --> 00:01:12.958
+00:00:59.903 --> 00:01:03.495
 Patients identify five points as worth pursuing.
 
-00:01:12.958 --> 00:01:15.197
+00:01:03.495 --> 00:01:05.526
 Divide five by ten.
 
-00:01:15.197 --> 00:01:19.294
+00:01:05.526 --> 00:01:09.017
 The target difference is half a standard deviation.
 
-00:01:19.294 --> 00:01:24.874
+00:01:09.017 --> 00:01:13.932
 It is the clinical judgment that gives that number meaning.
 
-00:01:24.874 --> 00:01:30.666
+00:01:13.932 --> 00:01:19.470
 Use a two sided five percent significance level and eighty percent power.
 
-00:01:30.666 --> 00:01:36.156
+00:01:19.470 --> 00:01:23.836
 Add one point nine six to about zero point eight four two.
 
-00:01:36.156 --> 00:01:40.961
+00:01:23.836 --> 00:01:27.777
 Square that sum to obtain roughly seven point eight five.
 
-00:01:40.961 --> 00:01:45.693
+00:01:27.777 --> 00:01:31.616
 More power would increase the second term.
 
-00:01:45.693 --> 00:01:51.102
+00:01:31.616 --> 00:01:36.034
 Now turn the effect upside down for the sample size equation.
 
-00:01:51.102 --> 00:01:54.119
+00:01:36.034 --> 00:01:38.509
 Divide ten by five and square.
 
-00:01:54.119 --> 00:01:56.010
+00:01:38.509 --> 00:01:40.146
 That gives four.
 
-00:01:56.010 --> 00:02:00.652
+00:01:40.146 --> 00:01:43.684
 If measurement error increases, so does this factor.
 
-00:02:00.652 --> 00:02:08.705
+00:01:43.684 --> 00:01:50.442
 Consistent testing conditions can improve precision before any recruitment begins.
 
-00:02:08.705 --> 00:02:12.233
+00:01:50.442 --> 00:01:53.411
 With equal groups the two variances add.
 
-00:02:12.233 --> 00:02:15.668
+00:01:53.411 --> 00:01:56.530
 Multiply by two to include both arms.
 
-00:02:15.668 --> 00:02:19.207
+00:01:56.530 --> 00:01:59.524
 The resulting number belongs to each group.
 
-00:02:19.207 --> 00:02:27.098
+00:01:59.524 --> 00:02:06.005
 Rounding the combined result first could leave one arm short of its required count.
 
-00:02:27.098 --> 00:02:40.898
+00:02:06.005 --> 00:02:19.085
 With equal groups, a common standard deviation of ten, and a target difference of five, what total gives eighty percent power at five percent two sided significance?
 
-00:02:40.898 --> 00:02:49.394
+00:02:19.085 --> 00:02:26.461
 Double the squared sum of the critical values and multiply by the squared ratio of spread to difference.
 
-00:02:49.394 --> 00:02:52.423
+00:02:26.461 --> 00:02:28.969
 Round up to sixty three per group.
 
-00:02:52.423 --> 00:02:58.491
+00:02:28.969 --> 00:02:33.836
 Two groups require one hundred twenty six completers.
 
-00:02:58.491 --> 00:03:05.548
+00:02:33.836 --> 00:02:40.122
 For ten percent attrition, divide sixty three by ninety percent separately in each arm.
 
-00:03:05.548 --> 00:03:08.205
+00:02:40.122 --> 00:02:42.121
 Recruit seventy in each.
 
-00:03:08.205 --> 00:03:14.334
+00:02:42.121 --> 00:02:47.858
 This normal approximation assumes independent groups and similar variation.
 
-00:03:14.334 --> 00:03:22.178
+00:02:47.858 --> 00:02:55.324
 With unequal allocation or a small trial, check a dedicated two sample power method.
 
-00:03:22.178 --> 00:03:27.308
+00:02:55.324 --> 00:02:59.324
 Before you leave, explain the calculation in your own words.
 
-00:03:27.308 --> 00:03:30.661
+00:02:59.324 --> 00:03:02.040
 Which number came from earlier evidence?
 
-00:03:30.661 --> 00:03:34.421
+00:03:02.040 --> 00:03:05.127
 Which one was a choice made by the study team?
 
-00:03:34.421 --> 00:03:39.107
+00:03:05.127 --> 00:03:08.999
 Try the quiz below to check your reasoning.

@@ -1,130 +1,130 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.219
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.601
+00:00:02.219 --> 00:00:06.019
 Imagine you are planning this study with your clinical team.
 
-00:00:07.601 --> 00:00:14.203
+00:00:06.019 --> 00:00:11.848
 As we work through the example, keep an eye on who gets counted, and why.
 
-00:00:14.203 --> 00:00:21.167
+00:00:11.848 --> 00:00:17.662
 Ask every participant to rate pain on the same scale at baseline and at six weeks.
 
-00:00:21.167 --> 00:00:25.357
+00:00:17.662 --> 00:00:21.540
 Define improvement as baseline minus follow up.
 
-00:00:25.357 --> 00:00:29.105
+00:00:21.540 --> 00:00:24.464
 Positive changes then mean less pain.
 
-00:00:29.105 --> 00:00:36.450
+00:00:24.464 --> 00:00:30.625
 The research question concerns the average of those changes across people.
 
-00:00:36.450 --> 00:00:42.172
+00:00:30.625 --> 00:00:35.207
 A clinic measures pain before and after therapy in the same patients.
 
-00:00:42.172 --> 00:00:47.009
+00:00:35.207 --> 00:00:39.218
 Which spread enters the paired calculation?
 
-00:00:47.009 --> 00:00:52.058
+00:00:39.218 --> 00:00:43.547
 Subtract each baseline score from its own follow up score.
 
-00:00:52.058 --> 00:00:57.873
+00:00:43.547 --> 00:00:48.264
 The spread of those differences reflects the correlation between measurements.
 
-00:00:57.873 --> 00:01:03.313
+00:00:48.264 --> 00:00:53.130
 Treating visits as independent ignores this pairing.
 
-00:01:03.313 --> 00:01:07.398
+00:00:53.130 --> 00:00:56.151
 The first patient improves from eight to five.
 
-00:01:07.398 --> 00:01:10.880
+00:00:56.151 --> 00:00:58.967
 The second improves from six to four.
 
-00:01:10.880 --> 00:01:13.862
+00:00:58.967 --> 00:01:01.296
 Their changes are three and two.
 
-00:01:13.862 --> 00:01:17.169
+00:01:01.296 --> 00:01:03.976
 Keep each person's measurements together.
 
-00:01:17.169 --> 00:01:24.468
+00:01:03.976 --> 00:01:10.455
 Shuffling the follow up scores would destroy the information carried by the pairs.
 
-00:01:24.468 --> 00:01:32.628
+00:01:10.455 --> 00:01:17.519
 Suppose both visits have a standard deviation of five and a correlation of zero point two eight.
 
-00:01:32.628 --> 00:01:34.960
+00:01:17.519 --> 00:01:19.458
 Add the two variances.
 
-00:01:34.960 --> 00:01:40.311
+00:01:19.458 --> 00:01:23.986
 Subtract twice the correlation times both standard deviations.
 
-00:01:40.311 --> 00:01:44.222
+00:01:23.986 --> 00:01:26.911
 Fifty minus fourteen leaves thirty six.
 
-00:01:44.222 --> 00:01:48.118
+00:01:26.911 --> 00:01:30.089
 The square root gives six.
 
-00:01:48.118 --> 00:01:51.553
+00:01:30.089 --> 00:01:33.013
 The target mean improvement is three points.
 
-00:01:51.553 --> 00:01:55.545
+00:01:33.013 --> 00:01:36.512
 Divide the standard deviation of change by three.
 
-00:01:55.545 --> 00:01:56.983
+00:01:36.512 --> 00:01:38.064
 We get two.
 
-00:01:56.983 --> 00:01:59.176
+00:01:38.064 --> 00:01:39.921
 Square it to get four.
 
-00:01:59.176 --> 00:02:07.392
+00:01:39.921 --> 00:01:46.795
 Notice there is only one list of change scores, even though we scheduled two visits.
 
-00:02:07.392 --> 00:02:14.774
+00:01:46.795 --> 00:01:53.769
 For a two sided five percent test with eighty percent power, add the normal critical values.
 
-00:02:14.774 --> 00:02:21.065
+00:01:53.769 --> 00:01:58.974
 Square this sum before multiplying by the ratio we just calculated.
 
-00:02:21.065 --> 00:02:27.260
+00:01:58.974 --> 00:02:04.919
 A paired test uses the participant as the unit of analysis.
 
-00:02:27.260 --> 00:02:33.493
+00:02:04.919 --> 00:02:10.350
 The change score has a standard deviation of six and the target change is three.
 
-00:02:33.493 --> 00:02:44.135
+00:02:10.350 --> 00:02:20.818
 At eighty percent power and five percent two sided significance, how many complete pairs are needed by normal approximation?
 
-00:02:44.135 --> 00:02:48.371
+00:02:20.818 --> 00:02:24.577
 Multiply the squared critical value sum by four.
 
-00:02:48.371 --> 00:02:51.806
+00:02:24.577 --> 00:02:27.302
 Round up to thirty two complete pairs.
 
-00:02:51.806 --> 00:02:55.543
+00:02:27.302 --> 00:02:30.371
 That means thirty two people with both visits.
 
-00:02:55.543 --> 00:02:59.672
+00:02:30.371 --> 00:02:33.986
 Allow separately for missed follow up.
 
-00:02:59.672 --> 00:03:06.033
+00:02:33.986 --> 00:02:39.154
 If one in five pairs will be incomplete, start with forty participants.
 
-00:03:06.033 --> 00:03:11.290
+00:02:39.154 --> 00:02:43.207
 Retain the link between visits using study identifiers.
 
-00:03:11.290 --> 00:03:15.677
+00:02:43.207 --> 00:02:46.997
 Improvement alone does not establish a treatment effect.
 
-00:03:15.677 --> 00:03:23.486
+00:02:46.997 --> 00:02:53.942
 Natural recovery could also explain the change in a study without a control group.
 
-00:03:23.486 --> 00:03:28.175
+00:02:53.942 --> 00:02:58.073
 Take a moment to write down the result, including its units.
 
-00:03:28.175 --> 00:03:32.330
+00:02:58.073 --> 00:03:01.466
 Could another researcher reproduce it from your notes?
 
-00:03:32.330 --> 00:03:41.196
+00:03:01.466 --> 00:03:08.999
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

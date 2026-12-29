@@ -1,121 +1,121 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.314
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.601
+00:00:02.314 --> 00:00:06.210
 Imagine you are planning this study with your clinical team.
 
-00:00:07.601 --> 00:00:14.203
+00:00:06.210 --> 00:00:12.134
 As we work through the example, keep an eye on who gets counted, and why.
 
-00:00:14.203 --> 00:00:19.321
+00:00:12.134 --> 00:00:15.912
 The district team must first agree on what counts as pain.
 
-00:00:19.321 --> 00:00:25.333
+00:00:15.912 --> 00:00:21.338
 Ask the same question about the same seven day period in every household.
 
-00:00:25.333 --> 00:00:29.244
+00:00:21.338 --> 00:00:24.605
 Include each eligible adult just once.
 
-00:00:29.244 --> 00:00:34.511
+00:00:24.605 --> 00:00:29.295
 Our target is a proportion at a specified time.
 
-00:00:34.511 --> 00:00:39.722
+00:00:29.295 --> 00:00:33.300
 A district wants the proportion of adults with chronic pain.
 
-00:00:39.722 --> 00:00:46.370
+00:00:33.300 --> 00:00:39.509
 Without prior data, which prevalence gives the largest required sample?
 
-00:00:46.370 --> 00:00:48.482
+00:00:39.509 --> 00:00:41.458
 Use fifty percent.
 
-00:00:48.482 --> 00:00:54.076
+00:00:41.458 --> 00:00:46.590
 The variance of a binary outcome is the proportion times its complement.
 
-00:00:54.076 --> 00:01:00.562
+00:00:46.590 --> 00:00:52.116
 It peaks at one quarter when the two outcomes are equally likely.
 
-00:01:00.562 --> 00:01:04.693
+00:00:52.116 --> 00:00:55.845
 Compare two hypothetical groups of a hundred adults.
 
-00:01:04.693 --> 00:01:07.850
+00:00:55.845 --> 00:00:58.317
 In one group, half report pain.
 
-00:01:07.850 --> 00:01:10.971
+00:00:58.317 --> 00:01:00.683
 In the other, ten report pain.
 
-00:01:10.971 --> 00:01:16.194
+00:01:00.683 --> 00:01:05.673
 Repeated samples usually fluctuate more in the evenly split group.
 
-00:01:16.194 --> 00:01:21.275
+00:01:05.673 --> 00:01:10.026
 That difference is why prior prevalence matters.
 
-00:01:21.275 --> 00:01:23.549
+00:01:10.026 --> 00:01:12.265
 Try the smaller proportion.
 
-00:01:23.549 --> 00:01:27.042
+00:01:12.265 --> 00:01:15.171
 Multiply one tenth by nine tenths.
 
-00:01:27.042 --> 00:01:32.857
+00:01:15.171 --> 00:01:20.249
 The result is zero point zero nine, much smaller than one quarter.
 
-00:01:32.857 --> 00:01:41.641
+00:01:20.249 --> 00:01:28.457
 If a reliable local study supports this value, the precision target can require fewer interviews.
 
-00:01:41.641 --> 00:01:46.017
+00:01:28.457 --> 00:01:32.667
 Use the large sample confidence interval for a proportion.
 
-00:01:46.017 --> 00:01:51.298
+00:01:32.667 --> 00:01:37.247
 Its half width equals the critical value times the standard error.
 
-00:01:51.298 --> 00:02:00.918
+00:01:37.247 --> 00:01:46.427
 Rearranging gives sample size as the squared critical value times variance, divided by the squared margin.
 
-00:02:00.918 --> 00:02:04.933
+00:01:46.427 --> 00:01:49.920
 Write five percentage points as five hundredths.
 
-00:02:04.933 --> 00:02:07.370
+00:01:49.920 --> 00:01:52.163
 Square it before dividing.
 
-00:02:07.370 --> 00:02:13.452
+00:01:52.163 --> 00:01:57.836
 Using five instead would change the denominator by a factor of ten thousand.
 
-00:02:13.452 --> 00:02:20.146
+00:01:57.836 --> 00:02:03.904
 Watch how the small denominator pushes up the number of people required.
 
-00:02:20.146 --> 00:02:32.147
+00:02:03.904 --> 00:02:15.431
 For a large population, how many responses give a five percentage point margin at ninety five percent confidence under simple random sampling?
 
-00:02:32.147 --> 00:02:41.410
+00:02:15.431 --> 00:02:24.414
 Square one point nine six, multiply by one quarter and divide by the squared margin of zero point zero five.
 
-00:02:41.410 --> 00:02:45.948
+00:02:24.414 --> 00:02:28.221
 Round up from three hundred eighty four point one six.
 
-00:02:45.948 --> 00:02:50.692
+00:02:28.221 --> 00:02:32.284
 Invite more people if some will decline.
 
-00:02:50.692 --> 00:02:56.948
+00:02:32.284 --> 00:02:38.315
 If fifteen percent decline, divide the completed sample by eighty five hundredths.
 
-00:02:56.948 --> 00:03:01.486
+00:02:38.315 --> 00:02:41.911
 Round up to four hundred fifty three invitations.
 
-00:03:01.486 --> 00:03:04.538
+00:02:41.911 --> 00:02:44.450
 That adjustment protects the count.
 
-00:03:04.538 --> 00:03:14.158
+00:02:44.450 --> 00:02:53.417
 Compare respondents with nonrespondents where possible because pain may itself affect willingness to participate.
 
-00:03:14.158 --> 00:03:17.071
+00:02:53.417 --> 00:02:55.891
 Here is a useful exercise.
 
-00:03:17.071 --> 00:03:22.758
+00:02:55.891 --> 00:03:00.736
 Change just one assumption and predict which way the answer will move.
 
-00:03:22.758 --> 00:03:25.183
+00:03:00.736 --> 00:03:02.710
 Then check it in the lab.
 
-00:03:25.183 --> 00:03:32.551
+00:03:02.710 --> 00:03:08.998
 In a real protocol, report both the original assumption and its source.

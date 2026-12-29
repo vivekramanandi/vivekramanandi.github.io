@@ -316,7 +316,7 @@ function watchLesson(key){
  }).join('')
  page.innerHTML=`<div class="library"><section class="player"><small>LESSON ${id+1} OF 25　 /　 ${labels[group].toUpperCase()}　 /　 ${lessonClock(duration)}</small>
  <h2>${topic[0]}</h2>
- <video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}.mp4?v=5"><track kind="captions" srclang="en" label="English" src="${clip}.vtt?v=5"></video>
+ <video controls playsinline preload="metadata" aria-label="${topic[0]}" src="${clip}.mp4?v=6"><track kind="captions" srclang="en" label="English" src="${clip}.vtt?v=6"></video>
  <div class="chapterbox"><label>Jump to a chapter${select('chapter',chapters.map(([at,label])=>lessonClock(at)+'　'+label))}</label></div>
  <div class="controls"><a class="btn" href="#quiz/${n<0?'foundations':n}">Quiz this topic</a>
  ${n>=0?'<a href="#'+toolRoute(n)+'">'+(n<17?'Open calculator':'Try randomization')+'</a>':''}
@@ -409,7 +409,7 @@ function runRound(pool,voice){
   const player=document.querySelector('audio')
 
   function speak(part){
-   player.src='media/'+card.audio[part]+'.mp3?v=5'
+   player.src='media/'+card.audio[part]+'.mp3?v=6'
    if(voice){player.play().catch(()=>{})}
   }
   $('autoVoice').onchange=e=>{voice=e.target.checked;if(!voice)player.pause();else player.play().catch(()=>{})}

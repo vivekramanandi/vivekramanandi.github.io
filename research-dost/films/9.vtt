@@ -1,118 +1,118 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.198
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:04.548
+00:00:02.198 --> 00:00:03.857
 Have a pen handy.
 
-00:00:04.548 --> 00:00:09.329
+00:00:03.857 --> 00:00:07.939
 We will work through a clinical decision, one step at a time.
 
-00:00:09.329 --> 00:00:15.455
+00:00:07.939 --> 00:00:13.012
 Try the calculation yourself before I show you the answer.
 
-00:00:15.455 --> 00:00:23.337
+00:00:13.012 --> 00:00:19.985
 Imagine each patient's grip strength on a horizontal axis and gait speed on a vertical axis.
 
-00:00:23.337 --> 00:00:25.924
+00:00:19.985 --> 00:00:22.213
 One person gives one dot.
 
-00:00:25.924 --> 00:00:30.114
+00:00:22.213 --> 00:00:26.028
 An upward trend suggests a positive relationship.
 
-00:00:30.114 --> 00:00:37.807
+00:00:26.028 --> 00:00:32.189
 A curved pattern can be strong even when a straight line summarizes it poorly.
 
-00:00:37.807 --> 00:00:43.796
+00:00:32.189 --> 00:00:37.155
 A researcher studies a linear association between strength and gait speed.
 
-00:00:43.796 --> 00:00:47.948
+00:00:37.155 --> 00:00:40.838
 How should each participant contribute?
 
-00:00:47.948 --> 00:00:51.290
+00:00:40.838 --> 00:00:43.595
 Measure both variables in each person.
 
-00:00:51.290 --> 00:00:57.987
+00:00:43.595 --> 00:00:50.008
 For a test against zero correlation, the Fisher transformation stabilizes the variance.
 
-00:00:57.987 --> 00:01:04.229
+00:00:50.008 --> 00:00:55.089
 Check the scatterplot for outliers and nonlinear patterns.
 
-00:01:04.229 --> 00:01:12.447
+00:00:55.089 --> 00:01:02.979
 We plan to test zero population correlation against a clinically interesting association of point three.
 
-00:01:12.447 --> 00:01:16.405
+00:01:02.979 --> 00:01:06.237
 The magnitude matters for a two sided test.
 
-00:01:16.405 --> 00:01:25.386
+00:01:06.237 --> 00:01:14.447
 A negative association of the same strength would require the same number of observations under this model.
 
-00:01:25.386 --> 00:01:29.460
+00:01:14.447 --> 00:01:17.858
 A correlation cannot exceed one in magnitude.
 
-00:01:29.460 --> 00:01:33.034
+00:01:17.858 --> 00:01:20.627
 Transform it to a less constrained scale.
 
-00:01:33.034 --> 00:01:38.106
+00:01:20.627 --> 00:01:25.319
 Add point three to one, then divide by one minus point three.
 
-00:01:38.106 --> 00:01:45.044
+00:01:25.319 --> 00:01:32.261
 One point three divided by point seven is about one point eight five seven.
 
-00:01:45.044 --> 00:01:48.387
+00:01:32.261 --> 00:01:35.347
 Take the natural logarithm, then halve it.
 
-00:01:48.387 --> 00:01:53.029
+00:01:35.347 --> 00:01:39.130
 This gives about zero point three zero nine five.
 
-00:01:53.029 --> 00:02:03.218
+00:01:39.130 --> 00:01:49.035
 The transformed estimate has an approximate standard error of one divided by the square root of the sample size minus three.
 
-00:02:03.218 --> 00:02:10.821
+00:01:49.035 --> 00:01:56.473
 Use the normal critical values for five percent two sided significance and eighty percent power.
 
-00:02:10.821 --> 00:02:14.906
+00:01:56.473 --> 00:01:59.726
 Divide their sum by the transformed correlation.
 
-00:02:14.906 --> 00:02:21.972
+00:01:59.726 --> 00:02:05.592
 Square the result before adding back the three in the standard error formula.
 
-00:02:21.972 --> 00:02:34.414
+00:02:05.592 --> 00:02:17.946
 At eighty percent power and five percent two sided significance, roughly how many complete observations are needed to detect a correlation of point three?
 
-00:02:34.414 --> 00:02:39.277
+00:02:17.946 --> 00:02:22.194
 The Fisher transform of point three is about point three one.
 
-00:02:39.277 --> 00:02:45.707
+00:02:22.194 --> 00:02:27.550
 Divide the sum of the critical values by that result, square and add three.
 
-00:02:45.707 --> 00:02:48.643
+00:02:27.550 --> 00:02:29.781
 Round up to eighty five people.
 
-00:02:48.643 --> 00:02:54.327
+00:02:29.781 --> 00:02:34.475
 Association alone cannot establish causation.
 
-00:02:54.327 --> 00:03:01.710
+00:02:34.475 --> 00:02:41.071
 For ten percent incomplete pairs, divide eighty five by zero point nine and round up.
 
-00:03:01.710 --> 00:03:04.355
+00:02:41.071 --> 00:02:43.262
 Plan ninety five recruits.
 
-00:03:04.355 --> 00:03:09.625
+00:02:43.262 --> 00:02:47.771
 Check whether age or another factor influences both measurements.
 
-00:03:09.625 --> 00:03:18.026
+00:02:47.771 --> 00:02:55.480
 A simple correlation cannot adjust for those factors or establish which variable came first.
 
-00:03:18.026 --> 00:03:23.156
+00:02:55.480 --> 00:02:59.441
 Before you leave, explain the calculation in your own words.
 
-00:03:23.156 --> 00:03:26.510
+00:02:59.441 --> 00:03:02.117
 Which number came from earlier evidence?
 
-00:03:26.510 --> 00:03:30.270
+00:03:02.117 --> 00:03:05.165
 Which one was a choice made by the study team?
 
-00:03:30.270 --> 00:03:34.956
+00:03:05.165 --> 00:03:08.998
 Try the quiz below to check your reasoning.

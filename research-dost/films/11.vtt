@@ -1,115 +1,115 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.183
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.102
+00:00:02.183 --> 00:00:05.321
 Today, I want you to check a study plan with me.
 
-00:00:07.102 --> 00:00:10.746
+00:00:05.321 --> 00:00:08.111
 Listen for the assumption that matters most.
 
-00:00:10.746 --> 00:00:15.780
+00:00:08.111 --> 00:00:12.671
 Changing it can change the entire calculation.
 
-00:00:15.780 --> 00:00:21.688
+00:00:12.671 --> 00:00:18.401
 Imagine testing a new rehabilitation protocol taught to an entire clinic.
 
-00:00:21.688 --> 00:00:28.525
+00:00:18.401 --> 00:00:24.463
 If therapists must deliver both programs, their techniques may spill over between patients.
 
-00:00:28.525 --> 00:00:38.249
+00:00:24.463 --> 00:00:33.197
 Assigning whole clinics helps separate programs, but the people who receive treatment still provide the outcome scores.
 
-00:00:38.249 --> 00:00:42.729
+00:00:33.197 --> 00:00:37.285
 A rehabilitation program is assigned to whole clinics.
 
-00:00:42.729 --> 00:00:47.972
+00:00:37.285 --> 00:00:42.031
 Why might a patient level calculation be too small?
 
-00:00:47.972 --> 00:00:52.545
+00:00:42.031 --> 00:00:45.354
 Patients in one clinic share staff and routines.
 
-00:00:52.545 --> 00:00:57.281
+00:00:45.354 --> 00:00:49.638
 Positive correlation reduces independent information.
 
-00:00:57.281 --> 00:01:04.497
+00:00:49.638 --> 00:00:56.580
 For equal clinics, multiply the independent sample size by the design effect.
 
-00:01:04.497 --> 00:01:09.233
+00:00:56.580 --> 00:01:00.285
 First, size the trial as if patients were independent.
 
-00:01:09.233 --> 00:01:25.424
+00:01:00.285 --> 00:01:15.987
 For a standard deviation of ten and a difference of five, the equal arm normal approximation at eighty percent power and five percent two sided significance gives about sixty three completers per group.
 
-00:01:25.424 --> 00:01:31.170
+00:01:15.987 --> 00:01:20.380
 A patient in a clinic of twenty shares staff with nineteen others.
 
-00:01:31.170 --> 00:01:36.648
+00:01:20.380 --> 00:01:24.884
 The intraclass correlation describes similarity within clinics.
 
-00:01:36.648 --> 00:01:43.160
+00:01:24.884 --> 00:01:30.163
 Even a small correlation matters because it accumulates across many patients.
 
-00:01:43.160 --> 00:01:48.612
+00:01:30.163 --> 00:01:34.957
 Obtain a plausible estimate from similar facilities.
 
-00:01:48.612 --> 00:01:51.687
+00:01:34.957 --> 00:01:37.344
 Start with one unit of variance.
 
-00:01:51.687 --> 00:01:57.421
+00:01:37.344 --> 00:01:41.862
 Add the number of other patients in each clinic times that correlation.
 
-00:01:57.421 --> 00:02:05.302
+00:01:41.862 --> 00:01:48.685
 The result compares the variance under clustering with what we would expect from independent observations.
 
-00:02:05.302 --> 00:02:10.813
+00:01:48.685 --> 00:01:53.508
 This simple expression assumes equal clinic sizes.
 
-00:02:10.813 --> 00:02:15.548
+00:01:53.508 --> 00:01:58.071
 Before multiplying anything, consider the unit you can recruit.
 
-00:02:15.548 --> 00:02:19.389
+00:01:58.071 --> 00:02:01.190
 A fraction of a clinic cannot be randomized.
 
-00:02:19.389 --> 00:02:28.940
+00:02:01.190 --> 00:02:10.222
 We will first adjust the individual target, then divide by capacity and round upwards separately in each arm.
 
-00:02:28.940 --> 00:02:36.264
+00:02:10.222 --> 00:02:16.499
 Each clinic recruits twenty patients and the intraclass correlation is point zero five.
 
-00:02:36.264 --> 00:02:39.928
+00:02:16.499 --> 00:02:19.624
 What is the design effect?
 
-00:02:39.928 --> 00:02:46.312
+00:02:19.624 --> 00:02:25.233
 Subtract one from twenty, multiply by point zero five, then add one.
 
-00:02:46.312 --> 00:02:49.863
+00:02:25.233 --> 00:02:27.967
 The result is one point nine five.
 
-00:02:49.863 --> 00:02:57.382
+00:02:27.967 --> 00:02:34.622
 Round recruitment to whole clinics and check power with the actual number of clusters.
 
-00:02:57.382 --> 00:03:01.711
+00:02:34.622 --> 00:02:38.296
 Multiply sixty three by one point nine five.
 
-00:03:01.711 --> 00:03:04.856
+00:02:38.296 --> 00:02:40.692
 Round up to a hundred twenty three.
 
-00:03:04.856 --> 00:03:06.759
+00:02:40.692 --> 00:02:42.532
 Divide by twenty.
 
-00:03:06.759 --> 00:03:12.492
+00:02:42.532 --> 00:02:47.417
 Seven clinics per arm give fourteen clinics and two hundred eighty people.
 
-00:03:12.492 --> 00:03:19.732
+00:02:47.417 --> 00:02:54.051
 Check small sample degrees of freedom and possible clinic dropout separately.
 
-00:03:19.732 --> 00:03:24.421
+00:02:54.051 --> 00:02:58.145
 Take a moment to write down the result, including its units.
 
-00:03:24.421 --> 00:03:28.576
+00:02:58.145 --> 00:03:01.502
 Could another researcher reproduce it from your notes?
 
-00:03:28.576 --> 00:03:37.442
+00:03:01.502 --> 00:03:08.999
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

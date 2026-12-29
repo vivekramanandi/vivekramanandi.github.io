@@ -1,124 +1,124 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.347
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.601
+00:00:02.347 --> 00:00:06.275
 Imagine you are planning this study with your clinical team.
 
-00:00:07.601 --> 00:00:14.203
+00:00:06.275 --> 00:00:12.232
 As we work through the example, keep an eye on who gets counted, and why.
 
-00:00:14.203 --> 00:00:18.218
+00:00:12.232 --> 00:00:15.724
 A respiratory clinic follows people with asthma.
 
-00:00:18.218 --> 00:00:21.816
+00:00:15.724 --> 00:00:18.771
 Someone may have several exacerbations.
 
-00:00:21.816 --> 00:00:26.191
+00:00:18.771 --> 00:00:22.331
 Specify when a new episode begins and ends.
 
-00:00:26.191 --> 00:00:31.368
+00:00:22.331 --> 00:00:26.732
 A patient followed for six months contributes half a person year.
 
-00:00:31.368 --> 00:00:36.924
+00:00:26.732 --> 00:00:31.606
 Two such patients contribute one person year together.
 
-00:00:36.924 --> 00:00:42.472
+00:00:31.606 --> 00:00:36.759
 An asthma trial counts repeated attacks while observation times differ.
 
-00:00:42.472 --> 00:00:46.601
+00:00:36.759 --> 00:00:40.867
 What denominator makes rates comparable?
 
-00:00:46.601 --> 00:00:49.548
+00:00:40.867 --> 00:00:43.376
 Divide events by time at risk.
 
-00:00:49.548 --> 00:00:53.216
+00:00:43.376 --> 00:00:46.331
 A patient may contribute several attacks.
 
-00:00:53.216 --> 00:00:58.787
+00:00:46.331 --> 00:00:50.957
 An analysis of whether any attack occurred loses that information.
 
-00:00:58.787 --> 00:01:06.387
+00:00:50.957 --> 00:00:57.609
 Check whether repeated events show more variation than a Poisson model allows.
 
-00:01:06.387 --> 00:01:12.028
+00:00:57.609 --> 00:01:02.292
 Assume the control rate is one point two attacks per person year.
 
-00:01:12.028 --> 00:01:16.635
+00:01:02.292 --> 00:01:06.663
 The new program is expected to reduce that to point nine.
 
-00:01:16.635 --> 00:01:20.152
+00:01:06.663 --> 00:01:09.566
 Divide point nine by one point two.
 
-00:01:20.152 --> 00:01:27.438
+00:01:09.566 --> 00:01:16.540
 The rate ratio is point seven five, a relative reduction of one quarter.
 
-00:01:27.438 --> 00:01:31.024
+00:01:16.540 --> 00:01:19.707
 Take the natural log of the rate ratio.
 
-00:01:31.024 --> 00:01:35.156
+00:01:19.707 --> 00:01:23.259
 It is negative because the treatment rate is lower.
 
-00:01:35.156 --> 00:01:41.168
+00:01:23.259 --> 00:01:28.200
 Square the log to get approximately zero point zero eight two eight.
 
-00:01:41.168 --> 00:01:48.223
+00:01:28.200 --> 00:01:34.472
 This represents the squared separation from equal rates on the log scale.
 
-00:01:48.223 --> 00:01:52.993
+00:01:34.472 --> 00:01:38.737
 For equal observation time, add the reciprocal rates.
 
-00:01:52.993 --> 00:02:03.963
+00:01:38.737 --> 00:01:49.386
 Multiply by the squared sum of critical values, about seven point eight five for eighty percent power at five percent two sided significance.
 
-00:02:03.963 --> 00:02:09.287
+00:01:49.386 --> 00:01:54.100
 The numerator is about fifteen point two six.
 
-00:02:09.287 --> 00:02:12.815
+00:01:54.100 --> 00:01:56.919
 Divide by the squared log ratio.
 
-00:02:12.815 --> 00:02:17.643
+00:01:56.919 --> 00:02:00.915
 We need about a hundred eighty five person years per arm.
 
-00:02:17.643 --> 00:02:24.341
+00:02:00.915 --> 00:02:06.669
 With one full year per completer that means one hundred eighty five people per arm.
 
-00:02:24.341 --> 00:02:30.605
+00:02:06.669 --> 00:02:11.870
 Compare that planning exercise with this observed clinic rate.
 
-00:02:30.605 --> 00:02:35.828
+00:02:11.870 --> 00:02:15.964
 A group reports eighteen attacks over thirty person years.
 
-00:02:35.828 --> 00:02:39.307
+00:02:15.964 --> 00:02:19.294
 What is its incidence rate?
 
-00:02:39.307 --> 00:02:41.941
+00:02:19.294 --> 00:02:21.523
 Divide eighteen by thirty.
 
-00:02:41.941 --> 00:02:46.421
+00:02:21.523 --> 00:02:25.279
 The result is six tenths of an attack per person year.
 
-00:02:46.421 --> 00:02:49.322
+00:02:25.279 --> 00:02:27.982
 This rate is not a probability.
 
-00:02:49.322 --> 00:02:56.144
+00:02:27.982 --> 00:02:34.679
 Plan with expected rates for both groups and realistic observation time.
 
-00:02:56.144 --> 00:03:01.878
+00:02:34.679 --> 00:02:39.760
 If a tenth contribute no follow up, recruit two hundred six per group.
 
-00:03:01.878 --> 00:03:07.855
+00:02:39.760 --> 00:02:44.502
 Do not inflate again for loss already included in observed time.
 
-00:03:07.855 --> 00:03:17.650
+00:02:44.502 --> 00:02:53.558
 When some patients have many more attacks than expected, consider a negative binomial model for extra variation.
 
-00:03:17.650 --> 00:03:22.339
+00:02:53.558 --> 00:02:57.817
 Take a moment to write down the result, including its units.
 
-00:03:22.339 --> 00:03:26.493
+00:02:57.817 --> 00:03:01.338
 Could another researcher reproduce it from your notes?
 
-00:03:26.493 --> 00:03:35.359
+00:03:01.338 --> 00:03:08.999
 Use the worked example below to compare your reasoning, then try the two questions for this lesson.

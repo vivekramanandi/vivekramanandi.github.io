@@ -1,139 +1,139 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.166
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.102
+00:00:02.166 --> 00:00:05.287
 Today, I want you to check a study plan with me.
 
-00:00:07.102 --> 00:00:10.746
+00:00:05.287 --> 00:00:08.060
 Listen for the assumption that matters most.
 
-00:00:10.746 --> 00:00:15.780
+00:00:08.060 --> 00:00:12.602
 Changing it can change the entire calculation.
 
-00:00:15.780 --> 00:00:21.212
+00:00:12.602 --> 00:00:17.498
 A rehabilitation trial includes both mild and severe stroke.
 
-00:00:21.212 --> 00:00:24.519
+00:00:17.498 --> 00:00:20.324
 Baseline severity predicts recovery.
 
-00:00:24.519 --> 00:00:29.765
+00:00:20.324 --> 00:00:24.751
 A small trial could have more severe cases in one arm by chance.
 
-00:00:29.765 --> 00:00:38.341
+00:00:24.751 --> 00:00:32.246
 The team decides to balance treatments separately within two clinically defined severity categories.
 
-00:00:38.341 --> 00:00:44.667
+00:00:32.246 --> 00:00:36.892
 A stroke trial wants balance separately among mild and severe cases.
 
-00:00:44.667 --> 00:00:48.633
+00:00:36.892 --> 00:00:40.120
 Which sequence structure fits?
 
-00:00:48.633 --> 00:00:52.311
+00:00:40.120 --> 00:00:43.177
 Define severity before treatment assignment.
 
-00:00:52.311 --> 00:00:57.024
+00:00:43.177 --> 00:00:46.886
 Generate a separate randomized list for each stratum.
 
-00:00:57.024 --> 00:01:05.680
+00:00:46.886 --> 00:00:54.001
 One shared list can balance total numbers while leaving one arm with more severe cases.
 
-00:01:05.680 --> 00:01:11.019
+00:00:54.001 --> 00:00:58.849
 Before allocation, measure severity using the prespecified scale.
 
-00:01:11.019 --> 00:01:13.270
+00:00:58.849 --> 00:01:00.748
 Apply a fixed cutoff.
 
-00:01:13.270 --> 00:01:18.551
+00:01:00.748 --> 00:01:05.078
 Assign the patient to the appropriate list before revealing treatment.
 
-00:01:18.551 --> 00:01:27.591
+00:01:05.078 --> 00:01:12.952
 If a score is missing, follow a written rule rather than switching strata after seeing the next assignment.
 
-00:01:27.591 --> 00:01:30.584
+00:01:12.952 --> 00:01:15.455
 Imagine the first patient is mild.
 
-00:01:30.584 --> 00:01:34.275
+00:01:15.455 --> 00:01:18.573
 Take the first mild position, which is A.
 
-00:01:34.275 --> 00:01:36.700
+00:01:18.573 --> 00:01:20.643
 The next patient is severe.
 
-00:01:36.700 --> 00:01:39.636
+00:01:20.643 --> 00:01:22.789
 Start the severe list at B.
 
-00:01:39.636 --> 00:01:44.696
+00:01:22.789 --> 00:01:26.683
 A second severe patient takes the next severe position, A.
 
-00:01:44.696 --> 00:01:50.218
+00:01:26.683 --> 00:01:31.164
 The mild list has not moved since the first patient.
 
-00:01:50.218 --> 00:01:54.582
+00:01:31.164 --> 00:01:34.642
 Twelve mild cases complete three blocks of four.
 
-00:01:54.582 --> 00:01:59.108
+00:01:34.642 --> 00:01:38.145
 Each block contributes two patients to each treatment.
 
-00:01:59.108 --> 00:02:01.487
+00:01:38.145 --> 00:01:40.195
 Multiply three by two.
 
-00:02:01.487 --> 00:02:05.676
+00:01:40.195 --> 00:01:43.396
 The result is six mild patients in each arm.
 
-00:02:05.676 --> 00:02:10.397
+00:01:43.396 --> 00:01:47.466
 Keep the severe count separate until the end.
 
-00:02:10.397 --> 00:02:13.786
+00:01:47.466 --> 00:01:50.219
 Eight severe cases complete two blocks.
 
-00:02:13.786 --> 00:02:19.485
+00:01:50.219 --> 00:01:55.446
 We can now predict the totals without knowing the order inside those blocks.
 
-00:02:19.485 --> 00:02:24.255
+00:01:55.446 --> 00:01:59.050
 Work out how many severe patients receive each treatment.
 
-00:02:24.255 --> 00:02:31.367
+00:01:59.050 --> 00:02:04.780
 Then add those numbers to the mild counts to check the entire trial.
 
-00:02:31.367 --> 00:02:38.633
+00:02:04.780 --> 00:02:10.865
 Twelve mild cases and eight severe cases finish equal blocks of four within severity.
 
-00:02:38.633 --> 00:02:43.099
+00:02:10.865 --> 00:02:14.833
 How many severe cases enter each arm?
 
-00:02:43.099 --> 00:02:48.055
+00:02:14.833 --> 00:02:19.354
 Two complete severe blocks each contribute two people to each arm.
 
-00:02:48.055 --> 00:02:52.709
+00:02:19.354 --> 00:02:23.093
 The mild group contributes six per arm independently.
 
-00:02:52.709 --> 00:03:01.481
+00:02:23.093 --> 00:02:30.258
 Avoid creating too many small strata because unfinished blocks can still leave imbalance.
 
-00:03:01.481 --> 00:03:06.716
+00:02:30.258 --> 00:02:34.243
 Each treatment receives six mild and four severe patients.
 
-00:03:06.716 --> 00:03:09.187
+00:02:34.243 --> 00:02:36.321
 The total is ten per arm.
 
-00:03:09.187 --> 00:03:17.557
+00:02:36.321 --> 00:02:43.362
 If we add five hospitals as another stratification factor, two severity bands become ten lists.
 
-00:03:17.557 --> 00:03:20.922
+00:02:43.362 --> 00:02:46.014
 Sparse lists may never finish a block.
 
-00:03:20.922 --> 00:03:26.293
+00:02:46.014 --> 00:02:50.447
 Plan the analysis to account for stratification.
 
-00:03:26.293 --> 00:03:30.111
+00:02:50.447 --> 00:02:53.518
 Try a fresh draw in the randomization lab.
 
-00:03:30.111 --> 00:03:32.791
+00:02:53.518 --> 00:02:55.657
 Compare your result with mine.
 
-00:03:32.791 --> 00:03:37.295
+00:02:55.657 --> 00:02:59.622
 What changed by chance, and what stayed fixed by design?
 
-00:03:37.295 --> 00:03:47.565
+00:02:59.622 --> 00:03:08.998
 For a real trial, keep upcoming assignments concealed in a validated system managed independently of recruiters.

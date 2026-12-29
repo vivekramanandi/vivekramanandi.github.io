@@ -1,121 +1,121 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.325
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.299
+00:00:02.325 --> 00:00:06.392
 What would you write in the methods section of a study protocol?
 
-00:00:07.299 --> 00:00:13.297
+00:00:06.392 --> 00:00:11.729
 Let’s use a clinical example to see where the numbers come from.
 
-00:00:13.297 --> 00:00:17.289
+00:00:11.729 --> 00:00:15.126
 Two exercise programs use different equipment.
 
-00:00:17.289 --> 00:00:23.975
+00:00:15.126 --> 00:00:20.643
 A clinic wants to offer either one without materially changing function scores.
 
-00:00:23.975 --> 00:00:27.584
+00:00:20.643 --> 00:00:23.566
 A difference in either direction matters here.
 
-00:00:27.584 --> 00:00:35.985
+00:00:23.566 --> 00:00:31.071
 Agree in advance that the average difference should lie between minus five and plus five points.
 
-00:00:35.985 --> 00:00:42.439
+00:00:31.071 --> 00:00:36.768
 Two therapies are equivalent only within five function points in either direction.
 
-00:00:42.439 --> 00:00:46.649
+00:00:36.768 --> 00:00:40.613
 What must the confidence interval show?
 
-00:00:46.649 --> 00:00:53.660
+00:00:40.613 --> 00:00:46.189
 Equivalence requires ruling out a clinically important difference in both directions.
 
-00:00:53.660 --> 00:00:58.093
+00:00:46.189 --> 00:00:49.629
 Two one sided tests address those boundaries.
 
-00:00:58.093 --> 00:01:04.370
+00:00:49.629 --> 00:00:55.815
 Failure to detect superiority can simply reflect low precision.
 
-00:01:04.370 --> 00:01:06.679
+00:00:55.815 --> 00:00:57.885
 Start with the lower limit.
 
-00:01:06.679 --> 00:01:12.099
+00:00:57.885 --> 00:01:02.559
 We need evidence that the new program is not worse by five or more.
 
-00:01:12.099 --> 00:01:14.942
+00:01:02.559 --> 00:01:04.777
 Then consider the upper limit.
 
-00:01:14.942 --> 00:01:19.816
+00:01:04.777 --> 00:01:09.241
 We also need evidence that it is not better by five or more.
 
-00:01:19.816 --> 00:01:24.177
+00:01:09.241 --> 00:01:12.908
 Both tests must succeed together.
 
-00:01:24.177 --> 00:01:32.976
+00:01:12.908 --> 00:01:21.351
 With five percent significance for each one sided test, the matching two sided confidence interval is ninety percent.
 
-00:01:32.976 --> 00:01:38.187
+00:01:21.351 --> 00:01:26.161
 The normal critical value is about one point six four five.
 
-00:01:38.187 --> 00:01:44.301
+00:01:26.161 --> 00:01:31.668
 For planning, assume the true mean difference is exactly zero.
 
-00:01:44.301 --> 00:01:51.405
+00:01:31.668 --> 00:01:37.974
 An eighty percent chance of meeting both bounds at the center leaves ten percent in each tail.
 
-00:01:51.405 --> 00:01:58.346
+00:01:37.974 --> 00:01:44.573
 Use the ninetieth percentile of the normal distribution, about one point two eight two.
 
-00:01:58.346 --> 00:02:05.517
+00:01:44.573 --> 00:01:50.999
 Using the ordinary eighty percent quantile would give too small a target.
 
-00:02:05.517 --> 00:02:11.320
+00:01:50.999 --> 00:01:55.901
 Use a common standard deviation of twelve and a margin of five.
 
-00:02:11.320 --> 00:02:14.732
+00:01:55.901 --> 00:01:58.663
 Divide twelve by five and square it.
 
-00:02:14.732 --> 00:02:20.338
+00:01:58.663 --> 00:02:03.519
 Multiply by two and by the squared sum of our critical values.
 
-00:02:20.338 --> 00:02:26.011
+00:02:03.519 --> 00:02:08.582
 Rounding upwards gives ninety nine completers per group.
 
-00:02:26.011 --> 00:02:33.614
+00:02:08.582 --> 00:02:15.741
 Using two tests at five percent each, the ninety percent interval runs from minus three to four.
 
-00:02:33.614 --> 00:02:39.008
+00:02:15.741 --> 00:02:20.496
 Does it meet the five point equivalence criterion?
 
-00:02:39.008 --> 00:02:43.593
+00:02:20.496 --> 00:02:24.540
 Both ends fall strictly within the prespecified limits.
 
-00:02:43.593 --> 00:02:47.364
+00:02:24.540 --> 00:02:28.150
 Including zero is compatible with equivalence.
 
-00:02:47.364 --> 00:02:55.417
+00:02:28.150 --> 00:02:36.160
 Planning at exactly equal means gives more optimistic power than planning near either boundary.
 
-00:02:55.417 --> 00:03:01.012
+00:02:36.160 --> 00:02:41.008
 Ten percent loss takes us to one hundred ten recruits in each arm.
 
-00:03:01.012 --> 00:03:06.118
+00:02:41.008 --> 00:02:45.526
 Now suppose the true difference is closer to an equivalence limit.
 
-00:03:06.118 --> 00:03:08.787
+00:02:45.526 --> 00:02:47.751
 Success is less likely.
 
-00:03:08.787 --> 00:03:16.468
+00:02:47.751 --> 00:02:54.975
 Recalculate joint power for that expected difference before finalizing the protocol.
 
-00:03:16.468 --> 00:03:21.599
+00:02:54.975 --> 00:02:59.062
 Before you leave, explain the calculation in your own words.
 
-00:03:21.599 --> 00:03:24.952
+00:02:59.062 --> 00:03:01.865
 Which number came from earlier evidence?
 
-00:03:24.952 --> 00:03:28.712
+00:03:01.865 --> 00:03:05.039
 Which one was a choice made by the study team?
 
-00:03:28.712 --> 00:03:33.398
+00:03:05.039 --> 00:03:08.999
 Try the quiz below to check your reasoning.

@@ -1,121 +1,121 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.726
+00:00:00.000 --> 00:00:02.020
 Hello, I’m Research Dost.
 
-00:00:02.726 --> 00:00:07.102
+00:00:02.020 --> 00:00:04.996
 Today, I want you to check a study plan with me.
 
-00:00:07.102 --> 00:00:10.746
+00:00:04.996 --> 00:00:07.624
 Listen for the assumption that matters most.
 
-00:00:10.746 --> 00:00:15.780
+00:00:07.624 --> 00:00:12.020
 Changing it can change the entire calculation.
 
-00:00:15.780 --> 00:00:22.884
+00:00:12.020 --> 00:00:17.546
 Suppose stronger patients at enrollment tend to retain an advantage after treatment.
 
-00:00:22.884 --> 00:00:30.255
+00:00:17.546 --> 00:00:23.738
 We compare final grip strength between randomized groups while accounting for where people started.
 
-00:00:30.255 --> 00:00:32.470
+00:00:23.738 --> 00:00:25.668
 Picture two fitted lines.
 
-00:00:32.470 --> 00:00:40.338
+00:00:25.668 --> 00:00:32.746
 Their vertical separation at the same baseline value represents the adjusted difference.
 
-00:00:40.338 --> 00:00:46.849
+00:00:32.746 --> 00:00:38.290
 A randomized trial compares final grip strength while accounting for baseline grip.
 
-00:00:46.849 --> 00:00:53.648
+00:00:38.290 --> 00:00:43.837
 Which planning input describes how much baseline may improve precision?
 
-00:00:53.648 --> 00:00:59.185
+00:00:43.837 --> 00:00:48.973
 Analysis of covariance adjusts the follow up comparison for baseline.
 
-00:00:59.185 --> 00:01:03.548
+00:00:48.973 --> 00:00:52.958
 A predictive baseline can reduce residual variation.
 
-00:01:03.548 --> 00:01:11.381
+00:00:52.958 --> 00:00:59.472
 Estimate the correlation from comparable data and check the common slope assumption.
 
-00:01:11.381 --> 00:01:17.753
+00:00:59.472 --> 00:01:04.470
 We expect follow up scores to have a standard deviation of ten kilograms.
 
-00:01:17.753 --> 00:01:20.491
+00:01:04.470 --> 00:01:06.434
 The target difference is four.
 
-00:01:20.491 --> 00:01:25.018
+00:01:06.434 --> 00:01:10.245
 For independent groups, divide ten by four and square.
 
-00:01:25.018 --> 00:01:28.348
+00:01:10.245 --> 00:01:12.508
 That gives six point two five.
 
-00:01:28.348 --> 00:01:32.651
+00:01:12.508 --> 00:01:16.148
 Start with the unadjusted requirement.
 
-00:01:32.651 --> 00:01:43.691
+00:01:16.148 --> 00:01:26.286
 At five percent two sided significance and eighty percent power, the squared sum of normal critical values is about seven point eight five.
 
-00:01:43.691 --> 00:01:47.729
+00:01:26.286 --> 00:01:29.859
 Multiply by two and by six point two five.
 
-00:01:47.729 --> 00:01:52.647
+00:01:29.859 --> 00:01:33.927
 Keep the unrounded estimate for the adjustment.
 
-00:01:52.647 --> 00:02:00.367
+00:01:33.927 --> 00:01:40.274
 If baseline and follow up scores were unrelated, adjustment would explain little variation.
 
-00:02:00.367 --> 00:02:05.996
+00:01:40.274 --> 00:01:44.673
 If closely linked, baseline tells us a lot about final scores.
 
-00:02:05.996 --> 00:02:15.372
+00:01:44.673 --> 00:01:53.215
 Obtain the correlation from similar patients with the same interval between visits and the same measurement protocol.
 
-00:02:15.372 --> 00:02:22.522
+00:01:53.215 --> 00:01:59.672
 The square of the correlation is the fraction of outcome variance explained in this simple model.
 
-00:02:22.522 --> 00:02:25.760
+00:01:59.672 --> 00:02:01.919
 Subtract that fraction from one.
 
-00:02:25.760 --> 00:02:33.755
+00:02:01.919 --> 00:02:09.434
 We multiply by the unexplained part because that is the variation left after adjustment.
 
-00:02:33.755 --> 00:02:42.330
+00:02:09.434 --> 00:02:17.806
 With correlation point six, what fraction of the unadjusted variance remains in the simple linear model?
 
-00:02:42.330 --> 00:02:46.415
+00:02:17.806 --> 00:02:21.220
 Square point six to get point three six explained.
 
-00:02:46.415 --> 00:02:50.826
+00:02:21.220 --> 00:02:24.876
 Subtract it from one to get point six four remaining.
 
-00:02:50.826 --> 00:02:59.993
+00:02:24.876 --> 00:02:33.501
 Multiply the unadjusted large sample target by this factor before rounding and checking degrees of freedom.
 
-00:02:59.993 --> 00:03:02.221
+00:02:33.501 --> 00:02:35.513
 Multiply before rounding.
 
-00:03:02.221 --> 00:03:09.940
+00:02:35.513 --> 00:02:42.031
 The result is about sixty two point eight, so allow sixty three complete patients in each group.
 
-00:03:09.940 --> 00:03:13.920
+00:02:42.031 --> 00:02:44.840
 With ten percent loss recruit seventy each.
 
-00:03:13.920 --> 00:03:19.259
+00:02:44.840 --> 00:02:49.324
 Verify a common linear slope and check small sample corrections.
 
-00:03:19.259 --> 00:03:24.897
+00:02:49.324 --> 00:02:54.593
 Overestimating correlation risks an underpowered trial.
 
-00:03:24.897 --> 00:03:27.810
+00:02:54.593 --> 00:02:56.773
 Here is a useful exercise.
 
-00:03:27.810 --> 00:03:33.497
+00:02:56.773 --> 00:03:01.325
 Change just one assumption and predict which way the answer will move.
 
-00:03:33.497 --> 00:03:35.922
+00:03:01.325 --> 00:03:03.005
 Then check it in the lab.
 
-00:03:35.922 --> 00:03:43.290
+00:03:03.005 --> 00:03:08.999
 In a real protocol, report both the original assumption and its source.
